@@ -73,6 +73,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Select the full podcast episode rather than its trailer or bonus](recipes/podcast-full-episode-vs-trailer.md)
   - [Show subtitles without replacing the Apple Podcasts video](recipes/apple-video-podcast-transcript-vs-subtitles.md)
   - [Attach separate WebVTT language tracks to a web player](recipes/webvtt-separate-language-tracks.md)
+  - [Trim WebVTT cues to the boundaries of a video clip](recipes/webvtt-trim-to-clip-boundaries.md)
   - [Choose a speaker-label workflow for mixed podcast audio or separate tracks](recipes/podcast-speaker-labels-mixed-audio-vs-tracks.md)
 
 **Video & ad analysis**
