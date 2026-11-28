@@ -114,6 +114,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare station prices without mixing gallons, liters, or currencies](recipes/compare-us-canada-station-fuel-prices.md)
 - [Google Flights Scraper](https://apify.com/tubetext/google-flights-scraper) – flight prices for any route, a cheapest-day calendar and low/typical/high price insights
   - [Compare local flight times and elapsed duration](recipes/google-flights-local-times-vs-duration.md)
+  - [Compare one-way fares with the same checked bags](recipes/google-flights-compare-fares-with-bags.md)
 
 ## Issues
 Found a bug or want a feature? Open an issue on the Actor's Apify page, or here.
