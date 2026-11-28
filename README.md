@@ -120,6 +120,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Flights Scraper](https://apify.com/tubetext/google-flights-scraper) – flight prices for any route, a cheapest-day calendar and low/typical/high price insights
   - [Compare local flight times and elapsed duration](recipes/google-flights-local-times-vs-duration.md)
   - [Compare one-way fares with the same checked bags](recipes/google-flights-compare-fares-with-bags.md)
+  - [Match the passenger count before comparing flight prices](recipes/google-flights-match-passenger-count.md)
 
 ## Issues
 Found a bug or want a feature? Open an issue on the Actor's Apify page, or here.
