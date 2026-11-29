@@ -51,6 +51,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell a transcript summary from a title-and-description preview](recipes/youtube-summary-captions-vs-metadata.md)
   - [Budget YouTube caption quota and shortlist videos before transcription](recipes/youtube-caption-quota-shortlist.md)
   - [Match YouTube comment timestamps to caption cues before cutting highlights](recipes/youtube-comment-timecodes-to-caption-cues.md)
+  - [Give a transcript outline stable line references](recipes/transcript-outline-with-stable-line-references.md)
   - [Check missing rounds before reporting an esports comeback](recipes/esports-round-score-gaps-before-comeback-analysis.md)
   - [Get the transcript for a YouTube time range](recipes/youtube-share-timestamp-transcript-range.md)
   - [Check whether subtitles are embedded in an MP4 or saved next to it](recipes/check-embedded-vs-sidecar-subtitles.md)
