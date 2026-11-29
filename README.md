@@ -127,6 +127,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Audit crash mentions before counting software bug reports](recipes/steam-review-crash-keyword-audit.md)
   - [Segment Steam reviews by hours played when written](recipes/steam-review-playtime-cohorts.md)
   - [Separate new Steam reviews from edits to old reviews](recipes/steam-review-edits-vs-new-reviews.md)
+  - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
 
 **E-commerce & travel**
 
