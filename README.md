@@ -76,6 +76,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Attach separate WebVTT language tracks to a web player](recipes/webvtt-separate-language-tracks.md)
   - [Check the actual response when hosted WebVTT subtitles do not load](recipes/webvtt-check-hosted-track-response.md)
   - [Open the cited YouTube moment from a Dify answer](recipes/dify-open-cited-youtube-timestamp.md)
+  - [Distinguish growing captions from exact duplicate cues](recipes/youtube-rolling-captions-vs-exact-duplicates.md)
   - [Trim WebVTT cues to the boundaries of a video clip](recipes/webvtt-trim-to-clip-boundaries.md)
   - [Choose a speaker-label workflow for mixed podcast audio or separate tracks](recipes/podcast-speaker-labels-mixed-audio-vs-tracks.md)
 
