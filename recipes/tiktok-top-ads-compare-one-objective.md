@@ -1,0 +1,9 @@
+# Compare TikTok Top Ads for the same campaign objective
+
+I maintain TubeText. This is a selection example, not an ad-performance benchmark or a live Actor run.
+
+**Start with the objective, not the most-liked ad.** [TikTok's Top Ads Dashboard](https://ads.tiktok.com/resources/help/article/how-to-use-the-top-ads-dashboard) lets you filter by region, industry, objective and time range, then sort by metrics including click-through rate and 2-second or 6-second view rate. Those measure different actions. Keep the metric and filters with the examples you save.
+
+Suppose you want to study intros for a traffic campaign. In a synthetic shortlist, Ad A and Ad B are in the same region, category, time range and traffic objective. Ad C has the strongest early-view rank but belongs to a different objective. Compare A and B for the traffic brief; keep C separately if you want inspiration for pacing. This does not mean the opening caused clicks, and it does not tell you which ad made a profit. TikTok describes Top Ads as a [selected collection of authorized creatives](https://ads.tiktok.com/resources/help/article/top-ads?lang=en), not a census.
+
+For each example, note what happens in the opening, when the product appears, and what the call to action asks viewers to do. With a supported public TikTok video URL you’re authorized to process, [Video Breakdown AI](https://apify.com/tubetext/video-breakdown-ai/input-schema) can help draft those notes. Its [output](https://apify.com/tubetext/video-breakdown-ai/output-schema) documents optional hook, shots, pacing and CTA fields. A copied dashboard link is a reference; this guide did not test it as an Actor input. If you don’t have a supported link, inspect the ad manually. Keep the shortlist small and check the [current rate table](https://apify.com/tubetext/video-breakdown-ai/pricing) before running anything.
