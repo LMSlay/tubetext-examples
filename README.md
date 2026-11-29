@@ -113,6 +113,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Measure visible Google Play replies without inventing response times](recipes/google-play-review-reply-coverage-vs-response-time.md)
 - [Steam Reviews Scraper + AI Insights](https://apify.com/tubetext/steam-reviews-scraper) – public Steam review text and optional AI analysis
   - [Audit crash mentions before counting software bug reports](recipes/steam-review-crash-keyword-audit.md)
+  - [Segment Steam reviews by hours played when written](recipes/steam-review-playtime-cohorts.md)
 
 **E-commerce & travel**
 
