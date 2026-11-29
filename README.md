@@ -82,6 +82,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Troubleshoot a missing Apple Podcasts transcript](recipes/apple-podcasts-transcript-not-showing.md)
   - [Select the full podcast episode rather than its trailer or bonus](recipes/podcast-full-episode-vs-trailer.md)
   - [Estimate podcast transcription cost using all charged events](recipes/podcast-transcript-estimate-processed-minutes.md)
+  - [Reuse the original transcript when redoing cleanup](recipes/reuse-transcript-for-cleanup-without-retranscribing.md)
   - [Show subtitles without replacing the Apple Podcasts video](recipes/apple-video-podcast-transcript-vs-subtitles.md)
   - [Attach separate WebVTT language tracks to a web player](recipes/webvtt-separate-language-tracks.md)
   - [Check the actual response when hosted WebVTT subtitles do not load](recipes/webvtt-check-hosted-track-response.md)
