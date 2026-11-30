@@ -179,6 +179,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Match the passenger count before comparing flight prices](recipes/google-flights-match-passenger-count.md)
   - [Separate airfare budget alerts from a historical baseline](recipes/google-flights-alert-threshold-vs-median.md)
   - [Verify the return flight behind a round-trip price alert](recipes/google-flights-verify-round-trip-return-pair.md)
+  - [Match the display currency and booking market before comparing fares](recipes/google-flights-currency-vs-booking-market.md)
 
 ## Issues
 Found a bug or want a feature? Open an issue on the Actor's Apify page, or here.
