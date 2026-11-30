@@ -25,6 +25,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Check a Substack research archive before restarting an unfinished export](recipes/substack-archive-recover-unfinished-export.md)
   - [Choose a Substack post catalog or a source-linked research archive](recipes/substack-catalog-vs-source-linked-packs.md)
   - [Count source dataset items before expanding subtitle rows](recipes/apify-transcript-dataset-pagination-vs-export-rows.md)
+  - [Retrieve saved subtitle fields without loading the full transcript into chat](recipes/apify-read-existing-subtitles-without-full-transcript.md)
 - [`n8n/`](n8n/) – importable n8n workflows (HTTP Request node, no community nodes needed).
 
 ## Find an n8n workflow by task
