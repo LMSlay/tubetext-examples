@@ -129,6 +129,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Segment Steam reviews by hours played when written](recipes/steam-review-playtime-cohorts.md)
   - [Separate new Steam reviews from edits to old reviews](recipes/steam-review-edits-vs-new-reviews.md)
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
+  - [Budget Steam review exports separately from AI reports](recipes/steam-reviews-vs-ai-report-budget.md)
 
 **E-commerce & travel**
 
