@@ -52,6 +52,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Identify masked words in YouTube auto-caption exports](recipes/youtube-caption-masked-words.md)
   - [Tell a transcript summary from a title-and-description preview](recipes/youtube-summary-captions-vs-metadata.md)
   - [Budget YouTube caption quota and shortlist videos before transcription](recipes/youtube-caption-quota-shortlist.md)
+  - [Export a newly added subtitle language without redoing the channel](recipes/youtube-language-backfill-skip-seen.md)
   - [Match YouTube comment timestamps to caption cues before cutting highlights](recipes/youtube-comment-timecodes-to-caption-cues.md)
   - [Report comment mentions separately from replay peaks](recipes/report-comment-mentions-separately-from-replay-peaks.md)
   - [Give a transcript outline stable line references](recipes/transcript-outline-with-stable-line-references.md)
