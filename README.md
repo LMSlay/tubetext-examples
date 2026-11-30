@@ -64,6 +64,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep TikTok video IDs intact when importing CSV into Excel](recipes/keep-tiktok-video-ids-as-text.md)
 - [Instagram Reels Transcript](https://apify.com/tubetext/instagram-reels-transcript) – reel links or @usernames to text with Whisper AI
   - [Distinguish Reel post captions, speech and on-screen text](recipes/instagram-reel-caption-vs-transcript.md)
+  - [Identify a tool shown in a Reel without a link](recipes/instagram-reels-identify-tools-from-caption-and-ocr.md)
   - [Monitor newly posted Reels without counting old pinned videos](recipes/instagram-reels-monitoring-publication-date.md)
   - [Turn selected public Reels into a transcript digest](recipes/instagram-reels-selection-transcript-digest.md)
   - [Add on-screen text to a shortlist of already transcribed Reels](recipes/instagram-reels-cache-ocr-upgrade.md)
