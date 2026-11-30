@@ -82,6 +82,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Bilibili Video Transcript](https://apify.com/tubetext/bilibili-video-transcript) – Bilibili (B站) videos to text with Whisper AI, plus optional English summaries
   - [Distinguish an English Bilibili summary from translated subtitles](recipes/bilibili-english-summary-vs-translated-subtitles.md)
   - [B 站 CC 字幕、语音稿和弹幕怎么选？](recipes/bilibili-transcript-vs-danmaku.md)
+  - [核对 B 站多 P 课程的字幕覆盖](recipes/bilibili-multipart-transcript-coverage.md)
 - [Podcast Transcript](https://apify.com/tubetext/podcast-transcript) – podcast RSS feeds and Apple Podcasts episodes to text with Whisper AI
   - [Keep long podcast transcripts from disappearing in spreadsheets](recipes/podcast-transcript-spreadsheet-cell-limits.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
