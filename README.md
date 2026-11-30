@@ -115,6 +115,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Analyze a fixed shortlist from a Meta Ad Library export](recipes/meta-ad-analyzer-fixed-shortlist.md)
 - [Meta Ad Library Video Ads](https://apify.com/tubetext/meta-ad-library-videos) – any brand's Facebook and Instagram video ads with video URL, ad copy, CTA and landing page
   - [Group ads by landing page without losing creative variants](recipes/meta-ad-library-landing-page-vs-creative.md)
+  - [Check why an ad is missing from the next Ad Library export](recipes/meta-ad-library-missing-from-next-snapshot.md)
 
 **Social, apps & trends**
 
