@@ -141,6 +141,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
 - [Taobao & Tmall Product Scraper](https://apify.com/tubetext/taobao-tmall-scraper) – Taobao/Tmall products by Chinese or English keyword, category or URL: CNY prices, shops and seller scores
 - [Alibaba & Yiwu Supplier Finder by Image](https://apify.com/tubetext/alibaba-yiwu-image-search) – product photo in, similar Alibaba.com and Yiwu wholesale listings out: price, MOQ, supplier, country and rating
+  - [Compare supplier image matches at your planned order quantity](recipes/supplier-photo-compare-moq-unit-price.md)
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
   - [Track coupon visibility separately from listed Amazon prices](recipes/amazon-coupon-vs-listed-price.md)
   - [Compare Amazon Featured Offers with delivered prices](recipes/amazon-featured-offer-vs-lowest-price.md)
