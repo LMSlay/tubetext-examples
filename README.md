@@ -154,6 +154,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Hotels Scraper](https://apify.com/tubetext/google-hotels-scraper) – hotel prices for any destination and dates, per booking site and as a 90-day price calendar
   - [Distinguish a rounded nightly rate from the displayed stay total](recipes/google-hotels-nightly-vs-stay-total.md)
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
+  - [Deduplicate properties across overlapping hotel searches](recipes/google-hotels-dedup-by-property-not-destination.md)
 - [Taobao & Tmall Product Scraper](https://apify.com/tubetext/taobao-tmall-scraper) – Taobao/Tmall products by Chinese or English keyword, category or URL: CNY prices, shops and seller scores
   - [Shortlist Taobao products with an explicit free-shipping label](recipes/taobao-free-shipping-flag-vs-checkout.md)
 - [Alibaba & Yiwu Supplier Finder by Image](https://apify.com/tubetext/alibaba-yiwu-image-search) – product photo in, similar Alibaba.com and Yiwu wholesale listings out: price, MOQ, supplier, country and rating
