@@ -108,6 +108,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check whether an AI video breakdown covers the ending](recipes/check-video-analysis-ending.md)
   - [Write a breakdown in English while retaining source-language offer evidence](recipes/video-breakdown-translate-analysis-retain-quotes.md)
   - [Estimate video breakdown batch cost before choosing a proxy mode](recipes/estimate-video-breakdown-batch-cost.md)
+  - [Screen a batch, then storyboard only the clips an editor needs](recipes/choose-video-breakdown-or-storyboard.md)
   - [Compare TikTok Top Ads for the same campaign objective](recipes/tiktok-top-ads-compare-one-objective.md)
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
