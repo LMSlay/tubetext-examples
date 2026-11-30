@@ -159,6 +159,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Deduplicate properties across overlapping hotel searches](recipes/google-hotels-dedup-by-property-not-destination.md)
 - [Taobao & Tmall Product Scraper](https://apify.com/tubetext/taobao-tmall-scraper) – Taobao/Tmall products by Chinese or English keyword, category or URL: CNY prices, shops and seller scores
   - [Shortlist Taobao products with an explicit free-shipping label](recipes/taobao-free-shipping-flag-vs-checkout.md)
+  - [Separate verified Tmall listings from unknown platforms](recipes/taobao-verify-tmall-only-shortlist.md)
 - [Alibaba & Yiwu Supplier Finder by Image](https://apify.com/tubetext/alibaba-yiwu-image-search) – product photo in, similar Alibaba.com and Yiwu wholesale listings out: price, MOQ, supplier, country and rating
   - [Compare supplier image matches at your planned order quantity](recipes/supplier-photo-compare-moq-unit-price.md)
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
