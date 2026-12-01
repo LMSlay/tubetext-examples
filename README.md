@@ -128,6 +128,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish growing captions from exact duplicate cues](recipes/youtube-rolling-captions-vs-exact-duplicates.md)
   - [Check a YouTube URL alias before retrying an n8n transcript](recipes/n8n-check-youtube-input-result-links.md)
   - [Trim WebVTT cues to the boundaries of a video clip](recipes/webvtt-trim-to-clip-boundaries.md)
+  - [Trace a shifted WebVTT subtitle to its HLS timestamp map](recipes/hls-webvtt-timestamp-map.md)
   - [Add a missing subtitle cue without overwriting the original transcript](recipes/correct-missing-caption-without-overwriting-source.md)
   - [Choose a speaker-label workflow for mixed podcast audio or separate tracks](recipes/podcast-speaker-labels-mixed-audio-vs-tracks.md)
 
