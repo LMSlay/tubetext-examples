@@ -151,6 +151,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare Google Play review samples across languages in one country](recipes/google-play-reviews-compare-languages-in-one-country.md)
   - [Measure visible Google Play replies without inventing response times](recipes/google-play-review-reply-coverage-vs-response-time.md)
   - [Choose Google Play's recent reviews API, monthly CSV or public competitor sample](recipes/google-play-review-api-vs-monthly-csv.md)
+  - [Separate the displayed app-store rating from a written-review sample](recipes/app-store-rating-vs-written-review-sample.md)
   - [Monitor new app reviews separately from changes to older reviews](recipes/app-reviews-only-new-vs-reply-audit.md)
 - [Steam Reviews Scraper + AI Insights](https://apify.com/tubetext/steam-reviews-scraper) – public Steam review text and optional AI analysis
   - [Audit crash mentions before counting software bug reports](recipes/steam-review-crash-keyword-audit.md)
