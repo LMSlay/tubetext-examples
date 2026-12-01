@@ -62,6 +62,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Export a newly added subtitle language without redoing the channel](recipes/youtube-language-backfill-skip-seen.md)
   - [Match YouTube comment timestamps to caption cues before cutting highlights](recipes/youtube-comment-timecodes-to-caption-cues.md)
   - [Choose raw YouTube or TikTok comment rows vs an audience report](recipes/youtube-tiktok-comments-raw-vs-analysis.md)
+  - [Compare reported YouTube replies with replies actually exported](recipes/youtube-thread-reported-vs-exported-replies.md)
   - [Report comment mentions separately from replay peaks](recipes/report-comment-mentions-separately-from-replay-peaks.md)
   - [Give a transcript outline stable line references](recipes/transcript-outline-with-stable-line-references.md)
   - [Check missing rounds before reporting an esports comeback](recipes/esports-round-score-gaps-before-comeback-analysis.md)
