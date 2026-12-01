@@ -125,6 +125,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
   Before running: review the [public output sample](https://apify.com/tubetext/video-ad-analyzer), then follow the [review-first creative brief walkthrough](https://dev.to/lmslay/turn-competitor-video-ads-into-an-original-creative-brief-with-source-links-27if).
   - [Analyze a fixed shortlist from a Meta Ad Library export](recipes/meta-ad-analyzer-fixed-shortlist.md)
+  - [Decide whether a competitor ad tracker is worth paying for](recipes/meta-creative-swipe-file-vs-tracker.md)
   - [Track new Google Ads creative IDs separately from new videos](recipes/google-ads-video-vs-creative-ids.md)
 - [Meta Ad Library Video Ads](https://apify.com/tubetext/meta-ad-library-videos) – any brand's Facebook and Instagram video ads with video URL, ad copy, CTA and landing page
   - [Group ads by landing page without losing creative variants](recipes/meta-ad-library-landing-page-vs-creative.md)
