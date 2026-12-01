@@ -179,6 +179,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Budget Steam review exports separately from AI reports](recipes/steam-reviews-vs-ai-report-budget.md)
   - [Check an export before moving to Steam GetAppReviews](recipes/steam-reviews-api-migration-checklist.md)
   - [Separate Steam purchase reviews from the free-copy disclosure](recipes/steam-review-purchase-vs-free-copy.md)
+  - [Check the Steam app ID before comparing Playtest feedback with public reviews](recipes/steam-playtest-vs-main-game-reviews.md)
 
 **E-commerce & travel**
 
