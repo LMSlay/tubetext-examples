@@ -212,6 +212,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
   - [Track coupon visibility separately from listed Amazon prices](recipes/amazon-coupon-vs-listed-price.md)
   - [Compare Amazon Featured Offers with delivered prices](recipes/amazon-featured-offer-vs-lowest-price.md)
+  - [Compare Amazon Subscribe & Save with the one-time price](recipes/amazon-subscribe-save-vs-one-time-price.md)
   - [Compare Amazon Typical Price with its price-history graph](recipes/amazon-typical-price-vs-price-history.md)
   - [Check Amazon multipack unit prices without fetching every detail page](recipes/amazon-shortlist-details-unit-price-budget.md)
   - [Compare Amazon ratings without double-counting shared variant reviews](recipes/amazon-compare-same-variant-asin.md)
