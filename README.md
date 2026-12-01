@@ -67,6 +67,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check whether subtitles are embedded in an MP4 or saved next to it](recipes/check-embedded-vs-sidecar-subtitles.md)
 - [TikTok Transcript Scraper](https://apify.com/tubetext/tiktok-transcript) – TikTok captions plus Whisper AI, SRT and timestamps
   - [Keep TikTok video IDs intact when importing CSV into Excel](recipes/keep-tiktok-video-ids-as-text.md)
+  - [Check whether a TikTok share link is a photo slideshow before retrying speech transcription](recipes/tiktok-photo-slideshow-vs-video-transcript.md)
 - [Instagram Reels Transcript](https://apify.com/tubetext/instagram-reels-transcript) – reel links or @usernames to text with Whisper AI
   - [Distinguish Reel post captions, speech and on-screen text](recipes/instagram-reel-caption-vs-transcript.md)
   - [Identify a tool shown in a Reel without a link](recipes/instagram-reels-identify-tools-from-caption-and-ocr.md)
