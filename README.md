@@ -97,6 +97,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
   - [Reuse a matching transcript after moving a podcast to a new host](recipes/podcast-host-migration-deduplicate-episodes.md)
+  - [Keep Buzzsprout transcript timestamps when backing up a show](recipes/buzzsprout-backup-txt-vs-timed-transcript.md)
   - [Check what a latest-episode podcast schedule missed](recipes/podcast-latest-episode-schedule-coverage.md)
   - [Why YouTube's dubbed audio and transcript use different languages](recipes/youtube-auto-dub-caption-language.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
