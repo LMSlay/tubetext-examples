@@ -56,6 +56,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish YouTube playlist additions from video release dates](recipes/youtube-playlist-added-date-vs-video-published-date.md)
   - [YouTube livestreams: scheduled start vs actual start](recipes/youtube-live-scheduled-vs-actual-start.md)
   - [Why YouTube live captions differ from a replay transcript](recipes/youtube-live-captions-vs-replay-transcript.md)
+  - [Set the caption language in a YouTube embed before exporting subtitles](recipes/youtube-embed-caption-language-vs-export.md)
   - [Why Chrome shows captions when YouTube has no transcript](recipes/chrome-live-caption-not-youtube-transcript.md)
   - [Identify masked words in YouTube auto-caption exports](recipes/youtube-caption-masked-words.md)
   - [Tell a transcript summary from a title-and-description preview](recipes/youtube-summary-captions-vs-metadata.md)
