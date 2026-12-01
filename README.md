@@ -98,6 +98,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell embedded podcast chapters, RSS chapter files, and transcript cues apart](recipes/podcast-chapters-vs-transcript-cues.md)
   - [Debug podcast transcript jumps during casting](recipes/podcast-transcript-seek-during-cast.md)
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
+  - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
   - [Reuse a matching transcript after moving a podcast to a new host](recipes/podcast-host-migration-deduplicate-episodes.md)
   - [Keep Buzzsprout transcript timestamps when backing up a show](recipes/buzzsprout-backup-txt-vs-timed-transcript.md)
