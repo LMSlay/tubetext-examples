@@ -163,6 +163,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Play Reviews + AI Insights](https://apify.com/tubetext/google-play-reviews-ai) – Android app reviews by star rating, country and language, plus an AI report of complaints and praise
   - [Compare Google Play complaint samples when exports hit a limit](recipes/compare-capped-google-play-review-samples.md)
   - [Group Google Play reviews by app version, not just review date](recipes/google-play-review-version-vs-release-date.md)
+  - [Separate Google Play testing feedback from public reviews](recipes/google-play-beta-feedback-vs-public-reviews.md)
   - [Preserve the original text when translating Google Play reviews](recipes/google-play-review-original-text-vs-translation.md)
   - [Compare Google Play review samples across languages in one country](recipes/google-play-reviews-compare-languages-in-one-country.md)
   - [Measure visible Google Play replies without inventing response times](recipes/google-play-review-reply-coverage-vs-response-time.md)
