@@ -101,6 +101,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check what a latest-episode podcast schedule missed](recipes/podcast-latest-episode-schedule-coverage.md)
   - [Why YouTube's dubbed audio and transcript use different languages](recipes/youtube-auto-dub-caption-language.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
+  - [Use a YouTube SRT when CapCut Mobile has no subtitle import](recipes/capcut-mobile-youtube-srt-import.md)
 - [YouTube caption API 403: distinguish download access from missing subtitles](recipes/youtube-caption-api-permission-vs-missing.md)
   - [Find a spoken phrase within an Apple Podcasts show](recipes/apple-podcasts-search-in-show.md)
   - [Correct one guest name in an Apple Podcasts transcript](recipes/apple-podcasts-search-in-show-missing-guest-name.md)
