@@ -181,6 +181,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate verified Tmall listings from unknown platforms](recipes/taobao-verify-tmall-only-shortlist.md)
 - [Alibaba & Yiwu Supplier Finder by Image](https://apify.com/tubetext/alibaba-yiwu-image-search) – product photo in, similar Alibaba.com and Yiwu wholesale listings out: price, MOQ, supplier, country and rating
   - [Compare supplier image matches at your planned order quantity](recipes/supplier-photo-compare-moq-unit-price.md)
+  - [Google Merchant Center: distinguish pack price from per-item price](recipes/google-merchant-multipack-vs-unit-price.md)
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
   - [Track coupon visibility separately from listed Amazon prices](recipes/amazon-coupon-vs-listed-price.md)
   - [Compare Amazon Featured Offers with delivered prices](recipes/amazon-featured-offer-vs-lowest-price.md)
