@@ -137,6 +137,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Trim WebVTT cues to the boundaries of a video clip](recipes/webvtt-trim-to-clip-boundaries.md)
   - [Inspect embedded MP4 subtitle tracks before retranscribing](recipes/ffmpeg-embedded-subtitles-before-asr.md)
   - [Trace a shifted WebVTT subtitle to its HLS timestamp map](recipes/hls-webvtt-timestamp-map.md)
+  - [Align live transcript timestamps with a screen recording](recipes/transcript-time-offset-to-recording.md)
   - [Add a missing subtitle cue without overwriting the original transcript](recipes/correct-missing-caption-without-overwriting-source.md)
   - [Choose a speaker-label workflow for mixed podcast audio or separate tracks](recipes/podcast-speaker-labels-mixed-audio-vs-tracks.md)
 
