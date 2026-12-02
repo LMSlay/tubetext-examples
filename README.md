@@ -155,6 +155,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
+  - [Verify the price card in a finished video ad before publishing](recipes/video-ad-visible-price-vs-transcript.md)
   Before running: review the [public output sample](https://apify.com/tubetext/video-ad-analyzer), then follow the [review-first creative brief walkthrough](https://dev.to/lmslay/turn-competitor-video-ads-into-an-original-creative-brief-with-source-links-27if).
   - [Analyze a fixed shortlist from a Meta Ad Library export](recipes/meta-ad-analyzer-fixed-shortlist.md)
   - [Decide whether a competitor ad tracker is worth paying for](recipes/meta-creative-swipe-file-vs-tracker.md)
