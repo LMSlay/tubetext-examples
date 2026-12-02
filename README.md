@@ -219,6 +219,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Resume a Steam review export without skipping a page](recipes/steam-review-cursor-resume.md)
   - [Compare Steam review score cohorts during an off-topic activity window](recipes/steam-review-off-topic-filter.md)
   - [Separate Steam purchase reviews from the free-copy disclosure](recipes/steam-review-purchase-vs-free-copy.md)
+  - [Separate a refunded Steam review from the game's refund rate](recipes/steam-review-refunded-vs-negative.md)
   - [Distinguish Steam Deck review cohorts from compatibility badges](recipes/steam-deck-review-filter-vs-compatibility.md)
   - [Check the Steam app ID before comparing Playtest feedback with public reviews](recipes/steam-playtest-vs-main-game-reviews.md)
 
