@@ -122,6 +122,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check why Apple Podcasts downloaded a different episode from the newest RSS item](recipes/apple-podcasts-follow-download-vs-rss-latest.md)
   - [Check duplicate audio URLs when an episode is missing in Apple Podcasts](recipes/apple-podcasts-duplicate-enclosure-url.md)
   - [Why YouTube's dubbed audio and transcript use different languages](recipes/youtube-auto-dub-caption-language.md)
+  - [Keep the original caption when a translation request fails](recipes/youtube-caption-translation-failure-vs-track-missing.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
   - [Check why YouTube viewers still see the old subtitles after a Studio edit](recipes/youtube-studio-draft-vs-public-caption.md)
   - [Use a YouTube SRT when CapCut Mobile has no subtitle import](recipes/capcut-mobile-youtube-srt-import.md)
