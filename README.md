@@ -161,6 +161,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 **Social, apps & trends**
 
 - [YouTube Channel Analytics](https://apify.com/tubetext/youtube-channel-analytics) – subscribers, recent video performance, Social Blade grade, ranks and estimated earnings
+  - [Interpret rounded YouTube subscriber counts before calculating growth](recipes/youtube-subscriber-rounding-vs-growth.md)
 - [Bilibili Scraper](https://apify.com/tubetext/bilibili-scraper) – Bilibili (B站) keyword search, popular board, top-100 ranking, video stats and creator (UP主) followers – no login
 - [China Trending Topics](https://apify.com/tubetext/china-trending-topics) – Douyin, Weibo, Baidu, Toutiao and Bilibili hot-search boards in one run, in English – plus an optional AI briefing on why topics trend
   - [Compare two Weibo hot-search exports](recipes/assets/weibo-rank-comparison/) (38-second fictional demo, captions, and transcript)
