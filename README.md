@@ -220,6 +220,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
   - [Check if a hotel price mismatch is actually a different itinerary](recipes/google-hotels-price-mismatch-vs-wrong-itinerary.md)
   - [Deduplicate properties across overlapping hotel searches](recipes/google-hotels-dedup-by-property-not-destination.md)
+  - [Compare public hotel rates without treating member rates as public](recipes/google-hotels-public-vs-member-rates.md)
 - [Taobao & Tmall Product Scraper](https://apify.com/tubetext/taobao-tmall-scraper) – Taobao/Tmall products by Chinese or English keyword, category or URL: CNY prices, shops and seller scores
   - [Shortlist Taobao products with an explicit free-shipping label](recipes/taobao-free-shipping-flag-vs-checkout.md)
   - [Separate verified Tmall listings from unknown platforms](recipes/taobao-verify-tmall-only-shortlist.md)
