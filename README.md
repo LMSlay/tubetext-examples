@@ -249,6 +249,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare local flight times and elapsed duration](recipes/google-flights-local-times-vs-duration.md)
   - [Compare one-way fares with the same checked bags](recipes/google-flights-compare-fares-with-bags.md)
   - [Compare self-transfer prices with through-ticket prices](recipes/google-flights-self-transfer-vs-through-ticket.md)
+  - [Count codeshares as one flight without discarding fare choices](recipes/google-flights-codeshare-vs-distinct-flight.md)
   - [Match the passenger count before comparing flight prices](recipes/google-flights-match-passenger-count.md)
   - [Separate airfare budget alerts from a historical baseline](recipes/google-flights-alert-threshold-vs-median.md)
   - [Verify the return flight behind a round-trip price alert](recipes/google-flights-verify-round-trip-return-pair.md)
