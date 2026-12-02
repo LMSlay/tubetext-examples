@@ -242,6 +242,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare Amazon Renewed offers within the same condition](recipes/amazon-renewed-asin-vs-condition.md)
   - [Compare Amazon Subscribe & Save with the one-time price](recipes/amazon-subscribe-save-vs-one-time-price.md)
   - [Compare Amazon Typical Price with its price-history graph](recipes/amazon-typical-price-vs-price-history.md)
+  - [Reconcile a receipt with a saved public offer](recipes/amazon-receipt-price-vs-offer-history.md)
   - [Check Amazon multipack unit prices without fetching every detail page](recipes/amazon-shortlist-details-unit-price-budget.md)
   - [Compare Amazon ratings without double-counting shared variant reviews](recipes/amazon-compare-same-variant-asin.md)
 - [idealo Price Scraper](https://apify.com/tubetext/idealo-price-scraper) – public merchant offer snapshots across six idealo markets
