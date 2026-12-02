@@ -193,6 +193,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare Google Play review samples across languages in one country](recipes/google-play-reviews-compare-languages-in-one-country.md)
   - [Measure visible Google Play replies without inventing response times](recipes/google-play-review-reply-coverage-vs-response-time.md)
   - [Choose Google Play's recent reviews API, monthly CSV or public competitor sample](recipes/google-play-review-api-vs-monthly-csv.md)
+  - [Follow the Google Play review page token, not the store rating count](recipes/google-play-reviews-next-page-vs-total-ratings.md)
   - [Separate the displayed app-store rating from a written-review sample](recipes/app-store-rating-vs-written-review-sample.md)
   - [Audit an App Store rating reset without losing older review evidence](recipes/apple-app-store-rating-reset-vs-written-reviews.md)
   - [Separate Apple app-version reviews from reviews written after a release](recipes/apple-app-store-reviews-version-vs-date.md)
