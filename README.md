@@ -211,6 +211,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 
 - [TikTok Shop Product Scraper](https://apify.com/tubetext/tiktok-shop-product-scraper) – US TikTok Shop prices, items sold, stock per SKU and shop stats
   - [Shortlist store listings before collecting SKU prices and stock](recipes/tiktok-shop-listing-cards-and-sku-snapshots.md)
+  - [Tell a TikTok Shop price-range change from a selected SKU price change](recipes/shop-price-range-vs-selected-variant.md)
   - [Distinguish a missing product row from an explicit out-of-stock result](recipes/product-stock-missing-row-vs-out-of-stock.md)
 - [AliExpress Search Scraper](https://apify.com/tubetext/aliexpress-search-scraper) – AliExpress search results by keyword: price, items sold, rating, shipping, badges
   - [Compare displayed sold labels without inferring daily orders](recipes/aliexpress-sold-count-lower-bound.md)
