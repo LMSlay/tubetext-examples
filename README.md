@@ -191,6 +191,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
   - [Budget Steam review exports separately from AI reports](recipes/steam-reviews-vs-ai-report-budget.md)
   - [Check an export before moving to Steam GetAppReviews](recipes/steam-reviews-api-migration-checklist.md)
+  - [Resume a Steam review export without skipping a page](recipes/steam-review-cursor-resume.md)
   - [Compare Steam review score cohorts during an off-topic activity window](recipes/steam-review-off-topic-filter.md)
   - [Separate Steam purchase reviews from the free-copy disclosure](recipes/steam-review-purchase-vs-free-copy.md)
   - [Check the Steam app ID before comparing Playtest feedback with public reviews](recipes/steam-playtest-vs-main-game-reviews.md)
