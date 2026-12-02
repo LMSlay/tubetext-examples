@@ -19,6 +19,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 
 ## Folders
 - [`python/`](python/) – minimal Python scripts using the official `apify-client`.
+  - [Check the output contract before replacing a Python transcript library with an API](recipes/python-package-release-vs-transcript-api-example.md)
 - [`recipes/`](recipes/) – multi-Actor pipelines (chain one Actor's dataset into another).
   - [Find the original Apify dataset when a Pipedream result has no inline output](recipes/pipedream-apify-empty-output-dataset.md)
   - [Recover the original Apify run after an MCP timeout](recipes/apify-mcp-recover-actor-run-after-timeout.md)
