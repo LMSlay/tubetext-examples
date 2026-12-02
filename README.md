@@ -110,6 +110,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell embedded podcast chapters, RSS chapter files, and transcript cues apart](recipes/podcast-chapters-vs-transcript-cues.md)
   - [Debug podcast transcript jumps during casting](recipes/podcast-transcript-seek-during-cast.md)
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
+  - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Separate podcast enclosure bytes from audio duration](recipes/podcast-rss-enclosure-bytes-vs-duration.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
