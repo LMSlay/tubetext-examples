@@ -76,6 +76,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare reported YouTube replies with replies actually exported](recipes/youtube-thread-reported-vs-exported-replies.md)
   - [Check whether a YouTube comment was edited or genuinely new](recipes/youtube-comment-edited-vs-new.md)
   - [Report comment mentions separately from replay peaks](recipes/report-comment-mentions-separately-from-replay-peaks.md)
+  - [Distinguish YouTube live chat replay from video comments](recipes/youtube-live-chat-replay-vs-video-comments.md)
   - [Give a transcript outline stable line references](recipes/transcript-outline-with-stable-line-references.md)
   - [Check missing rounds before reporting an esports comeback](recipes/esports-round-score-gaps-before-comeback-analysis.md)
   - [Get the transcript for a YouTube time range](recipes/youtube-share-timestamp-transcript-range.md)
