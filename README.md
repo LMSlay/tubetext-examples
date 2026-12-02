@@ -161,6 +161,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Screen a batch, then storyboard only the clips an editor needs](recipes/choose-video-breakdown-or-storyboard.md)
   - [Separate the platform sound label from the audible cue](recipes/video-breakdown-sound-label-vs-audible-track.md)
   - [Compare TikTok Top Ads for the same campaign objective](recipes/tiktok-top-ads-compare-one-objective.md)
+  - [Separate TikTok paid placements from creator disclosures](recipes/tiktok-commercial-library-ads-vs-other-content.md)
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
