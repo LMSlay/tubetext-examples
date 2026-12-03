@@ -163,6 +163,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check a YouTube URL alias before retrying an n8n transcript](recipes/n8n-check-youtube-input-result-links.md)
   - [Join n8n transcript results by video ID instead of row order](recipes/n8n-transcript-merge-item-linking.md)
   - [Separate n8n HTTP success from transcript delivery](recipes/n8n-transcript-http-status-vs-success.md)
+  - [Reconcile an Apify run before retrying a timed-out n8n request](recipes/n8n-apify-timeout-before-retry.md)
   - [Keep zero-row transcript diagnostics before n8n Split Out](recipes/n8n-apify-empty-array-before-split-out.md)
   - [Trim WebVTT cues to the boundaries of a video clip](recipes/webvtt-trim-to-clip-boundaries.md)
   - [Inspect embedded MP4 subtitle tracks before retranscribing](recipes/ffmpeg-embedded-subtitles-before-asr.md)
