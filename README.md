@@ -107,6 +107,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check SRT cue ends against the actual media duration](recipes/check-srt-cue-end-against-media-duration.md)
   - [Convert TTML frame offsets to SRT using the effective rate](recipes/ttml-frame-timecode-to-srt-milliseconds.md)
   - [Remap source subtitles after repeating or trimming a clip in Final Cut Pro](recipes/final-cut-remap-source-cues-after-recut.md)
+  - [Fix subtitle drift after speeding up idle time in a tutorial](recipes/remap-srt-after-speeding-up-tutorial-idle-time.md)
 - [Facebook Video Transcript](https://apify.com/tubetext/facebook-video-transcript) – public Facebook videos and Reels to text with Whisper AI
 - [X (Twitter) Video Transcript](https://apify.com/tubetext/twitter-x-video-transcript) – X/Twitter video posts to text with Whisper AI
 - [Bilibili Video Transcript](https://apify.com/tubetext/bilibili-video-transcript) – Bilibili (B站) videos to text with Whisper AI, plus optional English summaries
