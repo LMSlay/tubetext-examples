@@ -254,6 +254,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Normalize Google Shopping unit prices across different volume bases](recipes/google-shopping-normalize-volume-price.md)
   - [Check a Google Shopping sale window before flagging a price mismatch](recipes/google-merchant-sale-window-timezone.md)
   - [Separate an observed sale price from a Google Shopping badge](recipes/google-shopping-sale-price-vs-sale-badge.md)
+  - [Check whether a corrected Shopping price means the feed is fixed](recipes/google-merchant-automatic-update-vs-feed.md)
   - [Compare Google Shopping member-only and public prices](recipes/google-shopping-member-vs-public-price.md)
   - [Separate Google Shopping preorders from backorders](recipes/google-shopping-preorder-vs-backorder.md)
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
