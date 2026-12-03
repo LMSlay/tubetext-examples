@@ -105,6 +105,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Spot a transcript that looks complete but skips the middle](recipes/transcript-interior-coverage-gap.md)
   - [Fix an SRT import offset in Final Cut Pro](recipes/final-cut-pro-srt-relative-vs-absolute.md)
   - [Check SRT cue ends against the actual media duration](recipes/check-srt-cue-end-against-media-duration.md)
+  - [Convert TTML frame offsets to SRT using the effective rate](recipes/ttml-frame-timecode-to-srt-milliseconds.md)
   - [Remap source subtitles after repeating or trimming a clip in Final Cut Pro](recipes/final-cut-remap-source-cues-after-recut.md)
 - [Facebook Video Transcript](https://apify.com/tubetext/facebook-video-transcript) – public Facebook videos and Reels to text with Whisper AI
 - [X (Twitter) Video Transcript](https://apify.com/tubetext/twitter-x-video-transcript) – X/Twitter video posts to text with Whisper AI
