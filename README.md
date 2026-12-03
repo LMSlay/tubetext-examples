@@ -299,6 +299,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Verify an idealo delivery estimate before a fixed deadline](recipes/idealo-delivery-window-vs-order-cutoff.md)
   - [Estimate idealo costs per product and market rather than rows](recipes/idealo-estimate-product-market-checks.md)
   - [Match the exact idealo product variant before comparing country prices](recipes/idealo-compare-exact-variant-across-markets.md)
+  - [Tell a structured product offer from an aggregate price range](recipes/product-jsonld-offer-vs-aggregate-price.md)
 - [Gas Prices Scraper](https://apify.com/tubetext/gas-prices-scraper) – public station fuel-price observations in the US and Canada
   - [Compare station prices without mixing gallons, liters, or currencies](recipes/compare-us-canada-station-fuel-prices.md)
   - [Rank recent card-only fuel prices without using cash fallbacks](recipes/gas-prices-cash-vs-credit.md)
