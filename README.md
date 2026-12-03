@@ -243,6 +243,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Hotels Scraper](https://apify.com/tubetext/google-hotels-scraper) – hotel prices for any destination and dates, per booking site and as a 90-day price calendar
   - [Distinguish a rounded nightly rate from the displayed stay total](recipes/google-hotels-nightly-vs-stay-total.md)
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
+  - [Keep different rates for the same hotel room](recipes/hotel-room-type-vs-rate-plan.md)
   - [Check if a hotel price mismatch is actually a different itinerary](recipes/google-hotels-price-mismatch-vs-wrong-itinerary.md)
   - [Compare hotel offers with the same adult and child occupancy](recipes/google-hotels-child-ages-vs-guest-count.md)
   - [Deduplicate properties across overlapping hotel searches](recipes/google-hotels-dedup-by-property-not-destination.md)
