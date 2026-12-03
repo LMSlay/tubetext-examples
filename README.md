@@ -99,6 +99,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Troubleshoot Vimeo automatic captions in the wrong language](recipes/vimeo-auto-captions-wrong-language.md)
   - [Repair a missing transcript section without shifting later captions](recipes/repair-transcript-gap-with-source-time.md)
   - [Fix an SRT import offset in Final Cut Pro](recipes/final-cut-pro-srt-relative-vs-absolute.md)
+  - [Check SRT cue ends against the actual media duration](recipes/check-srt-cue-end-against-media-duration.md)
   - [Remap source subtitles after repeating or trimming a clip in Final Cut Pro](recipes/final-cut-remap-source-cues-after-recut.md)
 - [Facebook Video Transcript](https://apify.com/tubetext/facebook-video-transcript) – public Facebook videos and Reels to text with Whisper AI
 - [X (Twitter) Video Transcript](https://apify.com/tubetext/twitter-x-video-transcript) – X/Twitter video posts to text with Whisper AI
