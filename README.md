@@ -178,6 +178,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Analyze a fixed shortlist from a Meta Ad Library export](recipes/meta-ad-analyzer-fixed-shortlist.md)
   - [Decide whether a competitor ad tracker is worth paying for](recipes/meta-creative-swipe-file-vs-tracker.md)
   - [Track new Google Ads creative IDs separately from new videos](recipes/google-ads-video-vs-creative-ids.md)
+  - [Separate the Google Ads advertiser from the displayed payer](recipes/google-ads-advertiser-vs-payer.md)
 - [Meta Ad Library Video Ads](https://apify.com/tubetext/meta-ad-library-videos) – any brand's Facebook and Instagram video ads with video URL, ad copy, CTA and landing page
   - [Group ads by landing page without losing creative variants](recipes/meta-ad-library-landing-page-vs-creative.md)
   - [Check why an ad is missing from the next Ad Library export](recipes/meta-ad-library-missing-from-next-snapshot.md)
