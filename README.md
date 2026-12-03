@@ -282,6 +282,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Count codeshares as one flight without discarding fare choices](recipes/google-flights-codeshare-vs-distinct-flight.md)
   - [Compare the seller behind Best and Cheapest flight prices](recipes/google-flights-cheapest-tab-vs-seller-checkout.md)
   - [Match the passenger count before comparing flight prices](recipes/google-flights-match-passenger-count.md)
+  - [Distinguish an empty fare lookup from no flights](recipes/google-flights-empty-result-vs-no-flights.md)
   - [Separate airfare budget alerts from a historical baseline](recipes/google-flights-alert-threshold-vs-median.md)
   - [Compare Google Flights savings badges with absolute prices](recipes/google-flights-flight-deals-badge-vs-lowest-fare.md)
   - [Verify the return flight behind a round-trip price alert](recipes/google-flights-verify-round-trip-return-pair.md)
