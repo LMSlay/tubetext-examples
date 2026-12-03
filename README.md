@@ -88,6 +88,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [TikTok Transcript Scraper](https://apify.com/tubetext/tiktok-transcript) – TikTok captions plus Whisper AI, SRT and timestamps
   - [Keep TikTok video IDs intact when importing CSV into Excel](recipes/keep-tiktok-video-ids-as-text.md)
   - [Check whether a TikTok share link is a photo slideshow before retrying speech transcription](recipes/tiktok-photo-slideshow-vs-video-transcript.md)
+  - [Separate TikTok editor captions from speech and visual text in an export](recipes/tiktok-auto-captions-vs-creator-captions.md)
 - [Instagram Reels Transcript](https://apify.com/tubetext/instagram-reels-transcript) – reel links or @usernames to text with Whisper AI
   - [Distinguish Reel post captions, speech and on-screen text](recipes/instagram-reel-caption-vs-transcript.md)
   - [Choose a Reel embed or a speech transcript](recipes/instagram-reels-oembed-vs-transcript.md)
