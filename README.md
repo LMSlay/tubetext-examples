@@ -271,6 +271,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare Amazon ratings without double-counting shared variant reviews](recipes/amazon-compare-same-variant-asin.md)
 - [idealo Price Scraper](https://apify.com/tubetext/idealo-price-scraper) – public merchant offer snapshots across six idealo markets
   - [Compare offers by total including shipping](recipes/idealo-compare-price-including-shipping.md)
+  - [Separate replacement parts from complete products before comparing prices](recipes/shopping-replacement-part-vs-full-product.md)
   - [Verify an idealo delivery estimate before a fixed deadline](recipes/idealo-delivery-window-vs-order-cutoff.md)
   - [Estimate idealo costs per product and market rather than rows](recipes/idealo-estimate-product-market-checks.md)
   - [Match the exact idealo product variant before comparing country prices](recipes/idealo-compare-exact-variant-across-markets.md)
