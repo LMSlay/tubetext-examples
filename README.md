@@ -172,6 +172,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 
 - [Video Breakdown AI](https://apify.com/tubetext/video-breakdown-ai) – hook analysis, shot list, cut pacing, products shown and script of any TikTok, Reel or YouTube video
   - [Check whether an AI video breakdown covers the ending](recipes/check-video-analysis-ending.md)
+  - [Check preview coverage even after a successful FFmpeg job](recipes/video-preview-chunk-coverage-vs-exit-status.md)
   - [Check what a game trailer shows in its first five seconds](recipes/game-trailer-first-five-seconds-evidence.md)
   - [Why Vimeo review comments stay with the old version after a restore](recipes/vimeo-restored-version-timecodes.md)
   - [Compare a YouTube Shorts cover with the first playback seconds](recipes/youtube-shorts-cover-vs-opening-hook.md)
