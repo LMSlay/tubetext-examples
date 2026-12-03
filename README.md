@@ -214,6 +214,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate the displayed app-store rating from a written-review sample](recipes/app-store-rating-vs-written-review-sample.md)
   - [Audit an App Store rating reset without losing older review evidence](recipes/apple-app-store-rating-reset-vs-written-reviews.md)
   - [Separate Apple app-version reviews from reviews written after a release](recipes/apple-app-store-reviews-version-vs-date.md)
+  - [Compare App Store phased rollout with measured version usage](recipes/apple-phased-release-review-denominator.md)
   - [Monitor new app reviews separately from changes to older reviews](recipes/app-reviews-only-new-vs-reply-audit.md)
 - [Steam Reviews Scraper + AI Insights](https://apify.com/tubetext/steam-reviews-scraper) – public Steam review text and optional AI analysis
   - [Audit crash mentions before counting software bug reports](recipes/steam-review-crash-keyword-audit.md)
