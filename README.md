@@ -160,6 +160,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check whether an AI video breakdown covers the ending](recipes/check-video-analysis-ending.md)
   - [Why Vimeo review comments stay with the old version after a restore](recipes/vimeo-restored-version-timecodes.md)
   - [Compare a YouTube Shorts cover with the first playback seconds](recipes/youtube-shorts-cover-vs-opening-hook.md)
+  - [Choose a clickable route from a YouTube Short to a related tutorial](recipes/youtube-shorts-related-video-vs-description-links.md)
   - [Compare Shorts public views without mistaking them for engaged views](recipes/youtube-shorts-public-views-vs-engaged-views.md)
   - [Write a breakdown in English while retaining source-language offer evidence](recipes/video-breakdown-translate-analysis-retain-quotes.md)
   - [Estimate video breakdown batch cost before choosing a proxy mode](recipes/estimate-video-breakdown-batch-cost.md)
