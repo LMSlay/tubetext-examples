@@ -178,6 +178,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Read TikTok Top Ads’ 0–100 graph without comparing raw clicks](recipes/tiktok-top-ads-relative-performance.md)
   - [Separate TikTok paid placements from creator disclosures](recipes/tiktok-commercial-library-ads-vs-other-content.md)
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
+  - [Check cuts against actual frame times in variable-frame-rate footage](recipes/video-variable-frame-rate-shot-timestamps.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
