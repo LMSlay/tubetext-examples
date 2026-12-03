@@ -288,6 +288,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare self-transfer prices with through-ticket prices](recipes/google-flights-self-transfer-vs-through-ticket.md)
   - [Count codeshares as one flight without discarding fare choices](recipes/google-flights-codeshare-vs-distinct-flight.md)
   - [Compare the seller behind Best and Cheapest flight prices](recipes/google-flights-cheapest-tab-vs-seller-checkout.md)
+  - [Distinguish a 24-hour airfare hold from a cancellation refund](recipes/google-flights-24-hour-hold-vs-refund.md)
   - [Match the passenger count before comparing flight prices](recipes/google-flights-match-passenger-count.md)
   - [Distinguish an empty fare lookup from no flights](recipes/google-flights-empty-result-vs-no-flights.md)
   - [Separate airfare budget alerts from a historical baseline](recipes/google-flights-alert-threshold-vs-median.md)
