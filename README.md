@@ -242,6 +242,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate a refunded Steam review from the game's refund rate](recipes/steam-review-refunded-vs-negative.md)
   - [Distinguish Steam Deck review cohorts from compatibility badges](recipes/steam-deck-review-filter-vs-compatibility.md)
   - [Check the Steam app ID before comparing Playtest feedback with public reviews](recipes/steam-playtest-vs-main-game-reviews.md)
+  - [Keep archived demo reviews separate after a Steam store redirect](recipes/steam-demo-app-id-vs-base-game-reviews.md)
 
 **E-commerce & travel**
 
