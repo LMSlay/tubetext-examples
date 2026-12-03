@@ -73,6 +73,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Set a per-source limit and a run budget for channel captions](recipes/youtube-channel-caption-budget-vs-source-limit.md)
   - [Export a newly added subtitle language without redoing the channel](recipes/youtube-language-backfill-skip-seen.md)
   - [Match YouTube comment timestamps to caption cues before cutting highlights](recipes/youtube-comment-timecodes-to-caption-cues.md)
+  - [Fix video chapters drafted from transcript cues](recipes/youtube-chapters-vs-transcript-cues.md)
   - [Choose raw YouTube or TikTok comment rows vs an audience report](recipes/youtube-tiktok-comments-raw-vs-analysis.md)
   - [Tell YouTube Top comments apart from a most-liked export](recipes/youtube-comment-like-count-vs-helpful-sort.md)
   - [Compare reported YouTube replies with replies actually exported](recipes/youtube-thread-reported-vs-exported-replies.md)
