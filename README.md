@@ -275,6 +275,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare the seller behind Best and Cheapest flight prices](recipes/google-flights-cheapest-tab-vs-seller-checkout.md)
   - [Match the passenger count before comparing flight prices](recipes/google-flights-match-passenger-count.md)
   - [Separate airfare budget alerts from a historical baseline](recipes/google-flights-alert-threshold-vs-median.md)
+  - [Compare Google Flights savings badges with absolute prices](recipes/google-flights-flight-deals-badge-vs-lowest-fare.md)
   - [Verify the return flight behind a round-trip price alert](recipes/google-flights-verify-round-trip-return-pair.md)
   - [Tell Any dates alerts apart from fixed Google Flights quotes](recipes/google-flights-any-dates-vs-fixed-alert.md)
   - [Match the display currency and booking market before comparing fares](recipes/google-flights-currency-vs-booking-market.md)
