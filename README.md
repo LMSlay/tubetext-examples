@@ -274,6 +274,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Reconcile a receipt with a saved public offer](recipes/amazon-receipt-price-vs-offer-history.md)
   - [Check Amazon multipack unit prices without fetching every detail page](recipes/amazon-shortlist-details-unit-price-budget.md)
   - [Compare Amazon ratings without double-counting shared variant reviews](recipes/amazon-compare-same-variant-asin.md)
+  - [Keep Amazon rating counts separate from written complaint samples](recipes/amazon-rating-count-vs-written-review-coverage.md)
 - [idealo Price Scraper](https://apify.com/tubetext/idealo-price-scraper) – public merchant offer snapshots across six idealo markets
   - [Compare offers by total including shipping](recipes/idealo-compare-price-including-shipping.md)
   - [Separate replacement parts from complete products before comparing prices](recipes/shopping-replacement-part-vs-full-product.md)
