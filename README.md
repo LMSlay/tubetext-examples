@@ -156,6 +156,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Open the cited YouTube moment from a Dify answer](recipes/dify-open-cited-youtube-timestamp.md)
   - [Test whether Dify can retrieve the passage from an indexed transcript](recipes/dify-transcript-indexing-vs-retrieval-test.md)
   - [Distinguish growing captions from exact duplicate cues](recipes/youtube-rolling-captions-vs-exact-duplicates.md)
+  - [Make a readable WebVTT copy without inventing punctuation](recipes/webvtt-reading-copy-without-punctuation.md)
   - [Check a YouTube URL alias before retrying an n8n transcript](recipes/n8n-check-youtube-input-result-links.md)
   - [Join n8n transcript results by video ID instead of row order](recipes/n8n-transcript-merge-item-linking.md)
   - [Separate n8n HTTP success from transcript delivery](recipes/n8n-transcript-http-status-vs-success.md)
