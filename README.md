@@ -260,6 +260,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish a rounded nightly rate from the displayed stay total](recipes/google-hotels-nightly-vs-stay-total.md)
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
   - [Keep different rates for the same hotel room](recipes/hotel-room-type-vs-rate-plan.md)
+  - [Compare hotel breakfast coverage and per-meal cost](recipes/hotel-breakfast-property-amenity-vs-rate-inclusion.md)
   - [Check if a hotel price mismatch is actually a different itinerary](recipes/google-hotels-price-mismatch-vs-wrong-itinerary.md)
   - [Compare hotel offers with the same adult and child occupancy](recipes/google-hotels-child-ages-vs-guest-count.md)
   - [Deduplicate properties across overlapping hotel searches](recipes/google-hotels-dedup-by-property-not-destination.md)
