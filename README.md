@@ -244,6 +244,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate Early Access reviews from launch feedback](recipes/steam-review-early-access-vs-current-release.md)
   - [Separate Steam review language, developer replies, and score label locale](recipes/steam-review-language-vs-developer-reply.md)
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
+  - [Separate Steam helpfulness votes from the number of issue reports](recipes/steam-review-helpfulness-vs-issue-frequency.md)
   - [Budget Steam review exports separately from AI reports](recipes/steam-reviews-vs-ai-report-budget.md)
   - [Check an export before moving to Steam GetAppReviews](recipes/steam-reviews-api-migration-checklist.md)
   - [Set both Steam review date bounds before comparing releases](recipes/steam-review-date-range-needs-both-bounds.md)
