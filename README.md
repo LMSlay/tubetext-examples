@@ -89,6 +89,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep TikTok video IDs intact when importing CSV into Excel](recipes/keep-tiktok-video-ids-as-text.md)
   - [Check whether a TikTok share link is a photo slideshow before retrying speech transcription](recipes/tiktok-photo-slideshow-vs-video-transcript.md)
   - [Separate TikTok editor captions from speech and visual text in an export](recipes/tiktok-auto-captions-vs-creator-captions.md)
+  - [Keep TikTok Stitch transcripts separate from their original posts](recipes/tiktok-stitch-transcript-vs-original-video.md)
 - [Instagram Reels Transcript](https://apify.com/tubetext/instagram-reels-transcript) – reel links or @usernames to text with Whisper AI
   - [Distinguish Reel post captions, speech and on-screen text](recipes/instagram-reel-caption-vs-transcript.md)
   - [Choose a Reel embed or a speech transcript](recipes/instagram-reels-oembed-vs-transcript.md)
