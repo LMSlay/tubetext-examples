@@ -188,6 +188,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate TikTok paid placements from creator disclosures](recipes/tiktok-commercial-library-ads-vs-other-content.md)
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
   - [Check cuts against actual frame times in variable-frame-rate footage](recipes/video-variable-frame-rate-shot-timestamps.md)
+  - [Map a source shot timestamp to each placement in an edit](recipes/video-shot-source-vs-edit-timeline-timecode.md)
   - [Check stored MP4 dimensions against visible orientation](recipes/video-rotation-metadata-vs-visible-orientation.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
