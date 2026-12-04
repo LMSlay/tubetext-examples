@@ -318,6 +318,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
   - [Track coupon visibility separately from listed Amazon prices](recipes/amazon-coupon-vs-listed-price.md)
   - [Compare Amazon Featured Offers with delivered prices](recipes/amazon-featured-offer-vs-lowest-price.md)
+  - [Distinguish an Amazon seller from the offer's shipper](recipes/amazon-sold-by-vs-ships-from.md)
   - [Compare the price of the exact Amazon child ASIN](recipes/amazon-parent-asin-vs-buyable-variant-price.md)
   - [Separate Amazon niche demand from a current ASIN price](recipes/amazon-niche-demand-vs-asin-offer-snapshot.md)
   - [Compare Amazon Renewed offers within the same condition](recipes/amazon-renewed-asin-vs-condition.md)
