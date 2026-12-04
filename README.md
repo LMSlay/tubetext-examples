@@ -242,6 +242,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Follow the Google Play review page token, not the store rating count](recipes/google-play-reviews-next-page-vs-total-ratings.md)
   - [Decode Play Console CSVs without losing replies or non-English text](recipes/google-play-review-csv-reply-encoding.md)
   - [Separate the displayed app-store rating from a written-review sample](recipes/app-store-rating-vs-written-review-sample.md)
+  - [Separate Google Play review flow completion from submitted reviews](recipes/google-play-review-flow-completed-vs-submitted.md)
   - [Audit an App Store rating reset without losing older review evidence](recipes/apple-app-store-rating-reset-vs-written-reviews.md)
   - [Distinguish a pending App Store reply from a visible one](recipes/apple-review-reply-pending-vs-public.md)
   - [Separate Apple app-version reviews from reviews written after a release](recipes/apple-app-store-reviews-version-vs-date.md)
