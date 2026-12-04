@@ -356,6 +356,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Flights Scraper](https://apify.com/tubetext/google-flights-scraper) – flight prices for any route, a cheapest-day calendar and low/typical/high price insights
   - [Compare local flight times and elapsed duration](recipes/google-flights-local-times-vs-duration.md)
   - [Compare nearby-airport fares with ground transfer cost](recipes/google-flights-airport-vs-city-transfer-cost.md)
+  - [Compare flight emissions without ranking the route-relative labels](recipes/google-flights-relative-emissions-vs-kg.md)
   - [Compare one-way fares with the same checked bags](recipes/google-flights-compare-fares-with-bags.md)
   - [Compare self-transfer prices with through-ticket prices](recipes/google-flights-self-transfer-vs-through-ticket.md)
   - [Count codeshares as one flight without discarding fare choices](recipes/google-flights-codeshare-vs-distinct-flight.md)
