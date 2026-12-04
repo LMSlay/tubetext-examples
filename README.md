@@ -132,6 +132,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Verify a spoken number before copying it from a transcript](recipes/verify-spoken-numbers-against-timed-transcript.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Separate podcast enclosure bytes from audio duration](recipes/podcast-rss-enclosure-bytes-vs-duration.md)
+  - [Check the ETag before resuming a podcast audio download](recipes/podcast-audio-resume-changed-etag.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
   - [Reuse a matching transcript after moving a podcast to a new host](recipes/podcast-host-migration-deduplicate-episodes.md)
   - [Tell a podcast RSS GUID apart from its page and audio links](recipes/podcast-rss-guid-vs-episode-link.md)
