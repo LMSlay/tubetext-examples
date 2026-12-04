@@ -150,6 +150,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep the original caption when a translation request fails](recipes/youtube-caption-translation-failure-vs-track-missing.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
   - [Check why YouTube viewers still see the old subtitles after a Studio edit](recipes/youtube-studio-draft-vs-public-caption.md)
+  - [Check old transcript timestamps after trimming a YouTube video without changing its URL](recipes/youtube-studio-trim-same-url-transcript-timestamps.md)
   - [Use a YouTube SRT when CapCut Mobile has no subtitle import](recipes/capcut-mobile-youtube-srt-import.md)
 - [YouTube caption API 403: distinguish download access from missing subtitles](recipes/youtube-caption-api-permission-vs-missing.md)
 - [Fix a YouTube caption update targeting an automatic track](recipes/youtube-asr-caption-replace-vs-manual-track.md)
