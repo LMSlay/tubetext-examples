@@ -148,6 +148,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check why YouTube viewers still see the old subtitles after a Studio edit](recipes/youtube-studio-draft-vs-public-caption.md)
   - [Use a YouTube SRT when CapCut Mobile has no subtitle import](recipes/capcut-mobile-youtube-srt-import.md)
 - [YouTube caption API 403: distinguish download access from missing subtitles](recipes/youtube-caption-api-permission-vs-missing.md)
+- [Fix a YouTube caption update targeting an automatic track](recipes/youtube-asr-caption-replace-vs-manual-track.md)
   - [Find a spoken phrase within an Apple Podcasts show](recipes/apple-podcasts-search-in-show.md)
   - [Correct one guest name in an Apple Podcasts transcript](recipes/apple-podcasts-search-in-show-missing-guest-name.md)
   - [Troubleshoot a missing Apple Podcasts transcript](recipes/apple-podcasts-transcript-not-showing.md)
