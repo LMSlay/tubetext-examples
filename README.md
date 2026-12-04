@@ -33,6 +33,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Count source dataset items before expanding subtitle rows](recipes/apify-transcript-dataset-pagination-vs-export-rows.md)
   - [Read a saved Apify CSV in pandas without losing literal NA or source IDs](recipes/apify-saved-csv-pandas-literal-na.md)
   - [Keep subtitle offsets sortable in a spreadsheet](recipes/subtitle-csv-spreadsheet-timecode-vs-seconds.md)
+  - [Flag a subtitle that parses correctly but is too fast to read](recipes/subtitle-reading-speed-vs-valid-timecodes.md)
   - [Retrieve saved subtitle fields without loading the full transcript into chat](recipes/apify-read-existing-subtitles-without-full-transcript.md)
   - [Check why a VS Code Copilot session cannot see a configured MCP tool](recipes/vscode-copilot-mcp-configured-but-tools-missing.md)
 - [`n8n/`](n8n/) – importable n8n workflows (HTTP Request node, no community nodes needed).
