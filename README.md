@@ -68,6 +68,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell a transcript summary from a title-and-description preview](recipes/youtube-summary-captions-vs-metadata.md)
   - [Budget YouTube caption quota and shortlist videos before transcription](recipes/youtube-caption-quota-shortlist.md)
   - [Keep the original YouTube caption download before making an SRT](recipes/youtube-caption-download-source-format-vs-converted.md)
+  - [Check WebVTT cue placement after conversion to SRT](recipes/webvtt-cue-position-vs-srt.md)
   - [Remove caption overlap without filling silent gaps](recipes/youtube-caption-overlap-without-filling-gaps.md)
   - [Avoid dropping 61–180 second YouTube Shorts from a channel inventory](recipes/youtube-shorts-three-minute-filter.md)
   - [Budget caption lookups separately from delivered transcripts](recipes/youtube-caption-lookup-vs-delivery-cost.md)
