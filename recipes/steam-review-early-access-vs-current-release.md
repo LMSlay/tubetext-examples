@@ -1,6 +1,6 @@
 # Separate Steam Early Access reviews from release feedback
 
-An older review can be edited after a game leaves Early Access. That does not make it a newly created release review. [Steamworks GetAppReviews](https://partner.steamgames.com/doc/webapi/IUserReviewsService?l=english) documents separate creation and update timestamps, plus `written_during_early_access` for when the review was written.
+An older review can be edited after a game leaves Early Access. That does not make it a newly created release review. [Steamworks GetAppReviews](https://partner.steamgames.com/doc/webapi/IUserReviewsService?l=english) documents separate creation and update timestamps, plus `written_during_early_access` for Early Access. [Valve's review guide](https://partner.steamgames.com/doc/store/reviews) notes that the Early Access label is removed when a player updates their review after the game leaves Early Access. For a repeat export, see [how to compare old and new snapshots](steam-early-access-flag-after-review-edit.md).
 
 ### Build the cohort before counting complaints
 
@@ -8,7 +8,7 @@ Fictional game released on June 10 at 17:00 UTC. These rows show how to label re
 
 | Review | Created (UTC) | Last updated (UTC) | Early Access flag | Cohort |
 | --- | --- | --- | --- | --- |
-| A | June 7, 09:00 | June 11, 08:20 | true | Early Access; edited after release |
+| A | June 7, 09:00 | June 11, 08:20 | false now; true in saved June 9 snapshot | Originally Early Access; edited after release |
 | B | June 10, 21:00 | June 10, 21:00 | false | Created after release |
 | C | June 9, 15:00 | June 9, 15:00 | not present | Before release; Early Access status unknown |
 
