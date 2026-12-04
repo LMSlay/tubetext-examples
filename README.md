@@ -270,6 +270,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Hotels Scraper](https://apify.com/tubetext/google-hotels-scraper) – hotel prices for any destination and dates, per booking site and as a 90-day price calendar
   - [Distinguish a rounded nightly rate from the displayed stay total](recipes/google-hotels-nightly-vs-stay-total.md)
   - [Compare a hotel stay total with what you pay today](recipes/hotel-pay-now-vs-pay-at-property.md)
+  - [Check the currency you'll be charged for a hotel stay](recipes/hotel-display-currency-vs-charge-currency.md)
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
   - [Keep different rates for the same hotel room](recipes/hotel-room-type-vs-rate-plan.md)
   - [Compare hotel breakfast coverage and per-meal cost](recipes/hotel-breakfast-property-amenity-vs-rate-inclusion.md)
