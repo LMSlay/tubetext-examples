@@ -23,6 +23,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 - [`recipes/`](recipes/) – multi-Actor pipelines (chain one Actor's dataset into another).
   - [Find the original Apify dataset when a Pipedream result has no inline output](recipes/pipedream-apify-empty-output-dataset.md)
   - [Recover the original Apify run after an MCP timeout](recipes/apify-mcp-recover-actor-run-after-timeout.md)
+  - [Reconcile a repeated Apify pay-per-event response](recipes/apify-ppe-retry-count-vs-posted-events.md)
   - [Check a Substack research archive before restarting an unfinished export](recipes/substack-archive-recover-unfinished-export.md)
   - [Choose a Substack post catalog or a source-linked research archive](recipes/substack-catalog-vs-source-linked-packs.md)
   - [Verify a public Substack post missing from the publication archive](recipes/substack-public-post-missing-from-archive.md)
