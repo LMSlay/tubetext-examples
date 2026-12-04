@@ -250,6 +250,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate edited Google Play reviews from newly observed reviews](recipes/google-play-review-edits-vs-new-review-count.md)
   - [Group Google Play reviews by app version, not just review date](recipes/google-play-review-version-vs-release-date.md)
   - [Triage crash reviews against the right Android vitals cohort](recipes/google-play-crash-reviews-vs-android-vitals.md)
+  - [Check review device evidence separately from current Play install eligibility](recipes/google-play-review-device-vs-install-eligibility.md)
   - [Separate Google Play testing feedback from public reviews](recipes/google-play-beta-feedback-vs-public-reviews.md)
   - [Preserve the original text when translating Google Play reviews](recipes/google-play-review-original-text-vs-translation.md)
   - [Compare Google Play review samples across languages in one country](recipes/google-play-reviews-compare-languages-in-one-country.md)
