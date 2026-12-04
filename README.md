@@ -128,6 +128,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
   - [Distinguish a podcast source article from its spoken transcript](recipes/podcast-article-vs-spoken-transcript.md)
+  - [Verify a spoken number before copying it from a transcript](recipes/verify-spoken-numbers-against-timed-transcript.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Separate podcast enclosure bytes from audio duration](recipes/podcast-rss-enclosure-bytes-vs-duration.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
