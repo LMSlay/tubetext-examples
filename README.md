@@ -29,6 +29,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Verify a public Substack post missing from the publication archive](recipes/substack-public-post-missing-from-archive.md)
   - [Distinguish a Substack topic tag page from archive coverage](recipes/substack-publication-tags-vs-full-archive.md)
   - [Verify a Substack quote when the email and edited web post disagree](recipes/substack-email-vs-edited-web-version.md)
+  - [Check whether a public Substack fold survives an article export](recipes/substack-collapsible-block-vs-email-preview.md)
   - [Move your own Substack to Blot without publishing paid posts](recipes/substack-to-blot-migration-vs-public-research.md)
   - [Count source dataset items before expanding subtitle rows](recipes/apify-transcript-dataset-pagination-vs-export-rows.md)
   - [Read a saved Apify CSV in pandas without losing literal NA or source IDs](recipes/apify-saved-csv-pandas-literal-na.md)
