@@ -59,6 +59,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish YouTube playlist additions from video release dates](recipes/youtube-playlist-added-date-vs-video-published-date.md)
   - [Map exported playlist transcripts by stable video ID](recipes/youtube-playlist-transcript-keyed-by-video-id.md)
   - [Decide whether a YouTube watch link means one video or a whole playlist](recipes/youtube-watch-url-video-vs-playlist-scope.md)
+  - [Tell an Apify Actor 404 apart from a missing YouTube transcript](recipes/apify-actor-404-vs-missing-video-transcript.md)
   - [YouTube livestreams: scheduled start vs actual start](recipes/youtube-live-scheduled-vs-actual-start.md)
   - [Why YouTube live captions differ from a replay transcript](recipes/youtube-live-captions-vs-replay-transcript.md)
   - [Set the caption language in a YouTube embed before exporting subtitles](recipes/youtube-embed-caption-language-vs-export.md)
