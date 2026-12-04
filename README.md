@@ -189,6 +189,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 
 - [Video Breakdown AI](https://apify.com/tubetext/video-breakdown-ai) – hook analysis, shot list, cut pacing, products shown and script of any TikTok, Reel or YouTube video
   - [Check whether an AI video breakdown covers the ending](recipes/check-video-analysis-ending.md)
+  - [Separate YouTube's paid-promotion label from the actual sponsor segment](recipes/youtube-paid-promotion-label-vs-sponsor-segment.md)
   - [Keep TTS performance directions separate from spoken transcript text](recipes/tts-performance-directions-vs-spoken-transcript.md)
   - [Compare YouTube thumbnail CTR with watch time in A/B tests](recipes/youtube-thumbnail-ctr-vs-watch-time-ab-test.md)
   - [Check preview coverage even after a successful FFmpeg job](recipes/video-preview-chunk-coverage-vs-exit-status.md)
