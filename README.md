@@ -249,6 +249,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Google Play Reviews + AI Insights](https://apify.com/tubetext/google-play-reviews-ai) – Android app reviews by star rating, country and language, plus an AI report of complaints and praise
   - [Compare Google Play complaint samples when exports hit a limit](recipes/compare-capped-google-play-review-samples.md)
   - [Distinguish an app review export count from the AI report sample](recipes/app-reviews-ai-report-sample-vs-export.md)
+  - [Treat missing App Store detailed analytics rows as unknown, not zero](recipes/app-store-analytics-detailed-missing-vs-zero.md)
   - [Separate edited Google Play reviews from newly observed reviews](recipes/google-play-review-edits-vs-new-review-count.md)
   - [Group Google Play reviews by app version, not just review date](recipes/google-play-review-version-vs-release-date.md)
   - [Triage crash reviews against the right Android vitals cohort](recipes/google-play-crash-reviews-vs-android-vitals.md)
