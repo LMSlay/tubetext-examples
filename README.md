@@ -163,6 +163,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Find a spoken phrase within an Apple Podcasts show](recipes/apple-podcasts-search-in-show.md)
   - [Correct one guest name in an Apple Podcasts transcript](recipes/apple-podcasts-search-in-show-missing-guest-name.md)
   - [Troubleshoot a missing Apple Podcasts transcript](recipes/apple-podcasts-transcript-not-showing.md)
+  - [Check an episode's Apple Podcasts explicit label before redoing a transcript](recipes/apple-podcast-episode-explicit-flag-vs-transcript.md)
   - [Select the full podcast episode rather than its trailer or bonus](recipes/podcast-full-episode-vs-trailer.md)
   - [Estimate podcast transcription cost using all charged events](recipes/podcast-transcript-estimate-processed-minutes.md)
   - [Reuse the original transcript when redoing cleanup](recipes/reuse-transcript-for-cleanup-without-retranscribing.md)
