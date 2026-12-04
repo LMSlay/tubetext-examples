@@ -289,6 +289,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check which Shopping items count toward a promotion](recipes/google-shopping-promotion-eligible-items.md)
   - [Check whether a corrected Shopping price means the feed is fixed](recipes/google-merchant-automatic-update-vs-feed.md)
   - [Compare Google Shopping member-only and public prices](recipes/google-shopping-member-vs-public-price.md)
+  - [Check the return policy for the exact Google Shopping offer](recipes/google-shopping-return-policy-vs-store-default.md)
   - [Separate Google Shopping preorders from backorders](recipes/google-shopping-preorder-vs-backorder.md)
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
   - [Track coupon visibility separately from listed Amazon prices](recipes/amazon-coupon-vs-listed-price.md)
