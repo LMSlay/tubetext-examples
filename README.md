@@ -252,6 +252,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Segment Steam reviews by hours played when written](recipes/steam-review-playtime-cohorts.md)
   - [Separate new Steam reviews from edits to old reviews](recipes/steam-review-edits-vs-new-reviews.md)
   - [Separate Early Access reviews from launch feedback](recipes/steam-review-early-access-vs-current-release.md)
+  - [Track Steam Early Access flag changes after a review edit](recipes/steam-early-access-flag-after-review-edit.md)
   - [Separate Steam review language, developer replies, and score label locale](recipes/steam-review-language-vs-developer-reply.md)
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
   - [Separate Steam helpfulness votes from the number of issue reports](recipes/steam-review-helpfulness-vs-issue-frequency.md)
