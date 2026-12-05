@@ -218,6 +218,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Estimate video breakdown batch cost before choosing a proxy mode](recipes/estimate-video-breakdown-batch-cost.md)
   - [Screen a batch, then storyboard only the clips an editor needs](recipes/choose-video-breakdown-or-storyboard.md)
   - [Check whether video captions omit essential visual information](recipes/video-descriptive-transcript-vs-captions.md)
+  - [Keep player captions when adding a collapsible transcript](recipes/collapsible-video-transcript-vs-caption-file.md)
   - [Write and verify timed text for a silent release demo](recipes/silent-release-demo-notes-vs-timed-text.md)
   - [Separate a product shown in a video from its YouTube Shopping tag](recipes/youtube-shopping-tag-vs-video-product.md)
   - [Separate the platform sound label from the audible cue](recipes/video-breakdown-sound-label-vs-audible-track.md)
