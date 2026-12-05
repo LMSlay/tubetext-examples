@@ -152,6 +152,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
   - [Distinguish a podcast source article from its spoken transcript](recipes/podcast-article-vs-spoken-transcript.md)
   - [Verify a spoken number before copying it from a transcript](recipes/verify-spoken-numbers-against-timed-transcript.md)
+  - [Compare transcript versions against the same corrected reference](recipes/transcript-model-benchmark-frozen-corrections.md)
   - [Check the lesson recording against the correct handout page](recipes/lesson-recording-quote-vs-handout-page.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Separate podcast enclosure bytes from audio duration](recipes/podcast-rss-enclosure-bytes-vs-duration.md)
