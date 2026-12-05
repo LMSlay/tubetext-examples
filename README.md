@@ -163,6 +163,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check why Apple Podcasts downloaded a different episode from the newest RSS item](recipes/apple-podcasts-follow-download-vs-rss-latest.md)
   - [Check duplicate audio URLs when an episode is missing in Apple Podcasts](recipes/apple-podcasts-duplicate-enclosure-url.md)
   - [Why YouTube's dubbed audio and transcript use different languages](recipes/youtube-auto-dub-caption-language.md)
+  - [Replace one YouTube dub without reuploading the video](recipes/youtube-replace-dub-audio-without-replacing-video.md)
   - [Separate YouTube audio-language watch time from subtitle usage](recipes/youtube-audio-language-vs-subtitle-analytics.md)
   - [Keep the original caption when a translation request fails](recipes/youtube-caption-translation-failure-vs-track-missing.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
