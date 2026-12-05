@@ -249,6 +249,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
+  - [Record a spoken video claim and its on-screen limit separately](recipes/video-claim-vs-on-screen-qualification.md)
   - [Verify the price card in a finished video ad before publishing](recipes/video-ad-visible-price-vs-transcript.md)
   - [Check in-feed safe zones even when the video size is correct](recipes/tiktok-ad-safe-zone-vs-video-dimensions.md)
   - [Separate TikTok Spark post engagement from paid campaign results](recipes/tiktok-spark-post-engagement-vs-paid-results.md)
