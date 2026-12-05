@@ -189,6 +189,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Troubleshoot a missing Apple Podcasts transcript](recipes/apple-podcasts-transcript-not-showing.md)
   - [Check an episode's Apple Podcasts explicit label before redoing a transcript](recipes/apple-podcast-episode-explicit-flag-vs-transcript.md)
   - [Select the full podcast episode rather than its trailer or bonus](recipes/podcast-full-episode-vs-trailer.md)
+  - [Check whether an RSS migration dropped podcast episode types](recipes/podcast-rss-episode-type-vs-transcript.md)
   - [Estimate podcast transcription cost using all charged events](recipes/podcast-transcript-estimate-processed-minutes.md)
   - [Compare podcast transcript lookup versus audio transcription costs](recipes/podcast-transcript-lookup-vs-generation-cost.md)
   - [Reuse the original transcript when redoing cleanup](recipes/reuse-transcript-for-cleanup-without-retranscribing.md)
