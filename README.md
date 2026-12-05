@@ -81,6 +81,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Remove caption overlap without filling silent gaps](recipes/youtube-caption-overlap-without-filling-gaps.md)
   - [Avoid dropping 61–180 second YouTube Shorts from a channel inventory](recipes/youtube-shorts-three-minute-filter.md)
   - [Budget caption lookups separately from delivered transcripts](recipes/youtube-caption-lookup-vs-delivery-cost.md)
+  - [Benchmark local and hosted transcription only after checking existing captions](recipes/youtube-caption-first-local-vs-cloud-audio.md)
   - [Compare monthly caption credits by usable timed output](recipes/youtube-caption-subscription-credit-budget.md)
   - [Set a per-source limit and a run budget for channel captions](recipes/youtube-channel-caption-budget-vs-source-limit.md)
   - [Export a newly added subtitle language without redoing the channel](recipes/youtube-language-backfill-skip-seen.md)
