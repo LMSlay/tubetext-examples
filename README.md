@@ -73,6 +73,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Set the caption language in a YouTube embed before exporting subtitles](recipes/youtube-embed-caption-language-vs-export.md)
   - [Why Chrome shows captions when YouTube has no transcript](recipes/chrome-live-caption-not-youtube-transcript.md)
   - [Identify masked words in YouTube auto-caption exports](recipes/youtube-caption-masked-words.md)
+  - [Check why AI fallback does not replace bad existing YouTube captions](recipes/youtube-auto-caption-quality-vs-fallback.md)
   - [Tell a transcript summary from a title-and-description preview](recipes/youtube-summary-captions-vs-metadata.md)
   - [Budget YouTube caption quota and shortlist videos before transcription](recipes/youtube-caption-quota-shortlist.md)
   - [Keep the original YouTube caption download before making an SRT](recipes/youtube-caption-download-source-format-vs-converted.md)
