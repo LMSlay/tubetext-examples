@@ -192,6 +192,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Test whether Dify can retrieve the passage from an indexed transcript](recipes/dify-transcript-indexing-vs-retrieval-test.md)
   - [Distinguish growing captions from exact duplicate cues](recipes/youtube-rolling-captions-vs-exact-duplicates.md)
   - [Make a readable WebVTT copy without inventing punctuation](recipes/webvtt-reading-copy-without-punctuation.md)
+  - [Keep recurring terms consistent across subtitle translation batches](recipes/subtitle-glossary-consistency-across-batches.md)
   - [Check which WebVTT timestamps survive an SRT export](recipes/webvtt-inline-timestamps-vs-srt.md)
   - [Check a YouTube URL alias before retrying an n8n transcript](recipes/n8n-check-youtube-input-result-links.md)
   - [Join n8n transcript results by video ID instead of row order](recipes/n8n-transcript-merge-item-linking.md)
