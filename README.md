@@ -255,6 +255,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
   - [Check cuts against actual frame times in variable-frame-rate footage](recipes/video-variable-frame-rate-shot-timestamps.md)
   - [Verify a short on-screen overlay before saying it never appeared](recipes/video-breakdown-brief-overlay-frame-sampling.md)
+  - [Separate YouTube thumbnail copy from timestamped video evidence](recipes/youtube-thumbnail-vs-timestamp-evidence.md)
   - [Map a source shot timestamp to each placement in an edit](recipes/video-shot-source-vs-edit-timeline-timecode.md)
   - [Check stored MP4 dimensions against visible orientation](recipes/video-rotation-metadata-vs-visible-orientation.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
