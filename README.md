@@ -81,6 +81,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep the original YouTube caption download before making an SRT](recipes/youtube-caption-download-source-format-vs-converted.md)
   - [Separate auto-synced subtitle timing from speech-generated caption text](recipes/youtube-caption-timing-vs-text-origin.md)
   - [Separate a listed YouTube caption track from permission to download it](recipes/youtube-caption-list-vs-download-permission.md)
+  - [Check whether a processed YouTube caption track is still a draft](recipes/youtube-caption-draft-vs-published.md)
   - [Check WebVTT cue placement after conversion to SRT](recipes/webvtt-cue-position-vs-srt.md)
   - [Remove caption overlap without filling silent gaps](recipes/youtube-caption-overlap-without-filling-gaps.md)
   - [Avoid dropping 61–180 second YouTube Shorts from a channel inventory](recipes/youtube-shorts-three-minute-filter.md)
