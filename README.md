@@ -98,6 +98,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check missing rounds before reporting an esports comeback](recipes/esports-round-score-gaps-before-comeback-analysis.md)
   - [Get the transcript for a YouTube time range](recipes/youtube-share-timestamp-transcript-range.md)
   - [Check whether subtitles are embedded in an MP4 or saved next to it](recipes/check-embedded-vs-sidecar-subtitles.md)
+  - [Diagnose an embedded MKV subtitle track that does not display](recipes/mkv-subtitle-track-vs-player-rendering.md)
   - [中文字幕导出卡住时，先查字体再决定是否重转录](recipes/cjk-srt-font-rendering-before-retranscribing.md)
 - [TikTok Transcript Scraper](https://apify.com/tubetext/tiktok-transcript) – TikTok captions plus Whisper AI, SRT and timestamps
   - [Keep TikTok video IDs intact when importing CSV into Excel](recipes/keep-tiktok-video-ids-as-text.md)
