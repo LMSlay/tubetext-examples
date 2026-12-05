@@ -229,6 +229,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check whether video captions omit essential visual information](recipes/video-descriptive-transcript-vs-captions.md)
   - [Keep player captions when adding a collapsible transcript](recipes/collapsible-video-transcript-vs-caption-file.md)
   - [Write and verify timed text for a silent release demo](recipes/silent-release-demo-notes-vs-timed-text.md)
+  - [Verify whether a video has a spoken hook or only an audio track](recipes/video-audio-track-vs-verified-dialogue.md)
   - [Separate a product shown in a video from its YouTube Shopping tag](recipes/youtube-shopping-tag-vs-video-product.md)
   - [Separate the platform sound label from the audible cue](recipes/video-breakdown-sound-label-vs-audible-track.md)
   - [Compare TikTok Top Ads for the same campaign objective](recipes/tiktok-top-ads-compare-one-objective.md)
