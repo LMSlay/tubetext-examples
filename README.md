@@ -138,6 +138,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Share a verified Spotify podcast quote: tracking link versus timestamped player](recipes/spotify-podcast-quote-share-link-vs-embed.md)
   - [Check if a corrected Spotify transcript is distributed through RSS](recipes/spotify-transcript-visible-vs-rss-distribution.md)
   - [Tell embedded podcast chapters, RSS chapter files, and transcript cues apart](recipes/podcast-chapters-vs-transcript-cues.md)
+  - [Check why chapter edits have not appeared in Apple Podcasts](recipes/apple-podcasts-chapter-refresh-vs-generation.md)
   - [Publish an Apple Podcasts timed link separately from a transcript cue](recipes/apple-podcasts-timed-links-vs-transcript.md)
   - [Fix a Spotify chapter title without mistaking it for a discovery hook](recipes/spotify-chapter-hooks-vs-chapter-titles.md)
   - [Distinguish EPUB Media Overlays from timed transcripts](recipes/epub-media-overlay-vs-audiobook-transcript.md)
