@@ -133,6 +133,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Podcast Transcript](https://apify.com/tubetext/podcast-transcript) – podcast RSS feeds and Apple Podcasts episodes to text with Whisper AI
   - [Keep long podcast transcripts from disappearing in spreadsheets](recipes/podcast-transcript-spreadsheet-cell-limits.md)
   - [Keep podcast passage IDs in a reading copy and resolve playback times on demand](recipes/podcast-segment-ids-vs-playback-timestamps.md)
+  - [Keep podcast transcription language separate from translated notes](recipes/podcast-transcript-language-vs-translated-notes.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
   - [Check Apple Podcasts timestamps in both free and subscriber audio](recipes/apple-podcasts-free-vs-subscriber-audio-timestamps.md)
   - [Share a verified Spotify podcast quote: tracking link versus timestamped player](recipes/spotify-podcast-quote-share-link-vs-embed.md)
