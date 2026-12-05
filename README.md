@@ -155,6 +155,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish EPUB Media Overlays from timed transcripts](recipes/epub-media-overlay-vs-audiobook-transcript.md)
   - [Debug podcast transcript jumps during casting](recipes/podcast-transcript-seek-during-cast.md)
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
+  - [Check that a podcast captions link actually contains timecodes](recipes/podcast-rss-text-vs-timed-transcript.md)
   - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
   - [Distinguish a podcast source article from its spoken transcript](recipes/podcast-article-vs-spoken-transcript.md)
