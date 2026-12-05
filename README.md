@@ -219,6 +219,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Why Vimeo review comments stay with the old version after a restore](recipes/vimeo-restored-version-timecodes.md)
   - [Compare a YouTube Shorts cover with the first playback seconds](recipes/youtube-shorts-cover-vs-opening-hook.md)
   - [Check whether the spoken hook survives the final trim](recipes/video-hook-quote-after-trim.md)
+  - [Hand off a video highlight with source and edit timestamps](recipes/shortlist-video-clips-before-export.md)
   - [Choose a clickable route from a YouTube Short to a related tutorial](recipes/youtube-shorts-related-video-vs-description-links.md)
   - [Compare Shorts public views without mistaking them for engaged views](recipes/youtube-shorts-public-views-vs-engaged-views.md)
   - [Check for one-channel dominance in a Shorts hook sample](recipes/youtube-shorts-channel-balanced-hook-sample.md)
