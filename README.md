@@ -71,6 +71,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell an Apify Actor 404 apart from a missing YouTube transcript](recipes/apify-actor-404-vs-missing-video-transcript.md)
   - [YouTube livestreams: scheduled start vs actual start](recipes/youtube-live-scheduled-vs-actual-start.md)
   - [Why YouTube live captions differ from a replay transcript](recipes/youtube-live-captions-vs-replay-transcript.md)
+  - [Check for a playable YouTube replay before extracting captions](recipes/youtube-live-replay-source-missing.md)
   - [Avoid saving interim live caption guesses as duplicate final subtitles](recipes/live-caption-interim-vs-final-results.md)
   - [Set the caption language in a YouTube embed before exporting subtitles](recipes/youtube-embed-caption-language-vs-export.md)
   - [Why Chrome shows captions when YouTube has no transcript](recipes/chrome-live-caption-not-youtube-transcript.md)
