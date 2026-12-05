@@ -110,6 +110,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Turn selected public Reels into a transcript digest](recipes/instagram-reels-selection-transcript-digest.md)
   - [Add on-screen text to a shortlist of already transcribed Reels](recipes/instagram-reels-cache-ocr-upgrade.md)
   - [Keep text-only Reels in an on-screen text export](recipes/instagram-reels-keep-ocr-only-results.md)
+  - [Budget Reel transcript extra minutes per clip](recipes/instagram-reels-extra-minutes-per-clip.md)
 - [Podcast & Video Transcript](https://apify.com/tubetext/any-video-podcast-transcript) – podcast RSS / Apple Podcasts, X, Facebook, Loom, Twitch and audio files to text
   - [Find a line in a Vimeo transcript or download the existing subtitle file](recipes/vimeo-transcript-view-vs-download.md)
   - [Troubleshoot Vimeo automatic captions in the wrong language](recipes/vimeo-auto-captions-wrong-language.md)
