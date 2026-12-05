@@ -203,6 +203,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Fix one wrong Microsoft 365 video caption without re-transcribing](recipes/microsoft-365-replace-one-caption-cue.md)
   - [Open the cited YouTube moment from a Dify answer](recipes/dify-open-cited-youtube-timestamp.md)
   - [Test whether Dify can retrieve the passage from an indexed transcript](recipes/dify-transcript-indexing-vs-retrieval-test.md)
+  - [Filter Dify transcript retrieval by the intended video ID](recipes/dify-transcript-filter-by-video-id.md)
   - [Distinguish growing captions from exact duplicate cues](recipes/youtube-rolling-captions-vs-exact-duplicates.md)
   - [Make a readable WebVTT copy without inventing punctuation](recipes/webvtt-reading-copy-without-punctuation.md)
   - [Fix SRT line breaks without changing when captions appear](recipes/srt-line-breaks-without-retiming.md)
