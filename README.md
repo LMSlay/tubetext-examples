@@ -313,6 +313,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Monitor new app reviews separately from changes to older reviews](recipes/app-reviews-only-new-vs-reply-audit.md)
 - [Steam Reviews Scraper + AI Insights](https://apify.com/tubetext/steam-reviews-scraper) – public Steam review text and optional AI analysis
   - [Audit crash mentions before counting software bug reports](recipes/steam-review-crash-keyword-audit.md)
+  - [Use Steam review hardware to reproduce crashes, not estimate installed base](recipes/steam-review-hardware-disclosure-vs-installed-base.md)
   - [Segment Steam reviews by hours played when written](recipes/steam-review-playtime-cohorts.md)
   - [Compare a Steam Deck compatibility badge with player feedback](recipes/steam-deck-compatibility-vs-review-sample.md)
   - [Separate new Steam reviews from edits to old reviews](recipes/steam-review-edits-vs-new-reviews.md)
