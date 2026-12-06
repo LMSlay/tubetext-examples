@@ -293,6 +293,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [YouTube Channel Analytics](https://apify.com/tubetext/youtube-channel-analytics) – subscribers, recent video performance, Social Blade grade, ranks and estimated earnings
   - [Interpret rounded YouTube subscriber counts before calculating growth](recipes/youtube-subscriber-rounding-vs-growth.md)
   - [Distinguish a change in public video count from new uploads](recipes/youtube-public-video-count-vs-new-uploads.md)
+  - [Tell YouTube upload notifications from metadata updates before queuing transcripts](recipes/youtube-upload-push-vs-title-edit.md)
   - [Separate YouTube playlist Total views from views in the playlist](recipes/youtube-playlist-views-vs-views-from-playlist.md)
   - [Keep channel histories together after a YouTube handle change](recipes/youtube-handle-change-channel-id.md)
 - [Bilibili Scraper](https://apify.com/tubetext/bilibili-scraper) – Bilibili (B站) keyword search, popular board, top-100 ranking, video stats and creator (UP主) followers – no login
