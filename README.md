@@ -316,6 +316,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate YouTube playlist Total views from views in the playlist](recipes/youtube-playlist-views-vs-views-from-playlist.md)
   - [Keep channel histories together after a YouTube handle change](recipes/youtube-handle-change-channel-id.md)
 - [Bilibili Scraper](https://apify.com/tubetext/bilibili-scraper) – Bilibili (B站) keyword search, popular board, top-100 ranking, video stats and creator (UP主) followers – no login
+  - [把 B 站榜单名次和新增播放分开看](recipes/bilibili-ranking-vs-view-growth.md)
 - [China Trending Topics](https://apify.com/tubetext/china-trending-topics) – Douyin, Weibo, Baidu, Toutiao and Bilibili hot-search boards in one run, in English – plus an optional AI briefing on why topics trend
   - [Compare two Weibo hot-search exports](recipes/assets/weibo-rank-comparison/) (38-second fictional demo, captions, and transcript)
 - [WeChat Article Scraper](https://apify.com/tubetext/wechat-articles-scraper) – WeChat 公众号 articles by keyword or link: full text, English titles and optional English summaries
