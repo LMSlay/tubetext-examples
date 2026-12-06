@@ -256,6 +256,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate a product shown in a video from its YouTube Shopping tag](recipes/youtube-shopping-tag-vs-video-product.md)
   - [Separate the platform sound label from the audible cue](recipes/video-breakdown-sound-label-vs-audible-track.md)
   - [Compare TikTok Top Ads for the same campaign objective](recipes/tiktok-top-ads-compare-one-objective.md)
+  - [Keep TikTok Top Ads’ signed-out sample separate from the market](recipes/tiktok-top-ads-signed-out-sample-size.md)
   - [Read TikTok Top Ads’ 0–100 graph without comparing raw clicks](recipes/tiktok-top-ads-relative-performance.md)
   - [Separate TikTok paid placements from creator disclosures](recipes/tiktok-commercial-library-ads-vs-other-content.md)
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
