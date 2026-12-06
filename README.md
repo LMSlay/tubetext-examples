@@ -22,6 +22,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Check the output contract before replacing a Python transcript library with an API](recipes/python-package-release-vs-transcript-api-example.md)
 - [`recipes/`](recipes/) – multi-Actor pipelines (chain one Actor's dataset into another).
   - [Find the original Apify dataset when a Pipedream result has no inline output](recipes/pipedream-apify-empty-output-dataset.md)
+  - [Check webhook delivery separately from a transcript import](recipes/apify-webhook-delivery-vs-dataset-import.md)
   - [Check transcript readiness separately from an Apify output link](recipes/apify-output-link-vs-ready-transcript.md)
   - [Recover the original Apify run after an MCP timeout](recipes/apify-mcp-recover-actor-run-after-timeout.md)
   - [Reconcile a repeated Apify pay-per-event response](recipes/apify-ppe-retry-count-vs-posted-events.md)
