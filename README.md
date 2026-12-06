@@ -328,6 +328,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
   - [Keep large Steam review IDs exact when parsing JSON](recipes/steam-review-id-json-number-precision.md)
   - [Separate Steam helpfulness votes from the number of issue reports](recipes/steam-review-helpfulness-vs-issue-frequency.md)
+  - [Separate Steam review comments from visible developer replies](recipes/steam-review-comments-vs-developer-reply.md)
   - [Budget Steam review exports separately from AI reports](recipes/steam-reviews-vs-ai-report-budget.md)
   - [Check an export before moving to Steam GetAppReviews](recipes/steam-reviews-api-migration-checklist.md)
   - [Set both Steam review date bounds before comparing releases](recipes/steam-review-date-range-needs-both-bounds.md)
