@@ -391,6 +391,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare arrival-date and stay-through hotel minimum nights](recipes/google-hotels-arrival-minimum-vs-stay-through.md)
   - [Compare hotel offers with the same adult and child occupancy](recipes/google-hotels-child-ages-vs-guest-count.md)
   - [Check the bookable bed configuration behind a hotel room name](recipes/google-hotels-room-name-vs-bed-configuration.md)
+  - [Check the accessible room, not just the hotel’s accessibility label](recipes/google-hotels-accessible-property-vs-bookable-room.md)
   - [Deduplicate properties across overlapping hotel searches](recipes/google-hotels-dedup-by-property-not-destination.md)
   - [Compare public hotel rates without treating member rates as public](recipes/google-hotels-public-vs-member-rates.md)
 - [Taobao & Tmall Product Scraper](https://apify.com/tubetext/taobao-tmall-scraper) – Taobao/Tmall products by Chinese or English keyword, category or URL: CNY prices, shops and seller scores
