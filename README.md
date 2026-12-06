@@ -184,6 +184,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare transcript versions against the same corrected reference](recipes/transcript-model-benchmark-frozen-corrections.md)
   - [Check the lesson recording against the correct handout page](recipes/lesson-recording-quote-vs-handout-page.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
+  - [Check inserted-audio boundaries before shifting podcast transcript times](recipes/podcast-inserted-ads-piecewise-transcript-offset.md)
   - [Separate podcast enclosure bytes from audio duration](recipes/podcast-rss-enclosure-bytes-vs-duration.md)
   - [Check podcast discovery filters before transcribing episodes](recipes/podcast-discovery-duration-gate-vs-transcript.md)
   - [Check when a podcast enclosure returns an HTML page instead of audio](recipes/podcast-rss-enclosure-html-vs-audio.md)
