@@ -152,6 +152,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [核对 B 站多 P 课程的字幕覆盖](recipes/bilibili-multipart-transcript-coverage.md)
 - [Podcast Transcript](https://apify.com/tubetext/podcast-transcript) – podcast RSS feeds and Apple Podcasts episodes to text with Whisper AI
   - [Keep long podcast transcripts from disappearing in spreadsheets](recipes/podcast-transcript-spreadsheet-cell-limits.md)
+  - [Separate podcast audio processing windows from retrieval chunks](recipes/podcast-audio-windows-vs-retrieval-chunks.md)
   - [Keep podcast passage IDs in a reading copy and resolve playback times on demand](recipes/podcast-segment-ids-vs-playback-timestamps.md)
   - [Keep podcast transcription language separate from translated notes](recipes/podcast-transcript-language-vs-translated-notes.md)
   - [Check language detection before translating a short audio clip](recipes/short-audio-language-detection-before-translation.md)
