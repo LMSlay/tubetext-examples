@@ -89,6 +89,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check WebVTT cue placement after conversion to SRT](recipes/webvtt-cue-position-vs-srt.md)
   - [Preserve WebVTT cue identifiers separately from SRT numbering](recipes/webvtt-cue-identifiers-vs-srt-numbering.md)
   - [Remove caption overlap without filling silent gaps](recipes/youtube-caption-overlap-without-filling-gaps.md)
+  - [Keep subtitle cues that cross a clip boundary](recipes/subtitle-cues-overlapping-clip-window.md)
   - [Avoid dropping 61–180 second YouTube Shorts from a channel inventory](recipes/youtube-shorts-three-minute-filter.md)
   - [Budget caption lookups separately from delivered transcripts](recipes/youtube-caption-lookup-vs-delivery-cost.md)
   - [Benchmark local and hosted transcription only after checking existing captions](recipes/youtube-caption-first-local-vs-cloud-audio.md)
