@@ -150,6 +150,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check Apple Podcasts timestamps in both free and subscriber audio](recipes/apple-podcasts-free-vs-subscriber-audio-timestamps.md)
   - [Share a verified Spotify podcast quote: tracking link versus timestamped player](recipes/spotify-podcast-quote-share-link-vs-embed.md)
   - [Check if a corrected Spotify transcript is distributed through RSS](recipes/spotify-transcript-visible-vs-rss-distribution.md)
+  - [Check Spotify video overlays separately from podcast RSS audio](recipes/spotify-video-overlay-vs-podcast-rss-transcript.md)
   - [Tell embedded podcast chapters, RSS chapter files, and transcript cues apart](recipes/podcast-chapters-vs-transcript-cues.md)
   - [Check why chapter edits have not appeared in Apple Podcasts](recipes/apple-podcasts-chapter-refresh-vs-generation.md)
   - [Publish an Apple Podcasts timed link separately from a transcript cue](recipes/apple-podcasts-timed-links-vs-transcript.md)
