@@ -181,6 +181,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Replace one YouTube dub without reuploading the video](recipes/youtube-replace-dub-audio-without-replacing-video.md)
   - [Separate YouTube audio-language watch time from subtitle usage](recipes/youtube-audio-language-vs-subtitle-analytics.md)
   - [Keep the original caption when a translation request fails](recipes/youtube-caption-translation-failure-vs-track-missing.md)
+  - [Check the actual language of a fallback caption track](recipes/youtube-caption-requested-vs-fallback-language.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
   - [Check why YouTube viewers still see the old subtitles after a Studio edit](recipes/youtube-studio-draft-vs-public-caption.md)
   - [Check old transcript timestamps after trimming a YouTube video without changing its URL](recipes/youtube-studio-trim-same-url-transcript-timestamps.md)
