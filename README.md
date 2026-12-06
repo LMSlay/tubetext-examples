@@ -173,6 +173,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Debug podcast transcript jumps during casting](recipes/podcast-transcript-seek-during-cast.md)
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
   - [Check that a podcast captions link actually contains timecodes](recipes/podcast-rss-text-vs-timed-transcript.md)
+  - [Offer a plain transcript when subtitle timings are unavailable](recipes/subtitle-export-valid-timing-vs-plain-transcript.md)
   - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
   - [Distinguish a podcast source article from its spoken transcript](recipes/podcast-article-vs-spoken-transcript.md)
