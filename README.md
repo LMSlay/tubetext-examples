@@ -86,6 +86,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate a listed YouTube caption track from permission to download it](recipes/youtube-caption-list-vs-download-permission.md)
   - [Check whether a processed YouTube caption track is still a draft](recipes/youtube-caption-draft-vs-published.md)
   - [Check WebVTT cue placement after conversion to SRT](recipes/webvtt-cue-position-vs-srt.md)
+  - [Preserve WebVTT cue identifiers separately from SRT numbering](recipes/webvtt-cue-identifiers-vs-srt-numbering.md)
   - [Remove caption overlap without filling silent gaps](recipes/youtube-caption-overlap-without-filling-gaps.md)
   - [Avoid dropping 61–180 second YouTube Shorts from a channel inventory](recipes/youtube-shorts-three-minute-filter.md)
   - [Budget caption lookups separately from delivered transcripts](recipes/youtube-caption-lookup-vs-delivery-cost.md)
