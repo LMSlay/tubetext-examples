@@ -418,6 +418,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare flight emissions without ranking the route-relative labels](recipes/google-flights-relative-emissions-vs-kg.md)
   - [Compare one-way fares with the same checked bags](recipes/google-flights-compare-fares-with-bags.md)
   - [Compare self-transfer prices with through-ticket prices](recipes/google-flights-self-transfer-vs-through-ticket.md)
+  - [Compare connecting fares when the two legs use different airports](recipes/google-flights-connection-airport-change.md)
   - [Count codeshares as one flight without discarding fare choices](recipes/google-flights-codeshare-vs-distinct-flight.md)
   - [Compare the seller behind Best and Cheapest flight prices](recipes/google-flights-cheapest-tab-vs-seller-checkout.md)
   - [Compare flight totals when bags differ outbound and on the return](recipes/google-flights-overhead-vs-checked-bag-total.md)
