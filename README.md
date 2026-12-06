@@ -102,6 +102,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Match YouTube comment timestamps to caption cues before cutting highlights](recipes/youtube-comment-timecodes-to-caption-cues.md)
   - [Separate timestamped comment counts from YouTube viewer retention](recipes/youtube-comment-timestamp-counts-vs-viewer-retention.md)
   - [Fix video chapters drafted from transcript cues](recipes/youtube-chapters-vs-transcript-cues.md)
+  - [Check whether a transcript link actually seeks the video](recipes/video-watch-page-deep-link-vs-transcript-scroll.md)
   - [Choose raw YouTube or TikTok comment rows vs an audience report](recipes/youtube-tiktok-comments-raw-vs-analysis.md)
   - [Triage public TikTok questions without treating the export as your inbox](recipes/tiktok-public-comments-vs-inbox-queue.md)
   - [Separate disabled YouTube comments from a confirmed empty sample](recipes/youtube-comments-disabled-vs-no-comments.md)
