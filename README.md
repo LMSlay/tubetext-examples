@@ -171,6 +171,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Fix a Spotify chapter title without mistaking it for a discovery hook](recipes/spotify-chapter-hooks-vs-chapter-titles.md)
   - [Distinguish EPUB Media Overlays from timed transcripts](recipes/epub-media-overlay-vs-audiobook-transcript.md)
   - [Debug podcast transcript jumps during casting](recipes/podcast-transcript-seek-during-cast.md)
+  - [Check podcast playback seeking before regenerating timestamps](recipes/podcast-playback-seek-vs-transcript-timestamp.md)
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
   - [Check that a podcast captions link actually contains timecodes](recipes/podcast-rss-text-vs-timed-transcript.md)
   - [Offer a plain transcript when subtitle timings are unavailable](recipes/subtitle-export-valid-timing-vs-plain-transcript.md)
