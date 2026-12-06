@@ -238,6 +238,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check what a game trailer shows in its first five seconds](recipes/game-trailer-first-five-seconds-evidence.md)
   - [Why Vimeo review comments stay with the old version after a restore](recipes/vimeo-restored-version-timecodes.md)
   - [Compare a YouTube Shorts cover with the first playback seconds](recipes/youtube-shorts-cover-vs-opening-hook.md)
+  - [Keep a YouTube Shorts remix separate from its source video](recipes/youtube-shorts-remix-clip-vs-source.md)
   - [Check whether the spoken hook survives the final trim](recipes/video-hook-quote-after-trim.md)
   - [Hand off a video highlight with source and edit timestamps](recipes/shortlist-video-clips-before-export.md)
   - [Choose a clickable route from a YouTube Short to a related tutorial](recipes/youtube-shorts-related-video-vs-description-links.md)
