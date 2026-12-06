@@ -409,6 +409,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep Amazon rating counts separate from written complaint samples](recipes/amazon-rating-count-vs-written-review-coverage.md)
 - [idealo Price Scraper](https://apify.com/tubetext/idealo-price-scraper) – public merchant offer snapshots across six idealo markets
   - [Compare offers by total including shipping](recipes/idealo-compare-price-including-shipping.md)
+  - [Verify a price citation after Markdown changes its formatting](recipes/price-evidence-formatting-vs-sku.md)
   - [Keep store pickup prices out of a delivered-price comparison](recipes/google-shopping-delivery-vs-store-pickup-price.md)
   - [Separate replacement parts from complete products before comparing prices](recipes/shopping-replacement-part-vs-full-product.md)
   - [Verify an idealo delivery estimate before a fixed deadline](recipes/idealo-delivery-window-vs-order-cutoff.md)
