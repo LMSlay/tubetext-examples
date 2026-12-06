@@ -170,6 +170,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check the lesson recording against the correct handout page](recipes/lesson-recording-quote-vs-handout-page.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Separate podcast enclosure bytes from audio duration](recipes/podcast-rss-enclosure-bytes-vs-duration.md)
+  - [Check when a podcast enclosure returns an HTML page instead of audio](recipes/podcast-rss-enclosure-html-vs-audio.md)
   - [Check the ETag before resuming a podcast audio download](recipes/podcast-audio-resume-changed-etag.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
   - [Reuse a matching transcript after moving a podcast to a new host](recipes/podcast-host-migration-deduplicate-episodes.md)
