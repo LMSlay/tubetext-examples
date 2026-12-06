@@ -406,6 +406,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Match the exact idealo product variant before comparing country prices](recipes/idealo-compare-exact-variant-across-markets.md)
   - [Reconcile a WooCommerce variation separately from the amount paid](recipes/woocommerce-variation-label-vs-order-total.md)
   - [Verify that the sale card links to the discounted Shopify variant](recipes/shopify-sale-card-variant-deep-link.md)
+  - [Keep a Shopify product in a catalog audit when its price is hidden](recipes/shopify-missing-price-vs-product-identity.md)
   - [Distinguish Shopify backorders and pickup from shippable stock](recipes/shopify-variant-backorder-vs-shippable-stock.md)
   - [Keep wrong product matches out of a price history](recipes/keep-wrong-product-matches-out-of-price-history.md)
   - [Keep gift cards out of a physical-product audit](recipes/shopify-collection-gift-card-sample.md)
