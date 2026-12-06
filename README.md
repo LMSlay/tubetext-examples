@@ -153,6 +153,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check if a corrected Spotify transcript is distributed through RSS](recipes/spotify-transcript-visible-vs-rss-distribution.md)
   - [Check Spotify video overlays separately from podcast RSS audio](recipes/spotify-video-overlay-vs-podcast-rss-transcript.md)
   - [Tell embedded podcast chapters, RSS chapter files, and transcript cues apart](recipes/podcast-chapters-vs-transcript-cues.md)
+  - [Find why a podcast chapter in the JSON is hidden from the jump menu](recipes/podcast-chapters-toc-hidden-marker.md)
   - [Check why chapter edits have not appeared in Apple Podcasts](recipes/apple-podcasts-chapter-refresh-vs-generation.md)
   - [Publish an Apple Podcasts timed link separately from a transcript cue](recipes/apple-podcasts-timed-links-vs-transcript.md)
   - [Fix a Spotify chapter title without mistaking it for a discovery hook](recipes/spotify-chapter-hooks-vs-chapter-titles.md)
