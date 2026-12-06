@@ -116,6 +116,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [中文字幕导出卡住时，先查字体再决定是否重转录](recipes/cjk-srt-font-rendering-before-retranscribing.md)
 - [TikTok Transcript Scraper](https://apify.com/tubetext/tiktok-transcript) – TikTok captions plus Whisper AI, SRT and timestamps
   - [Keep TikTok video IDs intact when importing CSV into Excel](recipes/keep-tiktok-video-ids-as-text.md)
+  - [Keep a TikTok profile snapshot separate from one video's evidence](recipes/tiktok-profile-snapshot-vs-video-evidence.md)
   - [Check whether a TikTok share link is a photo slideshow before retrying speech transcription](recipes/tiktok-photo-slideshow-vs-video-transcript.md)
   - [Separate TikTok editor captions from speech and visual text in an export](recipes/tiktok-auto-captions-vs-creator-captions.md)
   - [Keep TikTok Stitch transcripts separate from their original posts](recipes/tiktok-stitch-transcript-vs-original-video.md)
