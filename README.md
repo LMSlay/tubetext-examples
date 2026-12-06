@@ -97,6 +97,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare monthly caption credits by usable timed output](recipes/youtube-caption-subscription-credit-budget.md)
   - [Set a per-source limit and a run budget for channel captions](recipes/youtube-channel-caption-budget-vs-source-limit.md)
   - [Export a newly added subtitle language without redoing the channel](recipes/youtube-language-backfill-skip-seen.md)
+  - [Backfill missing transcripts without rerunning the YouTube batch](recipes/youtube-caption-backfill-by-video-id.md)
   - [Match YouTube comment timestamps to caption cues before cutting highlights](recipes/youtube-comment-timecodes-to-caption-cues.md)
   - [Separate timestamped comment counts from YouTube viewer retention](recipes/youtube-comment-timestamp-counts-vs-viewer-retention.md)
   - [Fix video chapters drafted from transcript cues](recipes/youtube-chapters-vs-transcript-cues.md)
