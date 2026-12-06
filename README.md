@@ -224,6 +224,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Attach separate WebVTT language tracks to a web player](recipes/webvtt-separate-language-tracks.md)
   - [Make WebVTT speaker names readable where needed](recipes/webvtt-voice-span-vs-visible-speaker.md)
   - [Rename a transcript speaker without rerunning transcription](recipes/transcript-speaker-rename-stable-id.md)
+  - [Estimate per-file minute rounding for short transcription clips](recipes/audio-transcription-separate-files-started-minute.md)
   - [Check the actual response when hosted WebVTT subtitles do not load](recipes/webvtt-check-hosted-track-response.md)
   - [Read active WebVTT metadata cues without showing captions](recipes/webvtt-metadata-track-hidden-not-caption.md)
   - [Check a missing WebVTT cue before re-transcribing](recipes/webvtt-cue-settings-import-check.md)
