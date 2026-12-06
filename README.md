@@ -129,6 +129,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Podcast & Video Transcript](https://apify.com/tubetext/any-video-podcast-transcript) – podcast RSS / Apple Podcasts, X, Facebook, Loom, Twitch and audio files to text
   - [Find a line in a Vimeo transcript or download the existing subtitle file](recipes/vimeo-transcript-view-vs-download.md)
   - [Troubleshoot Vimeo automatic captions in the wrong language](recipes/vimeo-auto-captions-wrong-language.md)
+  - [Turn on a default Vimeo caption track in an embed after checking availability](recipes/vimeo-embed-default-track-vs-upload.md)
   - [Repair a missing transcript section without shifting later captions](recipes/repair-transcript-gap-with-source-time.md)
   - [Spot a transcript that looks complete but skips the middle](recipes/transcript-interior-coverage-gap.md)
   - [Fix an SRT import offset in Final Cut Pro](recipes/final-cut-pro-srt-relative-vs-absolute.md)
