@@ -422,6 +422,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare displayed sold labels without inferring daily orders](recipes/aliexpress-sold-count-lower-bound.md)
 - [Google Hotels Scraper](https://apify.com/tubetext/google-hotels-scraper) – hotel prices for any destination and dates, per booking site and as a 90-day price calendar
   - [Distinguish a rounded nightly rate from the displayed stay total](recipes/google-hotels-nightly-vs-stay-total.md)
+  - [Count hotel nights by local dates across a clock change](recipes/hotel-stay-nights-vs-elapsed-hours.md)
   - [Compare hotel fees per stay, per night, or per person](recipes/google-hotels-fee-per-stay-vs-per-night.md)
   - [Compare monthly lodging quotes with exact stay totals](recipes/long-stay-monthly-vs-nightly-price.md)
   - [Compare a hotel stay total with what you pay today](recipes/hotel-pay-now-vs-pay-at-property.md)
