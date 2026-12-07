@@ -368,6 +368,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Preserve the original text when translating Google Play reviews](recipes/google-play-review-original-text-vs-translation.md)
   - [Compare Google Play review samples across languages in one country](recipes/google-play-reviews-compare-languages-in-one-country.md)
   - [Measure visible Google Play replies without inventing response times](recipes/google-play-review-reply-coverage-vs-response-time.md)
+  - [Read the comment type before counting Google Play review replies](recipes/google-play-review-comment-types-vs-position.md)
   - [Choose Google Play's recent reviews API, monthly CSV or public competitor sample](recipes/google-play-review-api-vs-monthly-csv.md)
   - [Follow the Google Play review page token, not the store rating count](recipes/google-play-reviews-next-page-vs-total-ratings.md)
   - [Decode Play Console CSVs without losing replies or non-English text](recipes/google-play-review-csv-reply-encoding.md)
