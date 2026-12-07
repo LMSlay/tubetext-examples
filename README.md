@@ -489,6 +489,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish Google Flights price alerts from the Price Guarantee](recipes/google-flights-price-guarantee-vs-price-alert.md)
   - [Compare Google Flights savings badges with absolute prices](recipes/google-flights-flight-deals-badge-vs-lowest-fare.md)
   - [Verify the return flight behind a round-trip price alert](recipes/google-flights-verify-round-trip-return-pair.md)
+  - [Compare mixed-cabin fares by the cabin on the longest flight](recipes/google-flights-mixed-cabin-vs-longest-segment.md)
   - [Tell Any dates alerts apart from fixed Google Flights quotes](recipes/google-flights-any-dates-vs-fixed-alert.md)
   - [Match the display currency and booking market before comparing fares](recipes/google-flights-currency-vs-booking-market.md)
 
