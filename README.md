@@ -359,6 +359,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate Steam review language, developer replies, and score label locale](recipes/steam-review-language-vs-developer-reply.md)
   - [Separate Steam language-specific scores from review counts in an export](recipes/steam-review-language-score-threshold-vs-review-count.md)
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
+  - [Check why Steam Helpful quality settings still miss new feedback](recipes/steam-review-helpful-quality-filter-vs-unranked-window.md)
   - [Keep large Steam review IDs exact when parsing JSON](recipes/steam-review-id-json-number-precision.md)
   - [Separate Steam helpfulness votes from the number of issue reports](recipes/steam-review-helpfulness-vs-issue-frequency.md)
   - [Separate Steam review comments from visible developer replies](recipes/steam-review-comments-vs-developer-reply.md)
