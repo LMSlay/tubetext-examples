@@ -238,6 +238,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Read active WebVTT metadata cues without showing captions](recipes/webvtt-metadata-track-hidden-not-caption.md)
   - [Keep both subtitle highlights when dialogue overlaps](recipes/webvtt-overlapping-cues-vs-single-highlight.md)
   - [Check a missing WebVTT cue before re-transcribing](recipes/webvtt-cue-settings-import-check.md)
+  - [Check the blank line after a WebVTT NOTE before re-transcribing](recipes/webvtt-note-missing-blank-line.md)
   - [Fix one wrong Microsoft 365 video caption without re-transcribing](recipes/microsoft-365-replace-one-caption-cue.md)
   - [Open the cited YouTube moment from a Dify answer](recipes/dify-open-cited-youtube-timestamp.md)
   - [Test whether Dify can retrieve the passage from an indexed transcript](recipes/dify-transcript-indexing-vs-retrieval-test.md)
