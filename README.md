@@ -443,6 +443,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Alibaba & Yiwu Supplier Finder by Image](https://apify.com/tubetext/alibaba-yiwu-image-search) – product photo in, similar Alibaba.com and Yiwu wholesale listings out: price, MOQ, supplier, country and rating
   - [Compare supplier image matches at your planned order quantity](recipes/supplier-photo-compare-moq-unit-price.md)
   - [Google Merchant Center: distinguish pack price from per-item price](recipes/google-merchant-multipack-vs-unit-price.md)
+  - [Compare a retailer bundle separately from the base product](recipes/google-shopping-retailer-bundle-vs-base-product.md)
   - [Match Merchant Center prices by variant ID, not item group](recipes/google-merchant-item-group-vs-variant-id.md)
   - [Normalize Google Shopping unit prices across different volume bases](recipes/google-shopping-normalize-volume-price.md)
   - [Compare price per piece with price per kilogram when weight varies](recipes/shopping-estimated-piece-weight-vs-unit-price.md)
