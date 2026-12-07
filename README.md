@@ -365,6 +365,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Decode Play Console CSVs without losing replies or non-English text](recipes/google-play-review-csv-reply-encoding.md)
   - [Separate the displayed app-store rating from a written-review sample](recipes/app-store-rating-vs-written-review-sample.md)
   - [Separate Google Play review flow completion from submitted reviews](recipes/google-play-review-flow-completed-vs-submitted.md)
+  - [Check Google Play publication delays before counting new public reviews](recipes/google-play-rating-delay-vs-new-review-export.md)
   - [Audit an App Store rating reset without losing older review evidence](recipes/apple-app-store-rating-reset-vs-written-reviews.md)
   - [Verify an App Store review summary against the correct storefront](recipes/apple-review-summary-territory-vs-export-evidence.md)
   - [Distinguish a pending App Store reply from a visible one](recipes/apple-review-reply-pending-vs-public.md)
