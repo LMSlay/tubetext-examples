@@ -133,6 +133,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Choose a Reel embed or a speech transcript](recipes/instagram-reels-oembed-vs-transcript.md)
   - [Identify a tool shown in a Reel without a link](recipes/instagram-reels-identify-tools-from-caption-and-ocr.md)
   - [Monitor newly posted Reels without counting old pinned videos](recipes/instagram-reels-monitoring-publication-date.md)
+  - [Count a collab Reel once without dropping either profile](recipes/instagram-collab-reels-dedup-by-permalink.md)
   - [Keep Reel publish dates separate from shortlist and export dates](recipes/instagram-reels-posted-vs-first-seen.md)
   - [Turn selected public Reels into a transcript digest](recipes/instagram-reels-selection-transcript-digest.md)
   - [Add on-screen text to a shortlist of already transcribed Reels](recipes/instagram-reels-cache-ocr-upgrade.md)
