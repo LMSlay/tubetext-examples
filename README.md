@@ -342,6 +342,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Treat missing App Store detailed analytics rows as unknown, not zero](recipes/app-store-analytics-detailed-missing-vs-zero.md)
   - [Separate edited Google Play reviews from newly observed reviews](recipes/google-play-review-edits-vs-new-review-count.md)
   - [Group Google Play reviews by app version, not just review date](recipes/google-play-review-version-vs-release-date.md)
+  - [Split Google Play review cohorts when builds share one version label](recipes/google-play-review-version-name-vs-code.md)
   - [Do not use a staged rollout as the denominator for Google Play reviews](recipes/google-play-staged-rollout-vs-review-share.md)
   - [Triage crash reviews against the right Android vitals cohort](recipes/google-play-crash-reviews-vs-android-vitals.md)
   - [Check review device evidence separately from current Play install eligibility](recipes/google-play-review-device-vs-install-eligibility.md)
