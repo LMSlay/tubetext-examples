@@ -167,6 +167,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate podcast audio processing windows from retrieval chunks](recipes/podcast-audio-windows-vs-retrieval-chunks.md)
   - [Keep podcast passage IDs in a reading copy and resolve playback times on demand](recipes/podcast-segment-ids-vs-playback-timestamps.md)
   - [Keep podcast transcription language separate from translated notes](recipes/podcast-transcript-language-vs-translated-notes.md)
+  - [Mark language changes in a bilingual HTML transcript](recipes/bilingual-transcript-html-language-of-parts.md)
   - [Check language detection before translating a short audio clip](recipes/short-audio-language-detection-before-translation.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
   - [Check Apple Podcasts timestamps in both free and subscriber audio](recipes/apple-podcasts-free-vs-subscriber-audio-timestamps.md)
