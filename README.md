@@ -202,6 +202,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check what a latest-episode podcast schedule missed](recipes/podcast-latest-episode-schedule-coverage.md)
   - [Distinguish a podcast RSS episode limit from the whole archive](recipes/podcast-feed-episode-limit-vs-archive.md)
   - [Tell a blank podcast feed response from a feed with no episodes](recipes/podcast-rss-empty-response-vs-zero-episodes.md)
+  - [Tell a podcast episode's RSS release date from when your monitor first saw it](recipes/podcast-rss-pubdate-vs-first-seen.md)
   - [Check why Apple Podcasts downloaded a different episode from the newest RSS item](recipes/apple-podcasts-follow-download-vs-rss-latest.md)
   - [Check duplicate audio URLs when an episode is missing in Apple Podcasts](recipes/apple-podcasts-duplicate-enclosure-url.md)
   - [Why YouTube's dubbed audio and transcript use different languages](recipes/youtube-auto-dub-caption-language.md)
