@@ -221,6 +221,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check the actual language of a fallback caption track](recipes/youtube-caption-requested-vs-fallback-language.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
   - [Check why YouTube viewers still see the old subtitles after a Studio edit](recipes/youtube-studio-draft-vs-public-caption.md)
+  - [Diagnose a listed YouTube caption track that will not download](recipes/youtube-caption-list-vs-download-permissions.md)
   - [Check old transcript timestamps after trimming a YouTube video without changing its URL](recipes/youtube-studio-trim-same-url-transcript-timestamps.md)
   - [Check the video license before republishing a YouTube transcript](recipes/youtube-creative-commons-license-vs-public-video.md)
   - [Use a YouTube SRT when CapCut Mobile has no subtitle import](recipes/capcut-mobile-youtube-srt-import.md)
