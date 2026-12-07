@@ -473,6 +473,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Gas Prices Scraper](https://apify.com/tubetext/gas-prices-scraper) – public station fuel-price observations in the US and Canada
   - [Compare station prices without mixing gallons, liters, or currencies](recipes/compare-us-canada-station-fuel-prices.md)
   - [Rank recent card-only fuel prices without using cash fallbacks](recipes/gas-prices-cash-vs-credit.md)
+  - [Rank regular and Unleaded 88 prices separately](recipes/gas-prices-e15-vs-regular-e10.md)
 - [Google Flights Scraper](https://apify.com/tubetext/google-flights-scraper) – flight prices for any route, a cheapest-day calendar and low/typical/high price insights
   - [Compare local flight times and elapsed duration](recipes/google-flights-local-times-vs-duration.md)
   - [Compare nearby-airport fares with ground transfer cost](recipes/google-flights-airport-vs-city-transfer-cost.md)
