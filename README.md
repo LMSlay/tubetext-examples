@@ -71,6 +71,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish a playlist reorder from a newly added video](recipes/youtube-playlist-reorder-vs-new-video.md)
   - [Decide whether a YouTube watch link means one video or a whole playlist](recipes/youtube-watch-url-video-vs-playlist-scope.md)
   - [Tell an Apify Actor 404 apart from a missing YouTube transcript](recipes/apify-actor-404-vs-missing-video-transcript.md)
+  - [Check a replacement YouTube transcript Actor before changing a workflow](recipes/apify-transcript-actor-swap-contract.md)
   - [YouTube livestreams: scheduled start vs actual start](recipes/youtube-live-scheduled-vs-actual-start.md)
   - [Why YouTube live captions differ from a replay transcript](recipes/youtube-live-captions-vs-replay-transcript.md)
   - [Check for a playable YouTube replay before extracting captions](recipes/youtube-live-replay-source-missing.md)
