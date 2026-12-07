@@ -170,6 +170,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep podcast transcription language separate from translated notes](recipes/podcast-transcript-language-vs-translated-notes.md)
   - [Mark language changes in a bilingual HTML transcript](recipes/bilingual-transcript-html-language-of-parts.md)
   - [Check language detection before translating a short audio clip](recipes/short-audio-language-detection-before-translation.md)
+  - [Tell the caption language apart from the language actually spoken](recipes/caption-language-vs-source-provenance.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
   - [Check Apple Podcasts timestamps in both free and subscriber audio](recipes/apple-podcasts-free-vs-subscriber-audio-timestamps.md)
   - [Share a verified Spotify podcast quote: tracking link versus timestamped player](recipes/spotify-podcast-quote-share-link-vs-embed.md)
