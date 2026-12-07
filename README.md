@@ -230,6 +230,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Estimate per-file minute rounding for short transcription clips](recipes/audio-transcription-separate-files-started-minute.md)
   - [Check the actual response when hosted WebVTT subtitles do not load](recipes/webvtt-check-hosted-track-response.md)
   - [Read active WebVTT metadata cues without showing captions](recipes/webvtt-metadata-track-hidden-not-caption.md)
+  - [Keep both subtitle highlights when dialogue overlaps](recipes/webvtt-overlapping-cues-vs-single-highlight.md)
   - [Check a missing WebVTT cue before re-transcribing](recipes/webvtt-cue-settings-import-check.md)
   - [Fix one wrong Microsoft 365 video caption without re-transcribing](recipes/microsoft-365-replace-one-caption-cue.md)
   - [Open the cited YouTube moment from a Dify answer](recipes/dify-open-cited-youtube-timestamp.md)
