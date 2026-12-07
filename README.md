@@ -309,6 +309,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Track new Google Ads creative IDs separately from new videos](recipes/google-ads-video-vs-creative-ids.md)
   - [Separate the Google Ads advertiser from the displayed payer](recipes/google-ads-advertiser-vs-payer.md)
   - [Separate Google video ad engaged-view conversions from click conversions](recipes/google-video-ad-engaged-view-vs-click-conversions.md)
+  - [Tell YouTube public views from Google Ads TrueView views](recipes/youtube-video-ad-trueview-vs-public-view-count.md)
 - [Meta Ad Library Video Ads](https://apify.com/tubetext/meta-ad-library-videos) – any brand's Facebook and Instagram video ads with video URL, ad copy, CTA and landing page
   - [Group ads by landing page without losing creative variants](recipes/meta-ad-library-landing-page-vs-creative.md)
   - [Check why an ad is missing from the next Ad Library export](recipes/meta-ad-library-missing-from-next-snapshot.md)
