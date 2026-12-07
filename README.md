@@ -141,6 +141,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Budget Reel transcript extra minutes per clip](recipes/instagram-reels-extra-minutes-per-clip.md)
   - [Budget Reel transcripts from existing datasets or public handles](recipes/instagram-reels-budget-existing-dataset-vs-handles.md)
 - [Podcast & Video Transcript](https://apify.com/tubetext/any-video-podcast-transcript) – podcast RSS / Apple Podcasts, X, Facebook, Loom, Twitch and audio files to text
+  - [Check voice-file byte and duration limits separately](recipes/voice-upload-size-and-duration-gates.md)
   - [Find a line in a Vimeo transcript or download the existing subtitle file](recipes/vimeo-transcript-view-vs-download.md)
   - [Troubleshoot Vimeo automatic captions in the wrong language](recipes/vimeo-auto-captions-wrong-language.md)
   - [Turn on a default Vimeo caption track in an embed after checking availability](recipes/vimeo-embed-default-track-vs-upload.md)
