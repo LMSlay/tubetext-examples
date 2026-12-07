@@ -246,6 +246,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish growing captions from exact duplicate cues](recipes/youtube-rolling-captions-vs-exact-duplicates.md)
   - [Make a readable WebVTT copy without inventing punctuation](recipes/webvtt-reading-copy-without-punctuation.md)
   - [Fix SRT line breaks without changing when captions appear](recipes/srt-line-breaks-without-retiming.md)
+  - [Fix SRT text encoding without retranscribing or moving cue times](recipes/srt-encoding-bom-vs-retranscription.md)
   - [Keep recurring terms consistent across subtitle translation batches](recipes/subtitle-glossary-consistency-across-batches.md)
   - [Check which WebVTT timestamps survive an SRT export](recipes/webvtt-inline-timestamps-vs-srt.md)
   - [Check a YouTube URL alias before retrying an n8n transcript](recipes/n8n-check-youtube-input-result-links.md)
