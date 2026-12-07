@@ -177,6 +177,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check podcast playback seeking before regenerating timestamps](recipes/podcast-playback-seek-vs-transcript-timestamp.md)
   - [Check which transcript a podcast app picked before regenerating it](recipes/podcast-rss-transcript-language-selection.md)
   - [Check that a podcast captions link actually contains timecodes](recipes/podcast-rss-text-vs-timed-transcript.md)
+  - [Check the JSON inside a podcast transcript link before wiring up search and seek](recipes/podcast-rss-json-transcript-shape-vs-api-export.md)
   - [Offer a plain transcript when subtitle timings are unavailable](recipes/subtitle-export-valid-timing-vs-plain-transcript.md)
   - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
