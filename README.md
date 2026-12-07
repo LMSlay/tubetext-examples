@@ -275,6 +275,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Add a missing subtitle cue without overwriting the original transcript](recipes/correct-missing-caption-without-overwriting-source.md)
   - [Choose a speaker-label workflow for mixed podcast audio or separate tracks](recipes/podcast-speaker-labels-mixed-audio-vs-tracks.md)
   - [Check whether stereo audio disappears when exported to mono](recipes/podcast-stereo-downmix-cancels-audio.md)
+  - [Check the source PCM sample rate before retiming a transcript](recipes/transcript-raw-pcm-sample-rate-vs-resampling.md)
   - [Check speaker IDs at a podcast audio window join](recipes/podcast-chunk-speaker-labels-namespace.md)
   - [Check whether speech-recognition hints insert a brand that was not said](recipes/transcript-brand-recall-vs-false-insertions.md)
 
