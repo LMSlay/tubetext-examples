@@ -443,6 +443,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Record an Amazon price shown only in cart without inventing an amount](recipes/amazon-price-in-cart-vs-unavailable-offer.md)
   - [Distinguish an Amazon seller from the offer's shipper](recipes/amazon-sold-by-vs-ships-from.md)
   - [Compare the price of the exact Amazon child ASIN](recipes/amazon-parent-asin-vs-buyable-variant-price.md)
+  - [Keep Amazon pre-order prices out of an in-stock ranking](recipes/amazon-preorder-vs-in-stock-offer.md)
   - [Separate Amazon niche demand from a current ASIN price](recipes/amazon-niche-demand-vs-asin-offer-snapshot.md)
   - [Compare Amazon Renewed offers within the same condition](recipes/amazon-renewed-asin-vs-condition.md)
   - [Compare Amazon Subscribe & Save with the one-time price](recipes/amazon-subscribe-save-vs-one-time-price.md)
