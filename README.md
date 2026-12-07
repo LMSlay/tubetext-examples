@@ -127,6 +127,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep a TikTok profile snapshot separate from one video's evidence](recipes/tiktok-profile-snapshot-vs-video-evidence.md)
   - [Check whether a TikTok share link is a photo slideshow before retrying speech transcription](recipes/tiktok-photo-slideshow-vs-video-transcript.md)
   - [Separate TikTok editor captions from speech and visual text in an export](recipes/tiktok-auto-captions-vs-creator-captions.md)
+  - [Check whether captions are burned in or selectable](recipes/burned-in-captions-vs-selectable-subtitles.md)
   - [Keep TikTok Stitch transcripts separate from their original posts](recipes/tiktok-stitch-transcript-vs-original-video.md)
   - [Check speaker attribution when voices overlap in a TikTok Duet](recipes/tiktok-duet-overlap-vs-speaker-attribution.md)
 - [Instagram Reels Transcript](https://apify.com/tubetext/instagram-reels-transcript) – reel links or @usernames to text with Whisper AI
