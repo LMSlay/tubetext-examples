@@ -190,6 +190,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Distinguish a podcast source article from its spoken transcript](recipes/podcast-article-vs-spoken-transcript.md)
   - [Verify a spoken number before copying it from a transcript](recipes/verify-spoken-numbers-against-timed-transcript.md)
   - [Compare transcript versions against the same corrected reference](recipes/transcript-model-benchmark-frozen-corrections.md)
+  - [Compare transcript providers without treating cue count as coverage](recipes/youtube-transcript-provider-segment-count-vs-coverage.md)
   - [Check the lesson recording against the correct handout page](recipes/lesson-recording-quote-vs-handout-page.md)
   - [Match a podcast transcript to the main or alternate RSS enclosure](recipes/podcast-rss-alternate-enclosure.md)
   - [Verify an alternate podcast enclosure without claiming the transcript was checked](recipes/podcast-alternate-enclosure-integrity-vs-transcript.md)
