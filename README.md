@@ -524,6 +524,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate Shopify's compare-at price from observed price history](recipes/shopify-compare-at-price-vs-observed-price-history.md)
   - [Keep a Shopify product in a catalog audit when its price is hidden](recipes/shopify-missing-price-vs-product-identity.md)
   - [Distinguish Shopify backorders and pickup from shippable stock](recipes/shopify-variant-backorder-vs-shippable-stock.md)
+  - [Compare matching Shopify variant prices without falling back to the product minimum](recipes/shopify-comparison-price-range-vs-selected-variant.md)
   - [Keep wrong product matches out of a price history](recipes/keep-wrong-product-matches-out-of-price-history.md)
   - [Keep gift cards out of a physical-product audit](recipes/shopify-collection-gift-card-sample.md)
   - [Tell a structured product offer from an aggregate price range](recipes/product-jsonld-offer-vs-aggregate-price.md)
