@@ -144,6 +144,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Budget Reel transcript extra minutes per clip](recipes/instagram-reels-extra-minutes-per-clip.md)
   - [Budget Reel transcripts from existing datasets or public handles](recipes/instagram-reels-budget-existing-dataset-vs-handles.md)
 - [Podcast & Video Transcript](https://apify.com/tubetext/any-video-podcast-transcript) – podcast RSS / Apple Podcasts, X, Facebook, Loom, Twitch and audio files to text
+  - [Check which audio track to transcribe before exporting WAV](recipes/ffmpeg-transcript-explicit-audio-stream.md)
   - [Check voice-file byte and duration limits separately](recipes/voice-upload-size-and-duration-gates.md)
   - [Measure the actual thumbnail before using it as a large preview](recipes/video-thumbnail-declared-vs-decoded-size.md)
   - [Find a line in a Vimeo transcript or download the existing subtitle file](recipes/vimeo-transcript-view-vs-download.md)
