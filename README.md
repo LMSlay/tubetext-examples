@@ -81,6 +81,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check for a playable YouTube replay before extracting captions](recipes/youtube-live-replay-source-missing.md)
   - [Avoid saving interim live caption guesses as duplicate final subtitles](recipes/live-caption-interim-vs-final-results.md)
   - [Set the caption language in a YouTube embed before exporting subtitles](recipes/youtube-embed-caption-language-vs-export.md)
+  - [Check what a YouTube embed error says before retrying a transcript](recipes/youtube-embed-error-vs-caption-availability.md)
   - [Why Chrome shows captions when YouTube has no transcript](recipes/chrome-live-caption-not-youtube-transcript.md)
   - [Identify masked words in YouTube auto-caption exports](recipes/youtube-caption-masked-words.md)
   - [Check why AI fallback does not replace bad existing YouTube captions](recipes/youtube-auto-caption-quality-vs-fallback.md)
