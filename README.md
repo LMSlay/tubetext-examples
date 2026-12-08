@@ -90,6 +90,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Budget YouTube caption quota and shortlist videos before transcription](recipes/youtube-caption-quota-shortlist.md)
   - [Keep the original YouTube caption download before making an SRT](recipes/youtube-caption-download-source-format-vs-converted.md)
   - [Separate auto-synced subtitle timing from speech-generated caption text](recipes/youtube-caption-timing-vs-text-origin.md)
+  - [Check whether a YouTube transcript only contains forced captions](recipes/youtube-forced-captions-vs-full-transcript.md)
   - [Separate a listed YouTube caption track from permission to download it](recipes/youtube-caption-list-vs-download-permission.md)
   - [Check whether a processed YouTube caption track is still a draft](recipes/youtube-caption-draft-vs-published.md)
   - [Tell an empty YouTube allow list from an empty block list](recipes/youtube-empty-region-restriction-list.md)
