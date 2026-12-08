@@ -178,6 +178,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate podcast audio processing windows from retrieval chunks](recipes/podcast-audio-windows-vs-retrieval-chunks.md)
   - [Keep podcast passage IDs in a reading copy and resolve playback times on demand](recipes/podcast-segment-ids-vs-playback-timestamps.md)
   - [Keep podcast transcription language separate from translated notes](recipes/podcast-transcript-language-vs-translated-notes.md)
+  - [Check for a language switch before calling a transcript gap silent](recipes/podcast-language-switch-vs-silent-transcript-gap.md)
   - [Mark language changes in a bilingual HTML transcript](recipes/bilingual-transcript-html-language-of-parts.md)
   - [Check language detection before translating a short audio clip](recipes/short-audio-language-detection-before-translation.md)
   - [Tell the caption language apart from the language actually spoken](recipes/caption-language-vs-source-provenance.md)
