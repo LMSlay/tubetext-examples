@@ -166,6 +166,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [B 站 CC 字幕、语音稿和弹幕怎么选？](recipes/bilibili-transcript-vs-danmaku.md)
   - [核对 B 站多 P 课程的字幕覆盖](recipes/bilibili-multipart-transcript-coverage.md)
 - [Podcast Transcript](https://apify.com/tubetext/podcast-transcript) – podcast RSS feeds and Apple Podcasts episodes to text with Whisper AI
+  - [Find a podcast transcript when the RSS prefix changes](recipes/podcast-rss-transcript-xml-prefix.md)
   - [Keep long podcast transcripts from disappearing in spreadsheets](recipes/podcast-transcript-spreadsheet-cell-limits.md)
   - [Separate podcast audio processing windows from retrieval chunks](recipes/podcast-audio-windows-vs-retrieval-chunks.md)
   - [Keep podcast passage IDs in a reading copy and resolve playback times on demand](recipes/podcast-segment-ids-vs-playback-timestamps.md)
