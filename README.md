@@ -343,6 +343,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Map a source shot timestamp to each placement in an edit](recipes/video-shot-source-vs-edit-timeline-timecode.md)
   - [Check stored MP4 dimensions against visible orientation](recipes/video-rotation-metadata-vs-visible-orientation.md)
   - [Check display ratio before comparing squeezed video frames](recipes/video-display-aspect-ratio-vs-stored-dimensions.md)
+  - [Check HDR frame rendering before judging an on-screen overlay](recipes/video-hdr-frame-tone-map-vs-color-tag.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
