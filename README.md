@@ -115,6 +115,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Choose raw YouTube or TikTok comment rows vs an audience report](recipes/youtube-tiktok-comments-raw-vs-analysis.md)
   - [Triage public TikTok questions without treating the export as your inbox](recipes/tiktok-public-comments-vs-inbox-queue.md)
   - [Separate disabled YouTube comments from a confirmed empty sample](recipes/youtube-comments-disabled-vs-no-comments.md)
+  - [Keep held YouTube comments separate from public exports](recipes/youtube-held-comments-vs-published-export.md)
   - [Separate YouTube Community post comments from video threads](recipes/youtube-community-post-comments-vs-video-comments.md)
   - [Tell YouTube Top comments apart from a most-liked export](recipes/youtube-comment-like-count-vs-helpful-sort.md)
   - [Read a YouTube comment thread without mistaking embedded replies for the full list](recipes/youtube-comment-thread-vs-all-replies.md)
