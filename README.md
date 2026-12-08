@@ -166,6 +166,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Fix a transcript highlight with byte versus UTF-16 offsets](recipes/transcript-highlight-byte-vs-utf16-offset.md)
   - [Fix an SRT import offset in Final Cut Pro](recipes/final-cut-pro-srt-relative-vs-absolute.md)
   - [Check SRT cue ends against the actual media duration](recipes/check-srt-cue-end-against-media-duration.md)
+  - [Time H5P video questions from SRT captions](recipes/h5p-question-timing-from-srt.md)
   - [Check whether rendered voiceover fits a scene before exporting SRT](recipes/srt-cue-end-vs-voiceover-duration.md)
   - [Convert TTML frame offsets to SRT using the effective rate](recipes/ttml-frame-timecode-to-srt-milliseconds.md)
   - [Remap source subtitles after repeating or trimming a clip in Final Cut Pro](recipes/final-cut-remap-source-cues-after-recut.md)
