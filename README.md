@@ -383,6 +383,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Audit an App Store rating reset without losing older review evidence](recipes/apple-app-store-rating-reset-vs-written-reviews.md)
   - [Verify an App Store review summary against the correct storefront](recipes/apple-review-summary-territory-vs-export-evidence.md)
   - [Distinguish a pending App Store reply from a visible one](recipes/apple-review-reply-pending-vs-public.md)
+  - [Match App Store Connect replies to the review they answer](recipes/apple-app-store-review-response-linkage.md)
   - [Compare app review replies only where the export measures them](recipes/app-review-reply-field-by-platform.md)
   - [Separate Apple app-version reviews from reviews written after a release](recipes/apple-app-store-reviews-version-vs-date.md)
   - [Compare App Store phased rollout with measured version usage](recipes/apple-phased-release-review-denominator.md)
