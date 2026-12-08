@@ -346,6 +346,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check why an ad is missing from the next Ad Library export](recipes/meta-ad-library-missing-from-next-snapshot.md)
   - [Separate a Meta ad's reported start date from first observation](recipes/meta-ad-library-first-seen-vs-start-date.md)
   - [Compare Meta Ad Library countries without guessing targeting](recipes/meta-ad-library-country-filter-vs-targeting.md)
+  - [Compare Meta Ad Library spend ranges without inventing exact amounts](recipes/meta-ad-library-spend-range-vs-exact-rank.md)
   - [Choose an advertiser page or keyword query before collecting Meta ads](recipes/meta-ad-library-advertiser-vs-keyword.md)
   - [Tell a Meta Ad Library ID apart from creative variants](recipes/meta-ad-library-id-vs-creative-variants.md)
 
