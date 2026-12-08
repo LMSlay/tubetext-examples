@@ -126,6 +126,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Cite the intended occurrence of a repeated transcript phrase](recipes/repeated-transcript-phrase-citation.md)
   - [Find a transcript phrase split across two subtitle cues](recipes/transcript-phrase-across-subtitle-cues.md)
   - [Check whether subtitles are embedded in an MP4 or saved next to it](recipes/check-embedded-vs-sidecar-subtitles.md)
+  - [Import editable Premiere captions without inventing word timing](recipes/premiere-srt-cue-timing-vs-word-highlight.md)
   - [Diagnose an embedded MKV subtitle track that does not display](recipes/mkv-subtitle-track-vs-player-rendering.md)
   - [中文字幕导出卡住时，先查字体再决定是否重转录](recipes/cjk-srt-font-rendering-before-retranscribing.md)
 - [TikTok Transcript Scraper](https://apify.com/tubetext/tiktok-transcript) – TikTok captions plus Whisper AI, SRT and timestamps
