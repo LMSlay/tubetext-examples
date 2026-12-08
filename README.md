@@ -29,6 +29,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Reconcile a repeated Apify pay-per-event response](recipes/apify-ppe-retry-count-vs-posted-events.md)
   - [Check a Substack research archive before restarting an unfinished export](recipes/substack-archive-recover-unfinished-export.md)
   - [Choose a Substack post catalog or a source-linked research archive](recipes/substack-catalog-vs-source-linked-packs.md)
+  - [Resolve article links against the source before moving an export](recipes/article-export-resolve-relative-links-before-moving.md)
   - [Verify a public Substack post missing from the publication archive](recipes/substack-public-post-missing-from-archive.md)
   - [Distinguish a Substack topic tag page from archive coverage](recipes/substack-publication-tags-vs-full-archive.md)
   - [Verify a Substack quote when the email and edited web post disagree](recipes/substack-email-vs-edited-web-version.md)
