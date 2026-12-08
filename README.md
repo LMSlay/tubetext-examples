@@ -70,6 +70,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [YouTube Transcript Scraper](https://apify.com/tubetext/youtube-transcript-fast) – videos, Shorts, playlists and whole channels to text; Whisper AI when there are no captions
   - [Distinguish YouTube playlist additions from video release dates](recipes/youtube-playlist-added-date-vs-video-published-date.md)
   - [Map exported playlist transcripts by stable video ID](recipes/youtube-playlist-transcript-keyed-by-video-id.md)
+  - [Join YouTube search results to transcript candidates by video ID](recipes/youtube-search-result-vs-transcript-video-id.md)
   - [Separate a missing YouTube playlist video from missing captions](recipes/youtube-playlist-video-missing-vs-caption-missing.md)
   - [Distinguish a playlist reorder from a newly added video](recipes/youtube-playlist-reorder-vs-new-video.md)
   - [Decide whether a YouTube watch link means one video or a whole playlist](recipes/youtube-watch-url-video-vs-playlist-scope.md)
