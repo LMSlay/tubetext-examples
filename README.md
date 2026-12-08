@@ -442,6 +442,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check if a hotel price mismatch is actually a different itinerary](recipes/google-hotels-price-mismatch-vs-wrong-itinerary.md)
   - [Compare arrival-date and stay-through hotel minimum nights](recipes/google-hotels-arrival-minimum-vs-stay-through.md)
   - [Compare hotel offers with the same adult and child occupancy](recipes/google-hotels-child-ages-vs-guest-count.md)
+  - [Compare hotel quotes with the same room-by-room guest allocation](recipes/hotel-same-guest-count-vs-room-allocation.md)
   - [Check the hotel's minimum check-in age separately from the adult guest count](recipes/google-hotels-minimum-check-in-age-vs-adult-occupancy.md)
   - [Check the bookable bed configuration behind a hotel room name](recipes/google-hotels-room-name-vs-bed-configuration.md)
   - [Check the accessible room, not just the hotel’s accessibility label](recipes/google-hotels-accessible-property-vs-bookable-room.md)
