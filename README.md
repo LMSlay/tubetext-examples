@@ -285,6 +285,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Match HLS subtitle renditions by timeline, not media sequence](recipes/hls-live-media-sequence-vs-discontinuity-sequence.md)
   - [Check whether an HLS forced subtitle track is missing full captions](recipes/hls-forced-subtitles-vs-full-captions.md)
   - [Check WebVTT caption placement independently of timing](recipes/webvtt-cue-position-vs-timing.md)
+  - [Keep WebVTT word highlights separate from cue timing](recipes/webvtt-inline-timestamps-vs-cue-start.md)
   - [Align live transcript timestamps with a screen recording](recipes/transcript-time-offset-to-recording.md)
   - [Add a missing subtitle cue without overwriting the original transcript](recipes/correct-missing-caption-without-overwriting-source.md)
   - [Choose a speaker-label workflow for mixed podcast audio or separate tracks](recipes/podcast-speaker-labels-mixed-audio-vs-tracks.md)
