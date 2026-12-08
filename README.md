@@ -515,6 +515,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Verify a price citation after Markdown changes its formatting](recipes/price-evidence-formatting-vs-sku.md)
   - [Compare a listing price with an API amount in minor units](recipes/compare-listing-price-with-api-minor-units.md)
   - [Keep store pickup prices out of a delivered-price comparison](recipes/google-shopping-delivery-vs-store-pickup-price.md)
+  - [Match local inventory by exact product and store](recipes/google-merchant-local-inventory-product-store-key.md)
   - [Separate replacement parts from complete products before comparing prices](recipes/shopping-replacement-part-vs-full-product.md)
   - [Verify an idealo delivery estimate before a fixed deadline](recipes/idealo-delivery-window-vs-order-cutoff.md)
   - [Estimate idealo costs per product and market rather than rows](recipes/idealo-estimate-product-market-checks.md)
