@@ -464,6 +464,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare a hotel stay total with what you pay today](recipes/hotel-pay-now-vs-pay-at-property.md)
   - [Check the currency you'll be charged for a hotel stay](recipes/hotel-display-currency-vs-charge-currency.md)
   - [Compare hotel cancellation deadlines for matching rates](recipes/google-hotels-compare-cancellation-deadlines.md)
+  - [Compare a hotel's no-show fee separately from late cancellation](recipes/hotel-no-show-vs-late-cancellation.md)
   - [Keep different rates for the same hotel room](recipes/hotel-room-type-vs-rate-plan.md)
   - [Compare hotel breakfast coverage and per-meal cost](recipes/hotel-breakfast-property-amenity-vs-rate-inclusion.md)
   - [Check if a hotel price mismatch is actually a different itinerary](recipes/google-hotels-price-mismatch-vs-wrong-itinerary.md)
