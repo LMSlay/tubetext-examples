@@ -466,6 +466,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check the return policy for the exact Google Shopping offer](recipes/google-shopping-return-policy-vs-store-default.md)
   - [Separate Google Shopping preorders from backorders](recipes/google-shopping-preorder-vs-backorder.md)
   - [Separate Shopping destination exclusions from stock](recipes/google-shopping-excluded-destination-vs-stock.md)
+  - [Check which Merchant Center shipping services still apply after adding a label](recipes/google-merchant-shipping-label-vs-service.md)
   - [Check if a Google Shopping feed expired while the item is still in stock](recipes/google-merchant-feed-expiration-vs-stock.md)
 - [Amazon Product Search Scraper](https://apify.com/tubetext/amazon-product-search-scraper) – Amazon search results and product pages: price, rating, reviews, monthly sales signal, badges and specs
   - [Track coupon visibility separately from listed Amazon prices](recipes/amazon-coupon-vs-listed-price.md)
