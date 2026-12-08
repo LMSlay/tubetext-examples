@@ -477,6 +477,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check the return policy for the exact Google Shopping offer](recipes/google-shopping-return-policy-vs-store-default.md)
   - [Separate Google Shopping preorders from backorders](recipes/google-shopping-preorder-vs-backorder.md)
   - [Separate Shopping destination exclusions from stock](recipes/google-shopping-excluded-destination-vs-stock.md)
+  - [Separate a Google Shopping free-shipping threshold from a minimum order](recipes/google-shopping-free-shipping-threshold-vs-minimum-order.md)
   - [Check which Merchant Center shipping services still apply after adding a label](recipes/google-merchant-shipping-label-vs-service.md)
   - [Check shipping package dimensions separately from product size](recipes/google-merchant-shipping-weight-vs-dimensional-weight.md)
   - [Check if a Google Shopping feed expired while the item is still in stock](recipes/google-merchant-feed-expiration-vs-stock.md)
