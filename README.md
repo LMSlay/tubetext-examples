@@ -221,6 +221,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate a podcast RSS import lock from a missing transcript](recipes/podcast-rss-lock-vs-transcript.md)
   - [Keep Buzzsprout transcript timestamps when backing up a show](recipes/buzzsprout-backup-txt-vs-timed-transcript.md)
   - [Check what a latest-episode podcast schedule missed](recipes/podcast-latest-episode-schedule-coverage.md)
+  - [Check queue visibility before retrying a long podcast transcript](recipes/podcast-queue-visibility-vs-transcription-timeout.md)
   - [Separate a podcast live item from the published replay](recipes/podcast-live-item-vs-published-episode.md)
   - [Distinguish a podcast RSS episode limit from the whole archive](recipes/podcast-feed-episode-limit-vs-archive.md)
   - [Tell a blank podcast feed response from a feed with no episodes](recipes/podcast-rss-empty-response-vs-zero-episodes.md)
