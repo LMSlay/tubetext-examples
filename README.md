@@ -501,6 +501,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Rank recent card-only fuel prices without using cash fallbacks](recipes/gas-prices-cash-vs-credit.md)
   - [Rank regular and Unleaded 88 prices separately](recipes/gas-prices-e15-vs-regular-e10.md)
 - [Google Flights Scraper](https://apify.com/tubetext/google-flights-scraper) – flight prices for any route, a cheapest-day calendar and low/typical/high price insights
+  - [Check the stop count before calling a fare nonstop](recipes/google-flights-direct-vs-nonstop.md)
   - [Compare local flight times and elapsed duration](recipes/google-flights-local-times-vs-duration.md)
   - [Compare nearby-airport fares with ground transfer cost](recipes/google-flights-airport-vs-city-transfer-cost.md)
   - [Compare flight emissions without ranking the route-relative labels](recipes/google-flights-relative-emissions-vs-kg.md)
