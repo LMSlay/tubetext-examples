@@ -520,6 +520,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [idealo Price Scraper](https://apify.com/tubetext/idealo-price-scraper) – public merchant offer snapshots across six idealo markets
   - [Compare offers by total including shipping](recipes/idealo-compare-price-including-shipping.md)
   - [Separate a Google Shopping monthly installment from a pay-in-full price](recipes/google-shopping-installment-vs-pay-in-full.md)
+  - [Check whether a phone offer already includes its service contract](recipes/google-shopping-phone-contract-vs-device-price.md)
   - [Separate voucher prices from unconditional idealo totals](recipes/idealo-coupon-price-vs-unconditional-total.md)
   - [Verify a price citation after Markdown changes its formatting](recipes/price-evidence-formatting-vs-sku.md)
   - [Compare a listing price with an API amount in minor units](recipes/compare-listing-price-with-api-minor-units.md)
