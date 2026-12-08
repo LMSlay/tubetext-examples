@@ -451,6 +451,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Google Merchant Center: distinguish pack price from per-item price](recipes/google-merchant-multipack-vs-unit-price.md)
   - [Compare a retailer bundle separately from the base product](recipes/google-shopping-retailer-bundle-vs-base-product.md)
   - [Match Merchant Center prices by variant ID, not item group](recipes/google-merchant-item-group-vs-variant-id.md)
+  - [Check the selected variant in a Google Shopping click URL](recipes/google-shopping-canonical-vs-variant-click-url.md)
   - [Normalize Google Shopping unit prices across different volume bases](recipes/google-shopping-normalize-volume-price.md)
   - [Compare price per piece with price per kilogram when weight varies](recipes/shopping-estimated-piece-weight-vs-unit-price.md)
   - [Check a Google Shopping sale window before flagging a price mismatch](recipes/google-merchant-sale-window-timezone.md)
