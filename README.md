@@ -530,6 +530,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Match Merchant Center prices by variant ID, not item group](recipes/google-merchant-item-group-vs-variant-id.md)
   - [Tell a missing GTIN from a product without assigned identifiers](recipes/google-merchant-missing-gtin-vs-identifiers-do-not-exist.md)
   - [Check the selected variant in a Google Shopping click URL](recipes/google-shopping-canonical-vs-variant-click-url.md)
+  - [Separate store stars from product stars in Google Shopping](recipes/google-shopping-store-rating-vs-product-rating.md)
   - [Check whether a Google Shopping page offset returned new results](recipes/google-shopping-page-offset-vs-new-results.md)
   - [Normalize Google Shopping unit prices across different volume bases](recipes/google-shopping-normalize-volume-price.md)
   - [Compare price per piece with price per kilogram when weight varies](recipes/shopping-estimated-piece-weight-vs-unit-price.md)
