@@ -339,6 +339,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 
 - [Video Breakdown AI](https://apify.com/tubetext/video-breakdown-ai) – hook analysis, shot list, cut pacing, products shown and script of any TikTok, Reel or YouTube video
   - [Check that a video evidence frame came from the claimed time](recipes/video-keyframe-seek-vs-evidence-frame.md)
+  - [Share a video moment with a timestamp and text instead of a screenshot](recipes/video-evidence-timestamp-vs-frame-attachment.md)
   - [Check whether an AI video breakdown covers the ending](recipes/check-video-analysis-ending.md)
   - [Separate YouTube's paid-promotion label from the actual sponsor segment](recipes/youtube-paid-promotion-label-vs-sponsor-segment.md)
   - [Keep TTS performance directions separate from spoken transcript text](recipes/tts-performance-directions-vs-spoken-transcript.md)
