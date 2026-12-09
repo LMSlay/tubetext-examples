@@ -440,6 +440,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check why Steam Helpful quality settings still miss new feedback](recipes/steam-review-helpful-quality-filter-vs-unranked-window.md)
   - [Keep large Steam review IDs exact when parsing JSON](recipes/steam-review-id-json-number-precision.md)
   - [Separate Steam helpfulness votes from the number of issue reports](recipes/steam-review-helpfulness-vs-issue-frequency.md)
+  - [Keep Steam's funniest reviews separate from a release-feedback sample](recipes/steam-funny-sort-vs-representative-sample.md)
   - [Separate Steam review comments from visible developer replies](recipes/steam-review-comments-vs-developer-reply.md)
   - [Budget Steam review exports separately from AI reports](recipes/steam-reviews-vs-ai-report-budget.md)
   - [Check an export before moving to Steam GetAppReviews](recipes/steam-reviews-api-migration-checklist.md)
