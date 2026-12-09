@@ -321,6 +321,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate YouTube's paid-promotion label from the actual sponsor segment](recipes/youtube-paid-promotion-label-vs-sponsor-segment.md)
   - [Keep TTS performance directions separate from spoken transcript text](recipes/tts-performance-directions-vs-spoken-transcript.md)
   - [Compare YouTube thumbnail CTR with watch time in A/B tests](recipes/youtube-thumbnail-ctr-vs-watch-time-ab-test.md)
+  - [Check YouTube Dynamic Thumbnail surfaces and impression share](recipes/youtube-dynamic-thumbnail-share-vs-ctr.md)
   - [Check preview coverage even after a successful FFmpeg job](recipes/video-preview-chunk-coverage-vs-exit-status.md)
   - [Check what a game trailer shows in its first five seconds](recipes/game-trailer-first-five-seconds-evidence.md)
   - [Why Vimeo review comments stay with the old version after a restore](recipes/vimeo-restored-version-timecodes.md)
