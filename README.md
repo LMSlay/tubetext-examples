@@ -169,6 +169,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Find a line in a Vimeo transcript or download the existing subtitle file](recipes/vimeo-transcript-view-vs-download.md)
   - [Troubleshoot Vimeo automatic captions in the wrong language](recipes/vimeo-auto-captions-wrong-language.md)
   - [Turn on a default Vimeo caption track in an embed after checking availability](recipes/vimeo-embed-default-track-vs-upload.md)
+  - [Check the same YouTube caption language on your phone and TV](recipes/youtube-tv-caption-track-vs-mobile-translation.md)
   - [Repair a missing transcript section without shifting later captions](recipes/repair-transcript-gap-with-source-time.md)
   - [Check the recording manifest for missing audio before transcribing](recipes/recording-manifest-missing-chunk-vs-transcript-gap.md)
   - [Spot a transcript that looks complete but skips the middle](recipes/transcript-interior-coverage-gap.md)
