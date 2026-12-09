@@ -561,6 +561,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare matching Shopify variant prices without falling back to the product minimum](recipes/shopify-comparison-price-range-vs-selected-variant.md)
   - [Keep wrong product matches out of a price history](recipes/keep-wrong-product-matches-out-of-price-history.md)
   - [Keep gift cards out of a physical-product audit](recipes/shopify-collection-gift-card-sample.md)
+  - [Check Shopify product video captions separately from alt text](recipes/shopify-product-video-alt-text-vs-captions.md)
   - [Tell a structured product offer from an aggregate price range](recipes/product-jsonld-offer-vs-aggregate-price.md)
   - [Distinguish a product price's expiration from when it was last checked](recipes/product-price-valid-until-vs-last-checked.md)
 - [Gas Prices Scraper](https://apify.com/tubetext/gas-prices-scraper) – public station fuel-price observations in the US and Canada
