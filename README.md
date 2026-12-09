@@ -303,6 +303,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Fix SRT text encoding without retranscribing or moving cue times](recipes/srt-encoding-bom-vs-retranscription.md)
   - [Keep recurring terms consistent across subtitle translation batches](recipes/subtitle-glossary-consistency-across-batches.md)
   - [Correct technical caption terms without changing what was spoken](recipes/verify-caption-technical-term-without-changing-speech.md)
+  - [Fix Premiere captions after a ripple delete](recipes/premiere-ripple-delete-caption-timing.md)
   - [Check which WebVTT timestamps survive an SRT export](recipes/webvtt-inline-timestamps-vs-srt.md)
   - [Check a YouTube URL alias before retrying an n8n transcript](recipes/n8n-check-youtube-input-result-links.md)
   - [Join n8n transcript results by video ID instead of row order](recipes/n8n-transcript-merge-item-linking.md)
