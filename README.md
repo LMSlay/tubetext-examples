@@ -354,6 +354,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check where the payoff lands in a YouTube Shorts ad](recipes/youtube-shorts-ad-feed-vs-watch-page.md)
   - [Write a breakdown in English while retaining source-language offer evidence](recipes/video-breakdown-translate-analysis-retain-quotes.md)
   - [Estimate video breakdown batch cost before choosing a proxy mode](recipes/estimate-video-breakdown-batch-cost.md)
+  - [Compare video breakdown prices using your clip mix](recipes/video-breakdown-price-by-clip-mix.md)
   - [Screen a batch, then storyboard only the clips an editor needs](recipes/choose-video-breakdown-or-storyboard.md)
   - [Check whether video captions omit essential visual information](recipes/video-descriptive-transcript-vs-captions.md)
   - [Keep player captions when adding a collapsible transcript](recipes/collapsible-video-transcript-vs-caption-file.md)
