@@ -202,6 +202,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check for a language switch before calling a transcript gap silent](recipes/podcast-language-switch-vs-silent-transcript-gap.md)
   - [Mark language changes in a bilingual HTML transcript](recipes/bilingual-transcript-html-language-of-parts.md)
   - [Check language detection before translating a short audio clip](recipes/short-audio-language-detection-before-translation.md)
+  - [Handle an undetermined MKV audio language before transcription](recipes/mkv-audio-language-und-vs-transcription-hint.md)
   - [Map automatic language selection to the transcription API’s optional field](recipes/transcription-auto-language-vs-omitted-field.md)
   - [Tell the caption language apart from the language actually spoken](recipes/caption-language-vs-source-provenance.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
