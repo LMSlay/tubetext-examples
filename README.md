@@ -295,6 +295,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Keep WebVTT pronunciation guides readable in SRT](recipes/webvtt-ruby-vs-srt-reading.md)
   - [Preserve literal angle brackets in WebVTT cue text](recipes/webvtt-literal-tag-vs-cue-markup.md)
   - [Rename a transcript speaker without rerunning transcription](recipes/transcript-speaker-rename-stable-id.md)
+  - [Split a subtitle cue when the speaker changes halfway through](recipes/speaker-label-correction-vs-transcript-timing.md)
   - [Estimate per-file minute rounding for short transcription clips](recipes/audio-transcription-separate-files-started-minute.md)
   - [Check the actual response when hosted WebVTT subtitles do not load](recipes/webvtt-check-hosted-track-response.md)
   - [Read active WebVTT metadata cues without showing captions](recipes/webvtt-metadata-track-hidden-not-caption.md)
