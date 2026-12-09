@@ -232,6 +232,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Match a podcast clip to its episode before using the transcript](recipes/podcast-episode-number-vs-show-and-season.md)
   - [Find a public RSS source behind a Pocket Casts share link](recipes/pocket-casts-follow-link-vs-public-feed.md)
   - [Check whether a podcast RSS redirect lands on the right feed](recipes/apple-podcasts-rss-redirect-wrong-destination.md)
+  - [Troubleshoot a public RSS episode missing from Apple Podcasts](recipes/apple-podcasts-rss-episode-missing.md)
   - [Separate a podcast RSS import lock from a missing transcript](recipes/podcast-rss-lock-vs-transcript.md)
   - [Keep Buzzsprout transcript timestamps when backing up a show](recipes/buzzsprout-backup-txt-vs-timed-transcript.md)
   - [Check what a latest-episode podcast schedule missed](recipes/podcast-latest-episode-schedule-coverage.md)
