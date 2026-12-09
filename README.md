@@ -243,6 +243,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check podcast discovery filters before transcribing episodes](recipes/podcast-discovery-duration-gate-vs-transcript.md)
   - [Check when a podcast enclosure returns an HTML page instead of audio](recipes/podcast-rss-enclosure-html-vs-audio.md)
   - [Check the ETag before resuming a podcast audio download](recipes/podcast-audio-resume-changed-etag.md)
+  - [Check podcast feed and transcript freshness separately](recipes/podcast-rss-fetch-validator-per-resource.md)
   - [Check which YouTube video matches revised podcast RSS audio](recipes/youtube-rss-podcast-replaced-audio.md)
   - [Reuse a matching transcript after moving a podcast to a new host](recipes/podcast-host-migration-deduplicate-episodes.md)
   - [Tell a podcast RSS GUID apart from its page and audio links](recipes/podcast-rss-guid-vs-episode-link.md)
