@@ -202,6 +202,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check full episode coverage when a Spotify transcript hits the file limit](recipes/spotify-transcript-upload-limit-vs-episode-coverage.md)
   - [Change a Spotify episode preview or upload a promotional Clip](recipes/spotify-episode-preview-vs-promotional-clip.md)
   - [Check Spotify video overlays separately from podcast RSS audio](recipes/spotify-video-overlay-vs-podcast-rss-transcript.md)
+  - [Recheck chapter timestamps after replacing a podcast episode with video](recipes/podcast-transcript-timestamps-by-audio-video-edition.md)
   - [Tell embedded podcast chapters, RSS chapter files, and transcript cues apart](recipes/podcast-chapters-vs-transcript-cues.md)
   - [Find why a podcast chapter in the JSON is hidden from the jump menu](recipes/podcast-chapters-toc-hidden-marker.md)
   - [Check why chapter edits have not appeared in Apple Podcasts](recipes/apple-podcasts-chapter-refresh-vs-generation.md)
