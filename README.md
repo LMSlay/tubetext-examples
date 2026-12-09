@@ -45,6 +45,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Keep transcript CSV fields as literal text in Excel](recipes/transcript-csv-import-as-text.md)
   - [Check that an Airtable sample matches the CSV you share](recipes/airtable-filtered-view-vs-export.md)
   - [Flag a subtitle that parses correctly but is too fast to read](recipes/subtitle-reading-speed-vs-valid-timecodes.md)
+  - [Reflow a subtitle without moving its replay timestamp](recipes/caption-reflow-vs-sentence-replay-timestamps.md)
   - [Retrieve saved subtitle fields without loading the full transcript into chat](recipes/apify-read-existing-subtitles-without-full-transcript.md)
   - [Check why a VS Code Copilot session cannot see a configured MCP tool](recipes/vscode-copilot-mcp-configured-but-tools-missing.md)
   - [Find a missing comments tool by checking the copied Apify MCP URL](recipes/apify-mcp-comments-missing-from-copied-config.md)
