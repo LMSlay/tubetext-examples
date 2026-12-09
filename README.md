@@ -237,6 +237,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell a podcast RSS GUID apart from its page and audio links](recipes/podcast-rss-guid-vs-episode-link.md)
   - [Match a podcast clip to its episode before using the transcript](recipes/podcast-episode-number-vs-show-and-season.md)
   - [Find a public RSS source behind a Pocket Casts share link](recipes/pocket-casts-follow-link-vs-public-feed.md)
+  - [Share a Pocket Casts episode at a timestamp or send only a clip](recipes/pocket-casts-share-start-vs-bounded-clip.md)
   - [Check whether a podcast RSS redirect lands on the right feed](recipes/apple-podcasts-rss-redirect-wrong-destination.md)
   - [Troubleshoot a public RSS episode missing from Apple Podcasts](recipes/apple-podcasts-rss-episode-missing.md)
   - [Separate a podcast RSS import lock from a missing transcript](recipes/podcast-rss-lock-vs-transcript.md)
