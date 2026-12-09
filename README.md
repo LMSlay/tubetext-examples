@@ -385,6 +385,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Measure a visual reveal against the spoken number](recipes/video-overlay-lead-vs-spoken-number.md)
   - [Separate scene text from captions in a video breakdown](recipes/video-text-overlay-vs-caption-layer.md)
   - [Verify a short on-screen overlay before saying it never appeared](recipes/video-breakdown-brief-overlay-frame-sampling.md)
+  - [Review a video credit at its actual playback size](recipes/video-credit-legibility-at-playback-size.md)
   - [Label which parts of a short video support a breakdown](recipes/video-analysis-observed-intervals-vs-caption-only.md)
   - [Separate YouTube thumbnail copy from timestamped video evidence](recipes/youtube-thumbnail-vs-timestamp-evidence.md)
   - [Debug a video timestamp link that opens at 0:00](recipes/video-key-moments-clip-vs-seek-template.md)
