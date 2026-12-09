@@ -372,6 +372,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check in-feed safe zones even when the video size is correct](recipes/tiktok-ad-safe-zone-vs-video-dimensions.md)
   - [Separate TikTok Spark post engagement from paid campaign results](recipes/tiktok-spark-post-engagement-vs-paid-results.md)
   - [Check what a TikTok six-second video view actually counts](recipes/tiktok-six-second-view-vs-watch-duration.md)
+  - [Distinguish TikTok ad replay time from video completions](recipes/tiktok-ads-replay-time-vs-completions.md)
   Before running: review the [public output sample](https://apify.com/tubetext/video-ad-analyzer), then follow the [review-first creative brief walkthrough](https://dev.to/lmslay/turn-competitor-video-ads-into-an-original-creative-brief-with-source-links-27if).
   - [Analyze a fixed shortlist from a Meta Ad Library export](recipes/meta-ad-analyzer-fixed-shortlist.md)
   - [Decide whether a competitor ad tracker is worth paying for](recipes/meta-creative-swipe-file-vs-tracker.md)
