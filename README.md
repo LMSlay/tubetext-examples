@@ -173,6 +173,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Repair a missing transcript section without shifting later captions](recipes/repair-transcript-gap-with-source-time.md)
   - [Check the recording manifest for missing audio before transcribing](recipes/recording-manifest-missing-chunk-vs-transcript-gap.md)
   - [Spot a transcript that looks complete but skips the middle](recipes/transcript-interior-coverage-gap.md)
+  - [Report caption coverage without treating unknown speech as zero](recipes/caption-coverage-no-speech-vs-zero.md)
   - [Check a quiet audio tail before calling it no speech](recipes/ffmpeg-silencedetect-quiet-tail-vs-no-speech.md)
   - [Fix a transcript highlight with byte versus UTF-16 offsets](recipes/transcript-highlight-byte-vs-utf16-offset.md)
   - [Fix an SRT import offset in Final Cut Pro](recipes/final-cut-pro-srt-relative-vs-absolute.md)
