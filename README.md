@@ -467,6 +467,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate Early Access reviews from launch feedback](recipes/steam-review-early-access-vs-current-release.md)
   - [Track Steam Early Access flag changes after a review edit](recipes/steam-early-access-flag-after-review-edit.md)
   - [Separate Steam review language, developer replies, and score label locale](recipes/steam-review-language-vs-developer-reply.md)
+  - [Separate Steam review language from game language support](recipes/steam-review-language-vs-supported-game-language.md)
   - [Separate Steam language-specific scores from review counts in an export](recipes/steam-review-language-score-threshold-vs-review-count.md)
   - [Deduplicate Helpful and Recent Steam review samples before indexing](recipes/steam-review-dedup-helpful-recent.md)
   - [Check why Steam Helpful quality settings still miss new feedback](recipes/steam-review-helpful-quality-filter-vs-unranked-window.md)
