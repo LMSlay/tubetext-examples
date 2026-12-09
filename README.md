@@ -134,6 +134,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Import editable Premiere captions without inventing word timing](recipes/premiere-srt-cue-timing-vs-word-highlight.md)
   - [Check whether a short Premiere caption survives the frame grid](recipes/premiere-short-caption-vs-frame-grid.md)
   - [Check why YouTube captions appear twice after a Premiere export](recipes/youtube-double-captions-burned-in-vs-player.md)
+  - [Review captions for meaningful sounds missing from dialogue](recipes/caption-meaningful-sounds-vs-dialogue.md)
   - [Diagnose an embedded MKV subtitle track that does not display](recipes/mkv-subtitle-track-vs-player-rendering.md)
   - [中文字幕导出卡住时，先查字体再决定是否重转录](recipes/cjk-srt-font-rendering-before-retranscribing.md)
 - [TikTok Transcript Scraper](https://apify.com/tubetext/tiktok-transcript) – TikTok captions plus Whisper AI, SRT and timestamps
