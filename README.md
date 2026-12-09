@@ -286,6 +286,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate Apple Podcasts playback engagement from transcript use](recipes/apple-podcasts-engaged-listeners-vs-transcript-use.md)
   - [Troubleshoot a missing Apple Podcasts transcript](recipes/apple-podcasts-transcript-not-showing.md)
   - [Verify a corrected transcript replaced Apple’s generated copy](recipes/apple-podcasts-transcript-attribution-after-correction.md)
+  - [Verify an Apple Podcasts quote separately from its share link](recipes/apple-podcasts-shared-quote-vs-transcript-source.md)
   - [Check an episode's Apple Podcasts explicit label before redoing a transcript](recipes/apple-podcast-episode-explicit-flag-vs-transcript.md)
   - [Select the full podcast episode rather than its trailer or bonus](recipes/podcast-full-episode-vs-trailer.md)
   - [Check whether an RSS migration dropped podcast episode types](recipes/podcast-rss-episode-type-vs-transcript.md)
