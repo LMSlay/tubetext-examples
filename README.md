@@ -257,6 +257,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Why YouTube's dubbed audio and transcript use different languages](recipes/youtube-auto-dub-caption-language.md)
   - [Replace one YouTube dub without reuploading the video](recipes/youtube-replace-dub-audio-without-replacing-video.md)
   - [Separate YouTube audio-language watch time from subtitle usage](recipes/youtube-audio-language-vs-subtitle-analytics.md)
+  - [Read auto-translated subtitle usage before commissioning a translation](recipes/youtube-subtitle-usage-vs-auto-translation-language.md)
   - [Keep the original caption when a translation request fails](recipes/youtube-caption-translation-failure-vs-track-missing.md)
   - [Check the actual language of a fallback caption track](recipes/youtube-caption-requested-vs-fallback-language.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
