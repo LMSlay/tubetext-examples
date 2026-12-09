@@ -496,6 +496,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare price per piece with price per kilogram when weight varies](recipes/shopping-estimated-piece-weight-vs-unit-price.md)
   - [Check a Google Shopping sale window before flagging a price mismatch](recipes/google-merchant-sale-window-timezone.md)
   - [Separate an observed sale price from a Google Shopping badge](recipes/google-shopping-sale-price-vs-sale-badge.md)
+  - [Compare a reported Google Shopping 30-day low with today's delivered offer](recipes/google-shopping-30day-low-vs-current-offer.md)
   - [Check which Shopping items count toward a promotion](recipes/google-shopping-promotion-eligible-items.md)
   - [Compare annual subscription quotes without carrying over monthly add-ons](recipes/subscription-annual-quote-vs-monthly-addon.md)
   - [Check whether a corrected Shopping price means the feed is fixed](recipes/google-merchant-automatic-update-vs-feed.md)
