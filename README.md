@@ -205,6 +205,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Map automatic language selection to the transcription API’s optional field](recipes/transcription-auto-language-vs-omitted-field.md)
   - [Tell the caption language apart from the language actually spoken](recipes/caption-language-vs-source-provenance.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
+  - [Fix a podcast transcript cue that crosses an inserted ad](recipes/podcast-ad-insertion-cue-crosses-cut.md)
   - [Check Apple Podcasts timestamps in both free and subscriber audio](recipes/apple-podcasts-free-vs-subscriber-audio-timestamps.md)
   - [Share a verified Spotify podcast quote: tracking link versus timestamped player](recipes/spotify-podcast-quote-share-link-vs-embed.md)
   - [Check if a corrected Spotify transcript is distributed through RSS](recipes/spotify-transcript-visible-vs-rss-distribution.md)
