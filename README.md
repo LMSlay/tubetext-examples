@@ -294,6 +294,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Show subtitles without replacing the Apple Podcasts video](recipes/apple-video-podcast-transcript-vs-subtitles.md)
   - [Attach separate WebVTT language tracks to a web player](recipes/webvtt-separate-language-tracks.md)
   - [Make WebVTT speaker names readable where needed](recipes/webvtt-voice-span-vs-visible-speaker.md)
+  - [Review Hebrew and English in the same WebVTT cue](recipes/webvtt-hebrew-english-cue-order-vs-display.md)
   - [Keep WebVTT pronunciation guides readable in SRT](recipes/webvtt-ruby-vs-srt-reading.md)
   - [Preserve literal angle brackets in WebVTT cue text](recipes/webvtt-literal-tag-vs-cue-markup.md)
   - [Rename a transcript speaker without rerunning transcription](recipes/transcript-speaker-rename-stable-id.md)
