@@ -220,6 +220,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Offer a plain transcript when subtitle timings are unavailable](recipes/subtitle-export-valid-timing-vs-plain-transcript.md)
   - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
+  - [Check whether a podcast transcript is readable outside its player](recipes/podcast-transcript-page-html-vs-player-data.md)
   - [Distinguish a podcast source article from its spoken transcript](recipes/podcast-article-vs-spoken-transcript.md)
   - [Verify a spoken number before copying it from a transcript](recipes/verify-spoken-numbers-against-timed-transcript.md)
   - [Check critical fields separately from transcript word error rate](recipes/transcript-word-error-rate-vs-critical-field-accuracy.md)
