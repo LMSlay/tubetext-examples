@@ -356,6 +356,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
   - [Check cuts against actual frame times in variable-frame-rate footage](recipes/video-variable-frame-rate-shot-timestamps.md)
   - [Verify a short on-screen overlay before saying it never appeared](recipes/video-breakdown-brief-overlay-frame-sampling.md)
+  - [Label which parts of a short video support a breakdown](recipes/video-analysis-observed-intervals-vs-caption-only.md)
   - [Separate YouTube thumbnail copy from timestamped video evidence](recipes/youtube-thumbnail-vs-timestamp-evidence.md)
   - [Debug a video timestamp link that opens at 0:00](recipes/video-key-moments-clip-vs-seek-template.md)
   - [Map a source shot timestamp to each placement in an edit](recipes/video-shot-source-vs-edit-timeline-timecode.md)
