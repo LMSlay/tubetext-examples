@@ -411,6 +411,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check for audio description in an HLS dialogue transcript](recipes/hls-audio-description-vs-dialogue-track.md)
   - [Keep superseded transcripts out of current-answer search](recipes/transcript-retrieval-current-vs-superseded.md)
   - [Fix native WebVTT caption contrast without re-exporting](recipes/webvtt-native-cue-style-vs-page-css.md)
+  - [Check whether the audio ends before the video](recipes/audio-stream-duration-vs-video-runtime.md)
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
   - [Record a spoken video claim and its on-screen limit separately](recipes/video-claim-vs-on-screen-qualification.md)
