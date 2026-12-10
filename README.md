@@ -160,6 +160,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check speaker attribution when voices overlap in a TikTok Duet](recipes/tiktok-duet-overlap-vs-speaker-attribution.md)
 - [Instagram Reels Transcript](https://apify.com/tubetext/instagram-reels-transcript) – reel links or @usernames to text with Whisper AI
   - [Distinguish Reel post captions, speech and on-screen text](recipes/instagram-reel-caption-vs-transcript.md)
+  - [Review conflicting ingredient quantities from short videos](recipes/review-ingredient-quantity-conflicts-from-short-video.md)
   - [Choose a Reel embed or a speech transcript](recipes/instagram-reels-oembed-vs-transcript.md)
   - [Identify a tool shown in a Reel without a link](recipes/instagram-reels-identify-tools-from-caption-and-ocr.md)
   - [Monitor newly posted Reels without counting old pinned videos](recipes/instagram-reels-monitoring-publication-date.md)
