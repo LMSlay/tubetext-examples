@@ -422,6 +422,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check cue times when a transcript succeeds but SRT is empty](recipes/transcript-text-is-not-a-timed-subtitle.md)
   - [Measure first-use browser transcription separately from warm runs](recipes/browser-transcription-cold-vs-warm-model.md)
   - [Tell an empty HLS subtitle interval from a missing segment](recipes/hls-empty-webvtt-segment-vs-fetch-failure.md)
+  - [Keep one WebVTT cue when it crosses two HLS segments](recipes/hls-webvtt-cross-segment-cue-deduplication.md)
   - [Check the publisher's duration cap before shortening a Reel](recipes/reels-publisher-duration-cap-vs-platform-limit.md)
   - [Make transcript search find full-width text without rewriting quotes](recipes/transcript-search-normalization-vs-source-text.md)
   - [Check Overcast search separately from public RSS access](recipes/overcast-podcast-search-vs-rss-subscribe.md)
