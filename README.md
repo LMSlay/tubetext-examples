@@ -404,6 +404,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Measure first-use browser transcription separately from warm runs](recipes/browser-transcription-cold-vs-warm-model.md)
   - [Tell an empty HLS subtitle interval from a missing segment](recipes/hls-empty-webvtt-segment-vs-fetch-failure.md)
   - [Check the publisher's duration cap before shortening a Reel](recipes/reels-publisher-duration-cap-vs-platform-limit.md)
+  - [Make transcript search find full-width text without rewriting quotes](recipes/transcript-search-normalization-vs-source-text.md)
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
   - [Record a spoken video claim and its on-screen limit separately](recipes/video-claim-vs-on-screen-qualification.md)
