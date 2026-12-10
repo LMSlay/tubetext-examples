@@ -165,6 +165,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
 - [Podcast & Video Transcript](https://apify.com/tubetext/any-video-podcast-transcript) – podcast RSS / Apple Podcasts, X, Facebook, Loom, Twitch and audio files to text
   - [Check which audio track to transcribe before exporting WAV](recipes/ffmpeg-transcript-explicit-audio-stream.md)
   - [Match captions to the player timeline after FFmpeg remuxing](recipes/ffmpeg-copyts-vs-player-relative-captions.md)
+  - [Check whether Microsoft 365 search finds a video by its caption text](recipes/microsoft-365-video-caption-search-vs-player-search.md)
   - [Map extracted WAV cue times back to the original video](recipes/extracted-wav-zero-vs-container-timestamp.md)
   - [Distinguish a fixed subtitle offset from timing drift](recipes/subtitle-fixed-offset-vs-linear-clock-drift.md)
   - [Review a Subtitle Edit batch preset before transcribing again](recipes/subtitle-edit-batch-preset-vs-retranscription.md)
