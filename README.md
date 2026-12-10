@@ -408,6 +408,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check Overcast search separately from public RSS access](recipes/overcast-podcast-search-vs-rss-subscribe.md)
   - [Separate Whisper's no-speech signal from transcript accuracy](recipes/whisper-no-speech-vs-transcript-confidence.md)
   - [Check quiet speech separately from file-level loudness](recipes/audio-loudness-target-vs-quiet-speech.md)
+  - [Check for audio description in an HLS dialogue transcript](recipes/hls-audio-description-vs-dialogue-track.md)
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
   - [Record a spoken video claim and its on-screen limit separately](recipes/video-claim-vs-on-screen-qualification.md)
