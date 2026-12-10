@@ -1,0 +1,9 @@
+# Check your publisher's duration cap before shortening an Instagram Reel
+
+If an automated publisher refuses a 55-second clip but Instagram accepts the same file manually, don't assume that Instagram has a 40-second Reel limit. The tool may have rejected it locally, before Meta received anything.
+
+1. **Locate the refusal.** In an existing job log, check whether the scheduler logged its own validation error or whether there is a Meta media-container ID and an error or status from Meta. If nothing was sent, the job can't demonstrate an Instagram limit. Missing logs alone don't prove that no request was sent.
+2. **Compare the right media type.** For an integration using this route, [Meta's media reference](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media#reels-specs) lists separate specifications by media type. Match the actual `REELS` route before checking duration, size and encoding. A successful manual publish doesn't prove that your API route, app permissions, or file transfer can do the same.
+3. **Keep the original cut and timing.** Don't re-cut or re-transcribe just because a queue rejected the file. First check the per-account publisher rule and applicable platform settings. If an authorized shorter cut is needed, retime against that exported cut. If the clip was already published manually, record the actual post and keep it out of any retry queue.
+
+For a synthetic boundary check, a 40-second internal cap should accept a 39-second clip for that step and reject a 41-second clip before submission. This checks the scheduler rule only. A clip that passes still needs the downstream processing/publish confirmation described in [Meta's content-publishing guide](https://developers.facebook.com/documentation/instagram-platform/content-publishing/). These examples do not represent live publishing tests or changes to any account.
