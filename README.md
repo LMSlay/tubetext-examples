@@ -195,6 +195,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check whether rendered voiceover fits a scene before exporting SRT](recipes/srt-cue-end-vs-voiceover-duration.md)
   - [Shift narration captions onto the finished video's clock](recipes/narration-offset-after-mix-vs-caption-clock.md)
   - [Remap captions when only one section changes speed](recipes/caption-time-map-for-one-speed-ramped-section.md)
+  - [Check the exported demo GIF for frame dwell and loop clarity](recipes/demo-gif-frame-dwell-vs-video-cut.md)
   - [Convert TTML frame offsets to SRT using the effective rate](recipes/ttml-frame-timecode-to-srt-milliseconds.md)
   - [Remap source subtitles after repeating or trimming a clip in Final Cut Pro](recipes/final-cut-remap-source-cues-after-recut.md)
   - [Fix subtitle drift after speeding up idle time in a tutorial](recipes/remap-srt-after-speeding-up-tutorial-idle-time.md)
