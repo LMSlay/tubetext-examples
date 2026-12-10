@@ -169,6 +169,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check a captioned Moodle walkthrough without mistaking opened for learned](recipes/moodle-captioned-video-view-vs-comprehension.md)
   - [Turn transcript timestamps into Audacity audio-review regions](recipes/audacity-transcript-review-region-labels.md)
   - [Check the OBS microphone track before transcribing](recipes/obs-microphone-track-for-transcript.md)
+  - [Check cached podcast outputs for speaker labels and translated notes](recipes/podcast-cache-speaker-labels-and-translation-variants.md)
   - [Map extracted WAV cue times back to the original video](recipes/extracted-wav-zero-vs-container-timestamp.md)
   - [Distinguish a fixed subtitle offset from timing drift](recipes/subtitle-fixed-offset-vs-linear-clock-drift.md)
   - [Review a Subtitle Edit batch preset before transcribing again](recipes/subtitle-edit-batch-preset-vs-retranscription.md)
