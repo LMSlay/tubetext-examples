@@ -164,6 +164,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Budget Reel transcripts from existing datasets or public handles](recipes/instagram-reels-budget-existing-dataset-vs-handles.md)
 - [Podcast & Video Transcript](https://apify.com/tubetext/any-video-podcast-transcript) – podcast RSS / Apple Podcasts, X, Facebook, Loom, Twitch and audio files to text
   - [Check which audio track to transcribe before exporting WAV](recipes/ffmpeg-transcript-explicit-audio-stream.md)
+  - [Match captions to the player timeline after FFmpeg remuxing](recipes/ffmpeg-copyts-vs-player-relative-captions.md)
   - [Map extracted WAV cue times back to the original video](recipes/extracted-wav-zero-vs-container-timestamp.md)
   - [Distinguish a fixed subtitle offset from timing drift](recipes/subtitle-fixed-offset-vs-linear-clock-drift.md)
   - [Review a Subtitle Edit batch preset before transcribing again](recipes/subtitle-edit-batch-preset-vs-retranscription.md)
