@@ -57,6 +57,8 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 
 ## Find an n8n workflow by task
 
+- [Connect Docker-hosted n8n to TubeText's hosted MCP](recipes/n8n-docker-hosted-tubetext-mcp.md) · Verify discovery before running a transcript.
+
 [Setup, costs and verification scope](n8n/README.md) · Templates use built-in nodes; downloads are free, Actor/service execution can incur charges.
 - [YouTube + TikTok links → transcript text](n8n/youtube-tiktok-transcripts.json) · Separate successful content and diagnostics.
 - [Video hooks + shot lists → Google Sheets](n8n/video-hooks-shot-lists-to-sheets.json) · AI analysis, not proof of ad performance.
