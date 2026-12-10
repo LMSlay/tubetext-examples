@@ -441,6 +441,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   Before running: review the [public output sample](https://apify.com/tubetext/video-ad-analyzer), then follow the [review-first creative brief walkthrough](https://dev.to/lmslay/turn-competitor-video-ads-into-an-original-creative-brief-with-source-links-27if).
   - [Analyze a fixed shortlist from a Meta Ad Library export](recipes/meta-ad-analyzer-fixed-shortlist.md)
   - [Decide whether a competitor ad tracker is worth paying for](recipes/meta-creative-swipe-file-vs-tracker.md)
+  - [Check whether two video ads differ only in the opening](recipes/video-ad-hook-swap-vs-matched-body.md)
   - [Track new Google Ads creative IDs separately from new videos](recipes/google-ads-video-vs-creative-ids.md)
   - [Separate the Google Ads advertiser from the displayed payer](recipes/google-ads-advertiser-vs-payer.md)
   - [Separate Google video ad engaged-view conversions from click conversions](recipes/google-video-ad-engaged-view-vs-click-conversions.md)
