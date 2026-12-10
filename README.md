@@ -193,6 +193,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check SRT cue ends against the actual media duration](recipes/check-srt-cue-end-against-media-duration.md)
   - [Time H5P video questions from SRT captions](recipes/h5p-question-timing-from-srt.md)
   - [Check whether rendered voiceover fits a scene before exporting SRT](recipes/srt-cue-end-vs-voiceover-duration.md)
+  - [Shift narration captions onto the finished video's clock](recipes/narration-offset-after-mix-vs-caption-clock.md)
   - [Convert TTML frame offsets to SRT using the effective rate](recipes/ttml-frame-timecode-to-srt-milliseconds.md)
   - [Remap source subtitles after repeating or trimming a clip in Final Cut Pro](recipes/final-cut-remap-source-cues-after-recut.md)
   - [Fix subtitle drift after speeding up idle time in a tutorial](recipes/remap-srt-after-speeding-up-tutorial-idle-time.md)
