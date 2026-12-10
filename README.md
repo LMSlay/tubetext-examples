@@ -145,6 +145,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check whether subtitles are embedded in an MP4 or saved next to it](recipes/check-embedded-vs-sidecar-subtitles.md)
   - [Import editable Premiere captions without inventing word timing](recipes/premiere-srt-cue-timing-vs-word-highlight.md)
   - [Check whether a short Premiere caption survives the frame grid](recipes/premiere-short-caption-vs-frame-grid.md)
+  - [Verify both language sidecars after exporting captions in Premiere](recipes/premiere-bilingual-srt-sidecar-track-check.md)
   - [Check why YouTube captions appear twice after a Premiere export](recipes/youtube-double-captions-burned-in-vs-player.md)
   - [Review captions for meaningful sounds missing from dialogue](recipes/caption-meaningful-sounds-vs-dialogue.md)
   - [Diagnose an embedded MKV subtitle track that does not display](recipes/mkv-subtitle-track-vs-player-rendering.md)
