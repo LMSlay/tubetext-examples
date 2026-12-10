@@ -248,6 +248,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Verify a spoken number before copying it from a transcript](recipes/verify-spoken-numbers-against-timed-transcript.md)
   - [Check critical fields separately from transcript word error rate](recipes/transcript-word-error-rate-vs-critical-field-accuracy.md)
   - [Compare transcript versions against the same corrected reference](recipes/transcript-model-benchmark-frozen-corrections.md)
+  - [Carry manual transcript corrections to a new ASR export](recipes/reconcile-manual-transcript-edits-after-engine-switch.md)
   - [Compare transcript providers without treating cue count as coverage](recipes/youtube-transcript-provider-segment-count-vs-coverage.md)
   - [Separate transcript cache hits from fresh-video coverage](recipes/transcript-provider-cache-hit-vs-cold-coverage.md)
   - [Check the lesson recording against the correct handout page](recipes/lesson-recording-quote-vs-handout-page.md)
