@@ -23,6 +23,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 - [`recipes/`](recipes/) – multi-Actor pipelines (chain one Actor's dataset into another).
   - [Check why WebVTT captions scroll away before their end time](recipes/webvtt-scroll-region-vs-cue-duration.md)
   - [Find the original Apify dataset when a Pipedream result has no inline output](recipes/pipedream-apify-empty-output-dataset.md)
+  - [Migrate a Pipedream YouTube-to-transcript workflow without duplicate rows](recipes/pipedream-youtube-transcript-migration-deduplication.md)
   - [Check webhook delivery separately from a transcript import](recipes/apify-webhook-delivery-vs-dataset-import.md)
   - [Check transcript readiness separately from an Apify output link](recipes/apify-output-link-vs-ready-transcript.md)
   - [Recover the original Apify run after an MCP timeout](recipes/apify-mcp-recover-actor-run-after-timeout.md)
