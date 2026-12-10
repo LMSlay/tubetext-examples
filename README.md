@@ -128,6 +128,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Tell YouTube Top comments apart from a most-liked export](recipes/youtube-comment-like-count-vs-helpful-sort.md)
   - [Read a YouTube comment thread without mistaking embedded replies for the full list](recipes/youtube-comment-thread-vs-all-replies.md)
   - [Compare reported YouTube replies with replies actually exported](recipes/youtube-thread-reported-vs-exported-replies.md)
+  - [Prepare visible YouTube comment text for a sentiment export](recipes/youtube-comment-sentiment-visible-text-vs-html.md)
   - [Check whether a YouTube comment was edited or genuinely new](recipes/youtube-comment-edited-vs-new.md)
   - [Report comment mentions separately from replay peaks](recipes/report-comment-mentions-separately-from-replay-peaks.md)
   - [Distinguish YouTube live chat replay from video comments](recipes/youtube-live-chat-replay-vs-video-comments.md)
