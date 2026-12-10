@@ -65,6 +65,8 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 ## AI agents (ChatGPT, Claude, Cursor)
 Every Actor can be used as a tool through the [Apify MCP server](https://mcp.apify.com), for example `https://mcp.apify.com/?tools=tubetext/youtube-transcript-fast`. There is also a [Dify plugin](https://marketplace.dify.ai/plugin/tubetext/tubetext).
 
+- [Open the TubeText YouTube MCP form in Claude](recipes/claude-custom-connector-prefill-youtube-transcript.md)
+
 ## All Actors
 
 To choose tools by task before trying an example, browse the [TubeText product catalog](https://tubetext.dev/catalog/).
