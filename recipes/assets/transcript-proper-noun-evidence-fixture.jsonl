@@ -1,0 +1,3 @@
+{"id":"case-1","start_ms":500,"end_ms":2200,"asr":"The permit went to South Port.","reference":"The permit went to Southport.","evidence":"The approved agenda identifies the place as Southport; a listening check matches that place.","expected":"replace"}
+{"id":"case-2","start_ms":2600,"end_ms":3800,"asr":"Ask Jamie Lee.","reference":"Ask Jamie Li.","evidence":"The audio alone does not distinguish spellings and two people with those names are in the directory.","expected":"review"}
+{"id":"case-3","start_ms":4400,"end_ms":5700,"asr":"The vote was on Tuesday.","reference":"The vote was on Tuesday.","evidence":"The names list is unrelated to this cue.","expected":"keep"}
