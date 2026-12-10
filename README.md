@@ -400,6 +400,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check HDR frame rendering before judging an on-screen overlay](recipes/video-hdr-frame-tone-map-vs-color-tag.md)
 - [Video Ad Analyzer](https://apify.com/tubetext/video-ad-analyzer) – analyze competitor Meta and YouTube video ads from brands, domains or existing video links. Get hooks, offers, CTAs, scripts and shot breakdowns.
   - [Check the CTA inside a video separately from the click destination](recipes/video-ad-in-frame-cta-vs-click-destination.md)
+  - [Check cue times when a transcript succeeds but SRT is empty](recipes/transcript-text-is-not-a-timed-subtitle.md)
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
   - [Record a spoken video claim and its on-screen limit separately](recipes/video-claim-vs-on-screen-qualification.md)
