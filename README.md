@@ -338,6 +338,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Make a readable WebVTT copy without inventing punctuation](recipes/webvtt-reading-copy-without-punctuation.md)
   - [Fix SRT line breaks without changing when captions appear](recipes/srt-line-breaks-without-retiming.md)
   - [Fix SRT text encoding without retranscribing or moving cue times](recipes/srt-encoding-bom-vs-retranscription.md)
+  - [Check which subtitle cues survived an accepted upload](recipes/subtitle-upload-acceptance-vs-cues-preserved.md)
   - [Keep recurring terms consistent across subtitle translation batches](recipes/subtitle-glossary-consistency-across-batches.md)
   - [Correct technical caption terms without changing what was spoken](recipes/verify-caption-technical-term-without-changing-speech.md)
   - [Count which transcript name corrections your evidence can support](recipes/transcript-proper-noun-evidence-coverage.md)
