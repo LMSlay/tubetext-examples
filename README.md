@@ -351,6 +351,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check that a video evidence frame came from the claimed time](recipes/video-keyframe-seek-vs-evidence-frame.md)
   - [Share a video moment with a timestamp and text instead of a screenshot](recipes/video-evidence-timestamp-vs-frame-attachment.md)
   - [Check whether an AI video breakdown covers the ending](recipes/check-video-analysis-ending.md)
+  - [Compare video variants by cost per usable export](recipes/video-variant-cost-per-accepted-render.md)
   - [Separate YouTube's paid-promotion label from the actual sponsor segment](recipes/youtube-paid-promotion-label-vs-sponsor-segment.md)
   - [Keep TTS performance directions separate from spoken transcript text](recipes/tts-performance-directions-vs-spoken-transcript.md)
   - [Compare YouTube thumbnail CTR with watch time in A/B tests](recipes/youtube-thumbnail-ctr-vs-watch-time-ab-test.md)
