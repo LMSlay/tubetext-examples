@@ -414,6 +414,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Fix native WebVTT caption contrast without re-exporting](recipes/webvtt-native-cue-style-vs-page-css.md)
   - [Check whether the audio ends before the video](recipes/audio-stream-duration-vs-video-runtime.md)
   - [Find HLS in-stream captions when no subtitle file is listed](recipes/hls-instream-captions-vs-subtitle-uri.md)
+  - [Load the HLS fMP4 initialization section before decoding audio fragments](recipes/hls-fmp4-init-map-vs-audio-fragments.md)
   - [Shortlist videos before running dataset analysis](recipes/video-ad-analyzer-shortlist-before-analysis.md)
   - [Build an ad inspiration library and verify claims before reuse](recipes/video-ad-reference-library-verify-claims.md)
   - [Record a spoken video claim and its on-screen limit separately](recipes/video-claim-vs-on-screen-qualification.md)
