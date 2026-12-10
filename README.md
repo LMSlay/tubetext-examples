@@ -383,6 +383,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Separate TikTok paid placements from creator disclosures](recipes/tiktok-commercial-library-ads-vs-other-content.md)
   - [Separate video edit pacing from story beats](recipes/video-edit-cut-rate-vs-story-beats.md)
   - [Check cuts against actual frame times in variable-frame-rate footage](recipes/video-variable-frame-rate-shot-timestamps.md)
+  - [Keep speech searchable when it crosses a shot boundary](recipes/video-shot-boundaries-vs-searchable-speech.md)
   - [Measure a visual reveal against the spoken number](recipes/video-overlay-lead-vs-spoken-number.md)
   - [Separate scene text from captions in a video breakdown](recipes/video-text-overlay-vs-caption-layer.md)
   - [Verify a short on-screen overlay before saying it never appeared](recipes/video-breakdown-brief-overlay-frame-sampling.md)
