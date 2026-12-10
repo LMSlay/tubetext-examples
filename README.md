@@ -26,6 +26,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Check webhook delivery separately from a transcript import](recipes/apify-webhook-delivery-vs-dataset-import.md)
   - [Check transcript readiness separately from an Apify output link](recipes/apify-output-link-vs-ready-transcript.md)
   - [Recover the original Apify run after an MCP timeout](recipes/apify-mcp-recover-actor-run-after-timeout.md)
+  - [Return a preview and file reference for a long transcript](recipes/mcp-long-transcript-preview-and-file-reference.md)
   - [Reconcile a repeated Apify pay-per-event response](recipes/apify-ppe-retry-count-vs-posted-events.md)
   - [Check a Substack research archive before restarting an unfinished export](recipes/substack-archive-recover-unfinished-export.md)
   - [Choose a Substack post catalog or a source-linked research archive](recipes/substack-catalog-vs-source-linked-packs.md)
