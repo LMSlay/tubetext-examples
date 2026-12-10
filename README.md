@@ -38,6 +38,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Check whether a public Substack fold survives an article export](recipes/substack-collapsible-block-vs-email-preview.md)
   - [Move your own Substack to Blot without publishing paid posts](recipes/substack-to-blot-migration-vs-public-research.md)
   - [Count source dataset items before expanding subtitle rows](recipes/apify-transcript-dataset-pagination-vs-export-rows.md)
+  - [Check an existing Apify transcript run in Postman without starting it again](recipes/postman-inspect-existing-apify-transcript-run.md)
   - [Check filtered dataset iteration after upgrading the Apify JavaScript client](recipes/apify-js-listitems-v2-v3-filtered-pagination.md)
   - [Choose the Apify run endpoint that returns the data you expect](recipes/apify-actor-run-response-shapes.md)
   - [Compare the actual Apify build numbers before retrying transcripts](recipes/apify-transcript-run-build-tag-vs-number.md)
