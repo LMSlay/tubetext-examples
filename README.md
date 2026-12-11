@@ -318,6 +318,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Select the full podcast episode rather than its trailer or bonus](recipes/podcast-full-episode-vs-trailer.md)
   - [Check whether an RSS migration dropped podcast episode types](recipes/podcast-rss-episode-type-vs-transcript.md)
   - [Estimate podcast transcription cost using all charged events](recipes/podcast-transcript-estimate-processed-minutes.md)
+  - [Bind a transcription estimate to the approved batch](recipes/transcription-batch-estimate-vs-approved-run-scope.md)
   - [Compare podcast transcript lookup versus audio transcription costs](recipes/podcast-transcript-lookup-vs-generation-cost.md)
   - [Reuse the original transcript when redoing cleanup](recipes/reuse-transcript-for-cleanup-without-retranscribing.md)
   - [Show subtitles without replacing the Apple Podcasts video](recipes/apple-video-podcast-transcript-vs-subtitles.md)
