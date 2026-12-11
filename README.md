@@ -299,6 +299,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Read auto-translated subtitle usage before commissioning a translation](recipes/youtube-subtitle-usage-vs-auto-translation-language.md)
   - [Keep the original caption when a translation request fails](recipes/youtube-caption-translation-failure-vs-track-missing.md)
   - [Check the actual language of a fallback caption track](recipes/youtube-caption-requested-vs-fallback-language.md)
+  - [Keep the original YouTube caption track on a cache hit](recipes/youtube-caption-cache-original-track-identity.md)
   - [Fix a Subtitle Editor handoff before regenerating captions](recipes/youtube-subtitle-editor-original-language.md)
   - [Check why YouTube viewers still see the old subtitles after a Studio edit](recipes/youtube-studio-draft-vs-public-caption.md)
   - [Diagnose a listed YouTube caption track that will not download](recipes/youtube-caption-list-vs-download-permissions.md)
