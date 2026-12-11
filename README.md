@@ -143,6 +143,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Cite the intended occurrence of a repeated transcript phrase](recipes/repeated-transcript-phrase-citation.md)
   - [Find a transcript phrase split across two subtitle cues](recipes/transcript-phrase-across-subtitle-cues.md)
   - [Check whether subtitles are embedded in an MP4 or saved next to it](recipes/check-embedded-vs-sidecar-subtitles.md)
+  - [Attach migrated caption files by media ID, not by filename](recipes/attach-migrated-subtitles-by-media-id-not-filename.md)
   - [Import editable Premiere captions without inventing word timing](recipes/premiere-srt-cue-timing-vs-word-highlight.md)
   - [Check whether a short Premiere caption survives the frame grid](recipes/premiere-short-caption-vs-frame-grid.md)
   - [Verify both language sidecars after exporting captions in Premiere](recipes/premiere-bilingual-srt-sidecar-track-check.md)
