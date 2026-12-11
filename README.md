@@ -34,6 +34,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
   - [Check the scheduled transcript run, not the latest manual run](recipes/check-apify-scheduled-transcript-run-not-latest-manual.md)
   - [Compare server, bot, and submitted audio hours before paying for meeting transcripts](recipes/estimate-meeting-transcript-server-bot-audio-hours.md)
   - [Archive usable YouTube transcripts from IFTTT, not just finished runs](recipes/ifttt-youtube-upload-archive-only-usable-transcripts.md)
+  - [Check numeric-only captions after an SRT import](recipes/check-numeric-only-captions-after-srt-import.md)
   - [Check transcript readiness separately from an Apify output link](recipes/apify-output-link-vs-ready-transcript.md)
   - [Recover the original Apify run after an MCP timeout](recipes/apify-mcp-recover-actor-run-after-timeout.md)
   - [Return a preview and file reference for a long transcript](recipes/mcp-long-transcript-preview-and-file-reference.md)
