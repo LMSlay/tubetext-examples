@@ -257,6 +257,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check the JSON inside a podcast transcript link before wiring up search and seek](recipes/podcast-rss-json-transcript-shape-vs-api-export.md)
   - [Offer a plain transcript when subtitle timings are unavailable](recipes/subtitle-export-valid-timing-vs-plain-transcript.md)
   - [Check what a podcast transcript URL actually serves](recipes/podcast-transcript-file-type-vs-mime.md)
+  - [Check an SRT file when the attachment preview is blank](recipes/check-srt-file-when-attachment-preview-is-blank.md)
   - [Inventory publisher podcast transcripts before generating missing ones](recipes/podcast-transcript-inventory-vs-guessed-url.md)
   - [Choose one timed podcast transcript when RSS lists multiple formats](recipes/podcast-transcript-rss-multiple-formats-same-language.md)
   - [Check whether a podcast transcript is readable outside its player](recipes/podcast-transcript-page-html-vs-player-data.md)
