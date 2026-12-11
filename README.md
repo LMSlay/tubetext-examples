@@ -21,6 +21,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 - [`python/`](python/) – minimal Python scripts using the official `apify-client`.
   - [Check the output contract before replacing a Python transcript library with an API](recipes/python-package-release-vs-transcript-api-example.md)
 - [`recipes/`](recipes/) – multi-Actor pipelines (chain one Actor's dataset into another).
+  - [Check the reference track before shifting an external SRT](recipes/check-subtitle-timing-reference-before-shifting-srt.md)
   - [Keep requested and returned subtitle locales separate](recipes/caption-locale-exact-vs-fallback.md)
   - [Check why WebVTT captions scroll away before their end time](recipes/webvtt-scroll-region-vs-cue-duration.md)
   - [Find the original Apify dataset when a Pipedream result has no inline output](recipes/pipedream-apify-empty-output-dataset.md)
