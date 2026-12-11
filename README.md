@@ -445,6 +445,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Make transcript search find full-width text without rewriting quotes](recipes/transcript-search-normalization-vs-source-text.md)
   - [Check Overcast search separately from public RSS access](recipes/overcast-podcast-search-vs-rss-subscribe.md)
   - [Separate Whisper's no-speech signal from transcript accuracy](recipes/whisper-no-speech-vs-transcript-confidence.md)
+  - [Flag repeated transcript phrases before batch cleanup](recipes/flag-repeated-transcript-phrases-before-batch-cleanup.md)
   - [Check quiet speech separately from file-level loudness](recipes/audio-loudness-target-vs-quiet-speech.md)
   - [Check for audio description in an HLS dialogue transcript](recipes/hls-audio-description-vs-dialogue-track.md)
   - [Keep superseded transcripts out of current-answer search](recipes/transcript-retrieval-current-vs-superseded.md)
