@@ -266,6 +266,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Compare transcript versions against the same corrected reference](recipes/transcript-model-benchmark-frozen-corrections.md)
   - [Carry manual transcript corrections to a new ASR export](recipes/reconcile-manual-transcript-edits-after-engine-switch.md)
   - [Keep a reviewed subtitle file separate from GitLab's latest artifact](recipes/gitlab-latest-subtitle-artifact-vs-approved-revision.md)
+  - [Verify a transcript export bundle after an interrupted rerun](recipes/verify-transcript-export-bundle-after-interrupted-rerun.md)
   - [Compare transcript providers without treating cue count as coverage](recipes/youtube-transcript-provider-segment-count-vs-coverage.md)
   - [Separate transcript cache hits from fresh-video coverage](recipes/transcript-provider-cache-hit-vs-cold-coverage.md)
   - [Check the lesson recording against the correct handout page](recipes/lesson-recording-quote-vs-handout-page.md)
