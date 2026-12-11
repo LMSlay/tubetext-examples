@@ -235,6 +235,7 @@ To choose tools by task before trying an example, browse the [TubeText product c
   - [Check language detection before translating a short audio clip](recipes/short-audio-language-detection-before-translation.md)
   - [Handle an undetermined MKV audio language before transcription](recipes/mkv-audio-language-und-vs-transcription-hint.md)
   - [Map automatic language selection to the transcription API’s optional field](recipes/transcription-auto-language-vs-omitted-field.md)
+  - [Check which transcription model actually ran for each language](recipes/check-which-transcription-model-ran-by-language.md)
   - [Tell the caption language apart from the language actually spoken](recipes/caption-language-vs-source-provenance.md)
   - [Check podcast timestamps after an audio edit or ad insertion](recipes/podcast-transcript-audio-version-timestamps.md) (fictional worked example, no Actor run)
   - [Fix a podcast transcript cue that crosses an inserted ad](recipes/podcast-ad-insertion-cue-crosses-cut.md)
