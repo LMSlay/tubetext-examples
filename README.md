@@ -21,6 +21,7 @@ The response is the dataset as JSON: one item per video, product, ad, review and
 - [`python/`](python/) – minimal Python scripts using the official `apify-client`.
   - [Check the output contract before replacing a Python transcript library with an API](recipes/python-package-release-vs-transcript-api-example.md)
 - [`recipes/`](recipes/) – multi-Actor pipelines (chain one Actor's dataset into another).
+  - [Verify requested transcript timestamps in the final export](recipes/verify-requested-transcript-timestamps-in-export.md)
   - [Check speaker-label coverage at the end of a long transcript](recipes/check-long-transcript-speaker-label-tail.md)
   - [Check the reference track before shifting an external SRT](recipes/check-subtitle-timing-reference-before-shifting-srt.md)
   - [Keep requested and returned subtitle locales separate](recipes/caption-locale-exact-vs-fallback.md)
