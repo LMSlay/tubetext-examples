@@ -1,0 +1,13 @@
+# Did you edit the Buzzsprout transcript or the episode audio?
+
+[Buzzsprout's transcript editor](https://www.buzzsprout.com/help/214-buzzsprout-transcript-editor) edits text, not the audio recording. Removing a filler word from the transcript can improve readability, but the word will still be audible. A rule saved to Autocorrect can affect later transcripts; use a one-episode change when that is all you intend.
+
+1. Start from the exact published episode and revision. Preserve the reviewed transcript with its original audio; label any cleaned copy as edited for readability. Check names, numbers and quotations after replacing text, especially if the same name is spoken by somebody else in a different context.
+2. Decide which deliverable should change. A typo or readable derivative needs a text edit. A word that must no longer be audible needs an authorized edit to the audio or a replacement recording. Do not certify that speech is removed based on transcript search alone.
+3. After an audio edit, check whether cues after the cut need to move; replay the opening, cut and ending. Reuse or realign approved captions before transcribing again. [Buzzsprout's audio-replacement instructions](https://www.buzzsprout.com/help/51-edit-a-podcast-audio-file) describe an updated file behind the same episode listing. A stable link does not verify a listener's audio version. Previously downloaded copies may still contain the original words; do not promise deletion.
+4. Check the intended listener app and host transcript separately. [Apple's podcast transcript guidance](https://podcasters.apple.com/support/5316-transcripts-on-apple-podcasts) distinguishes publisher-provided and generated transcripts. Verify which actually appears, and whether a tap on the revised cue seeks to the right speech. Do not treat a preview or saved draft as proof of public delivery.
+5. If the authorized final audio has no usable transcript, [TubeText Podcast Transcript](https://apify.com/tubetext/podcast-transcript/input-schema) is an optional draft source for supported input. It does not remove speech from audio, replace a Buzzsprout upload, delete prior copies, or control which transcript Apple shows.
+
+**Fictional check:** The transcript for a 20-minute show removes a repeated phrase at 06:15. Speech is unchanged in the player, so the readable copy is not an audio edit. When an authorized revised cut later removes six seconds at that spot, confirm the new audio is playing and recheck the first caption after the edit and another near the end. Someone with a pre-edit download may still hear the original.
+
+These examples are hypothetical, not a test of a published episode.
