@@ -1,0 +1,12 @@
+# Check Trint transcript coverage after an SRT reconnect
+
+In [Trint's Realtime API](https://developer.trint.com/reference/realtime/#srt-streams), SRT means Secure Reliable Transport, not a subtitle file. The documentation says a reconnect within ten minutes keeps the same transcript; that does not establish that every second of speech was captured across the interruption. A [completion notification](https://developer.trint.com/reference/webhooks/) is not a coverage audit.
+
+1. Record the exact feed, audio channel, session and transcript version. Keep outage wall-clock time separate from elapsed time in your independent recording and the transcript timecode. [Trint's timecode notes](https://info.trint.com/knowledge/can-i-adjust-a-timecode) describe differences across transcription and export workflows. Use distinct before/after anchors rather than assuming one offset fits both sides.
+2. With permission, compare the exact last clear words before disconnect and first clear words after reconnect against a separate recording of that same channel. Check what came between, and whether speech already exists elsewhere in the transcript. Verify overlap and speaker context by listening, not by matching two strings alone.
+3. If the audio confirms silence, there is no missing speech to restore. If there is no matching backup, mark the gap **unknown**. If the backup has speech absent from the transcript, isolate only the missing span with enough context for review. Do not replace reviewed text or duplicate words already present at a seam.
+4. Keep the reviewed copy untouched. Review the replacement and align it using the backup file's measured timebase, then verify both joints and the actual delivered captions. If the authorized backup clip needs a draft, [TubeText Any Video](https://apify.com/tubetext/any-video-podcast-transcript/input-schema) can process supported input; it does not connect to the live SRT feed, recover unheard audio, or certify continuity.
+
+**Fictional example:** A stream drops for 47 seconds and reconnects to the same transcript. Its text jumps from introductions to a vote. An authorized backup reveals a short question followed by silence. Verify the question is actually absent, draft or restore only that section, and preserve the silence. Without a backup, the gap would remain unknown even if the transcript status were complete.
+
+This is an offline workflow example, not a production stream test.
