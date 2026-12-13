@@ -1,0 +1,12 @@
+# Verify podcast exports before replacing a paid transcription tool
+
+If your recorder already includes a transcript, don't pay twice for the same output. But check the files you actually deliver before canceling a separate tool.
+
+1. **List required outputs.** Include the approved edited transcript, timed subtitles in the required format, speaker labels if used, searchable archives, and outputs any downstream workflow imports. A text preview or a transcript of the full recording doesn't stand in for the captions of the final edit.
+2. **Try one representative approved episode.** Use the same revision for both paths. Choose an episode with a cut, a rearranged passage, and a corrected name. Check both ends and the edited boundaries in the destination player. Confirm deleted text stays out unless the deliverable explicitly needs a full archive. Check whether imported or shared media ended up in the exported transcript.
+3. **Check access and handoff.** Verify your current plan and role allow the exact export; then check that the destination can import it and that any automation you rely on still works. Before changing subscriptions, preserve already approved files and verify what stays available. Don't rerun transcription just to rebuild a usable existing artifact.
+4. **Compare marginal costs only after acceptance.** Include extra plan fees, processing, quality review and repair time. If an included option needs 1.5 hours of review at $20/hour, its fictional cost is $30. A $12 alternative with half an hour of review is $22. Either is irrelevant if it can't deliver the required export.
+
+[Riverside documents distinct full-recording and edited exports](https://support.riverside.com/hc/en-us/articles/16947993544477-Download-transcript-or-subtitles-of-edited-recording), including an option to keep cut text in the transcript and limits on media generated or imported in certain ways. [One podcast buyer](https://very-dental-podcast-network.beam.ly/episode/ame-dueling-ais) describes stopping use of a separate paid transcript tool after finding other sources of text. That is not a benchmark of export parity or savings for your workflow.
+
+If an authorized recording is genuinely missing a usable export, [TubeText's Podcast output schema](https://apify.com/tubetext/podcast-transcript/output-schema) can help you evaluate a draft option. It doesn't migrate an approved edit, archive or automation.
