@@ -1,0 +1,12 @@
+# Verify meeting recording coverage before falling back to speech recognition
+
+A transcript can look long and have a normal speech rate while missing the first agenda item and the last vote. Check what part of the meeting it covers before reusing it or paying to transcribe it again.
+
+1. **Scope the recording independently.** Record the meeting and media IDs, revision, track and original timebase. Identify which recording spans the task requires using the actual media and, when available, agenda or chapter markers. Confirm recording boundaries by playback; an agenda is a plan, not proof that a discussion happened.
+2. **Match coverage, not just the text envelope.** Validate cue ranges against the source, spot-check important agenda passages, and check gaps. A sentence start time alone doesn't establish where its coverage ends. Don't count overlapping ranges twice, or assume everything between the first and last cue is covered.
+3. **Leave uncertainty visible.** Separate confirmed silence, missing material, material intentionally out of scope, and material you can't access. A low word rate is a reason to inspect, not grounds to reject an otherwise verified quiet meeting. A gap doesn't tell you who spoke or how a vote went.
+4. **Recover only what's needed.** Check for an authorized existing timed track. If it doesn't cover a required span, recover or transcribe that span only when the source, processing destination, and spend are authorized. Verify the recovered output against the original clock; keep the reviewed transcript and mark unresolved gaps. Check actual outcomes against official minutes where needed.
+
+**Fictional example:** An hour-long recording has 4,800 transcribed words between 10:00 and 50:00. That's 120 words per minute inside the transcript's own interval. It doesn't show what happened in the missing 20 minutes. Verify those intervals before treating the transcript as complete or rerunning the entire file.
+
+[Open Navigator's public coverage report](https://github.com/getcommunityone/open-navigator/issues/3413) describes substantially different results when extracting agenda items with two routes. It isn't an independent ground truth or a universal speech-rate threshold. If a verified required span lacks usable text and you're authorized to process it, [TubeText Any Video's output schema](https://apify.com/tubetext/any-video-podcast-transcript/output-schema) describes timed drafts. Timing output alone doesn't prove complete coverage.
