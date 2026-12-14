@@ -2,7 +2,7 @@
 
 A successful video render is not a successful captioned release. An MP4 and an SRT can share a filename stem, still open normally, and come from different edits.
 
-[Vodsmith issue #4](https://github.com/hammackj/vodsmith/issues/4) documents this in a disposable project: a late remux failure left the previous MP4 untouched but replaced its SRT. The [proposed change under review](https://github.com/hammackj/vodsmith/pull/14) waits for the render before writing captions. Its [caption failure branch](https://github.com/hammackj/vodsmith/blob/af095e162ee285496ef58014aa386e17dca567d3/crates/vodsmith-app/src/export_steps.rs#L139-L148) still illustrates why the two outputs need separate checks: a successful render can be followed by a caption-write warning. Neither observation implies a problem in TubeText or in every editor.
+[Vodsmith issue #4](https://github.com/hammackj/vodsmith/issues/4) documents this in a disposable project: a late remux failure left the previous MP4 untouched but replaced its SRT. The [change merged on December 14](https://github.com/hammackj/vodsmith/pull/14) waits for the render before writing captions. Its [caption failure branch](https://github.com/hammackj/vodsmith/blob/af095e162ee285496ef58014aa386e17dca567d3/crates/vodsmith-app/src/export_steps.rs#L139-L148) still illustrates why the two outputs need separate checks: a successful render can be followed by a caption-write warning. Neither observation implies a problem in TubeText or in every editor.
 
 ## Before replacing anything
 
