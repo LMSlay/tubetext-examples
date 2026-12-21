@@ -1,0 +1,11 @@
+# Check creator samples and buyer stock separately on TikTok Shop
+
+Before scheduling a video, verify two things: **can this creator get the sample?** and **can a buyer order the exact variant shown?** A positive answer to either does not establish the other.
+
+1. **Match the variant.** Record the product ID, SKU ID where visible, size and color, market, and observation time. If a listing has stock but the advertised variant can't be selected, don't switch to a different variant silently. Check the intended shipping area in the buyer-facing storefront.
+2. **Check sample eligibility separately.** TikTok Shop's US [Affiliate Collaboration instructions](https://seller-us.tiktok.com/university/essay?knowledge_id=6837873164896001) describe separately configured sample quantities, request windows and eligibility. A creator seeing no sample is not proof that buyers cannot order. Check the invitation or campaign and the specific creator's status in the authorized workflow. Some [auto-approved campaigns](https://seller-us.tiktok.com/university/essay?knowledge_id=5579371024893710) draw from available stock; configured sample quantity is not a guarantee that stock was reserved.
+3. **Write a conditional release note.** Use “buyer purchase confirmed as of [time], sample pending” or “sample received, variant purchase not confirmed,” not just “in stock.” If inventory is important to a scheduled publication, recheck it immediately before release. An unmatched or missing value stays unknown.
+
+**Fictional example:** A product lists 30 units across its variants. Small blue is selectable but has no creator sample available. Medium black, the variant the video shows, is unavailable in the delivery area checked. Don't use the product total as approval to launch the medium-black video.
+
+TubeText maintains this guide. Its [TikTok Shop Product Scraper schema](https://apify.com/tubetext/tiktok-shop-product-scraper/output-schema) documents variant IDs, options, stock and availability, plus product total stock. It does not document the creator's sample status, warehouse inventory, or validated delivery at a particular address. Use the export to flag rows to review, not to prove either of those conditions. This is a static example; no Actor, stock check or sample request was run.
