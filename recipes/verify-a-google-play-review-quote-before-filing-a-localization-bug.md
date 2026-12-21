@@ -1,0 +1,13 @@
+# Verify a Google Play review quote before filing a localization bug
+
+A translated review can help you spot a problem. It can't establish the words the reviewer saw on their screen. Before you file a ticket to rename a button or fix an error message, recover the original quote and distinguish it from wording you or a machine inferred.
+
+## Turn the review into a ticket
+
+1. **Recover the original.** For an app you manage, [Play Console](https://support.google.com/googleplay/android-developer/answer/138230?hl=en) translates reviews to the Console language and offers **Show original review**. In Google's [Reply to Reviews API](https://developers.google.com/android-publisher/reply-to-reviews), a requested translation can put the translated body in `text` and the original in `originalText`. The [schema](https://developers.google.com/android-publisher/api-ref/rest/v3/reviews) says an untranslated comment leaves `originalText` blank; don't treat that alone as a missing review. For a public competitor export without equivalent provenance, the original may remain unverified.
+2. **Save the evidence separately.** Keep the review reference and observation date, verbatim evidence, optional labeled translation, and a note saying whether the phrase is a direct quote or the reviewer's paraphrase. Strip unrelated personal details. Keep the requested storefront and language separate from the review's written language. Google's `reviewerLanguage` is a device setting, not a guarantee of the language used, and not evidence of the reviewer's country.
+3. **Hand off with an explicit next test.** Note the screen, app version and locale only when supported. If the wording or screen is ambiguous, ask QA to check the suspected screen and report what they actually see before assigning a string change. Don't describe a review as a reproduced defect.
+
+**Fictional example:** A translated review says “I tapped Continue and lost my draft.” In the Spanish original, the user only says they continued; they don't name or quote a button. File “draft loss after continuing, exact step unverified,” not “the Spanish Continue button has the wrong label.” If QA later matches the flow, record that as a separate observation.
+
+TubeText maintains this guide. Its [App Reviews API output schema](https://apify.com/tubetext/google-play-reviews-ai/output-schema) documents review text but does not promise original and translated copies as separate fields. Use the export to prioritize what to check; cite the original only when its provenance is known. This is not a live Actor run or a claim about a particular app.
