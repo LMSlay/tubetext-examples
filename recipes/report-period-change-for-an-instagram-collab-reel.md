@@ -1,0 +1,11 @@
+# Report what changed during a Collab Reel campaign
+
+A partner's 36,000-play screenshot and a brand's 35,000-play export might be two observations of the same Reel, taken at different times. Don't add them or assign the difference to the partner. Decide whether the report needs a lifetime snapshot or a change between two timestamps.
+
+1. **Match the Reel and the counter.** Verify the shortcode or resolved permalink. Keep the requested profile as provenance, not as a share of the views. [Instagram](https://about.fb.com/news/2023/08/music-and-collabs-on-instagram/) says an accepted Collab can appear on each profile. [Sprout](https://support.sproutsocial.com/hc/en-us/articles/49306726774797-How-do-I-report-on-Instagram-collab-posts) documents duplication across connected profiles in its reports and explains that some metrics are unavailable in joined-collaborator rows. Don't substitute missing reach with public plays, or merge counters whose platform scope or metric definition differs.
+2. **Pick and retain the two readings.** Store Reel ID, metric, source, scope, reading time and value. For a public counter, also note whether it was rounded or taken from a cached export. Use comparable readings at or near the agreed boundaries. A start-of-week reading cannot be recreated from today's counter; missing baseline means unknown change.
+3. **Report the net observed change, not audience attribution.** If a counter decreases or sources disagree, preserve both and check for a correction or scope mismatch. Don't clamp it to zero, assume a loss of viewers, or switch metrics mid-period.
+
+**Fictional example:** The same Reel shows exactly 35,000 plays Monday and 36,200 Friday on the same comparable counter. Report **+1,200 observed cumulative plays between the readings**. If the creator also exports 36,200 for Friday, that's another observation of Friday's value, not another 36,200 plays. This does not measure unique accounts, credit either partner for the increase, or establish attribution to the campaign.
+
+TubeText maintains this guide. Its [Instagram Reels schema](https://apify.com/tubetext/instagram-reels-transcript/output-schema) documents a nullable public `playCount` for profile inputs. That is not a complete history or first-party campaign reach. This static example did not inspect any profile or run an Actor.
