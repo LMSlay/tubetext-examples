@@ -27,7 +27,7 @@ Suppose the weekly stock count is 240 sellable FBA units and the seller has no e
 | Demand jumps | 6 | 12 | 40 | 20 | Not both below 28 |
 | Forward window not complete | 12 | Unknown | 20 | Unknown | Pending |
 
-For the first row, 240/12 = 20 and 240/10 = 24; the higher coverage is 24. If the applicable example rate is $0.36 per eligible unit and 50 units ship on days 1–7, the illustrative charge is $18, not $72 for all 200 units in four weeks. Actual forward averages, eligible shipped units and rate must come from the relevant report. The $0.36 is an example assumption, not an all-product or universal price. No charge is indicated by the two-period condition in the second and third cases.
+For the first row, 240/12 = 20 and 240/10 = 24; the higher coverage is 24. If the applicable example rate is $0.36 per eligible unit and 50 units ship on days 1–7, the illustrative charge is $18, not $100.80 for all 280 units in four weeks (10 per day × 28 days). Actual forward averages, eligible shipped units and rate must come from the relevant report. The $0.36 is an example assumption, not an all-product or universal price. No charge is indicated by the two-period condition in the second and third cases.
 
 Exactly 28 days in either window does not meet a strict below-28 threshold. Amazon also describes a no-sales exception for an empty trailing or following shipment period. Do not treat missing records as zero sales or calculate division by zero. If the forward window is incomplete, keep the provisional result pending even if trailing coverage is short.
 
