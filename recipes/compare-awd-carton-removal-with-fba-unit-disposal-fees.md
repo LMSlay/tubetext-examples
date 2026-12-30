@@ -32,6 +32,6 @@ Check that the cartons are actually available in the selected distribution cente
 
 ## 4. Connect to sourcing evidence
 
-[TubeText Amazon Product Search](https://apify.com/tubetext/amazon-product-search) and [supplier image search](https://apify.com/tubetext/alibaba-yiwu-supplier-finder) are public sourcing references; use them only for authorized market and candidate observations. Public quotes cannot establish your AWD/FBA stock, actual fee tier, shipment weight, accepted quantity, receipt or seller's recoverable value. Join those from authorized inventory, order and payment records. Check the exact product identity, case pack and unit count rather than converting a listing's price to warehouse value automatically.
+[TubeText Amazon Product Search](https://apify.com/tubetext/amazon-product-search-scraper) and [supplier image search](https://apify.com/tubetext/alibaba-yiwu-image-search) are public sourcing references; use them only for authorized market and candidate observations. Public quotes cannot establish your AWD/FBA stock, actual fee tier, shipment weight, accepted quantity, receipt or seller's recoverable value. Join those from authorized inventory, order and payment records. Check the exact product identity, case pack and unit count rather than converting a listing's price to warehouse value automatically.
 
 This is a static example, not an actual Amazon account, fee quote, order, disposal or Actor run.
